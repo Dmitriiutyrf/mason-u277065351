@@ -1,0 +1,4 @@
+# Формат: Название | ссылка на RSS. Строки с # игнорируются.
+Лента.ру | https://lenta.ru/rss/news
+Ведомости | https://www.vedomosti.ru/rss/news
+Хабр | https://habr.com/ru/rss/news/
