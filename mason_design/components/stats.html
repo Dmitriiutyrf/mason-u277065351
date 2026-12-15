@@ -1,0 +1,8 @@
+<!-- компонент: цифры-рекорды -->
+<style>
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;padding:80px 5vw;max-width:1200px;margin:0 auto;text-align:center}
+.stat b{display:block;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:800;color:var(--accent);letter-spacing:-.02em}
+.stat span{color:var(--text-dim);font-size:.95rem}
+@media(max-width:720px){.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="stats"><div class="stat"><b>500+</b><span>клиентов</span></div><div class="stat"><b>7 лет</b><span>на рынке</span></div><div class="stat"><b>98%</b><span>довольных</span></div><div class="stat"><b>24/7</b><span>поддержка</span></div></section>

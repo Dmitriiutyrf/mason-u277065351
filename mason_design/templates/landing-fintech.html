@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>слой. — Личные финансы</title>
+<link rel="stylesheet" href="../palettes/fintech-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.vault{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:4vw;background:var(--grad);padding:6vw;border-radius:var(--radius)}
+.vault h1{font-size:clamp(3.1rem,7vw,8rem);letter-spacing:-.075em}
+.vault i{font:italic 550 1.16em/.9 var(--book);color:var(--accent)}
+.screen{padding:1.7rem 2rem;position:relative;background:var(--bg);border-radius:var(--radius);transform:rotate(3deg);box-shadow:var(--shadow)}
+.screen .line{border-top:0}.ledger{padding-top:1.5rem}.ledger strong,.chip b{display:block;font-size:clamp(1.7rem,3.7vw,4rem);letter-spacing:-.055em}
+.chart{display:flex;align-items:end;gap:2%;height:12vw;margin-top:1rem}
+.chart i{width:7%;background:var(--accent);border-radius:1rem 1rem 0 0}
+.chart i:nth-child(-n+9){background:var(--accent-2)}
+.screen aside{display:flex;gap:1rem;margin-top:1.5rem;align-items:center}
+.screen img{width:23%;height:4rem;border-radius:1rem}
+.chip{position:absolute;right:-9%;top:18%;padding:1rem 1.5rem;border-radius:1rem;transform:rotate(-9deg)}
+.chip b{font-size:1.6rem;color:var(--accent)}
+@media(max-width:900px){.vault{grid-template-columns:1fr;gap:2rem}.screen{transform:none;padding:1rem}.chip{position:static;transform:none;padding:.7rem}.chart{height:8rem}.screen aside{font-size:.8rem}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">слой°</a>
+<div class="jump"><a href="#story">Цели</a><a href="#details">Калькулятор</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage vault wrap">
+<div class="flow"><small>Личный финансовый план / 01</small><h1>Деньги<br>на <i>мечту.</i></h1>
+<p>Сколько в месяц стоит путешествие следующим летом? Посчитайте без регистрации.</p>
+<a class="action" href="#details">Рассчитать взнос</a></div>
+<div class="screen"><div class="line"><b>Мои цели</b><small>Демо / 2025</small></div>
+<div class="ledger"><small>Поездка в горы</small><strong>180 000 ₽</strong>
+<div class="chart" aria-label="Динамика накоплений за год"><i style="height:12%"></i><i style="height:17%"></i><i style="height:26%"></i><i style="height:29%"></i><i style="height:38%"></i><i style="height:47%"></i><i style="height:51%"></i><i style="height:64%"></i><i style="height:70%"></i><i style="height:83%"></i><i style="height:91%"></i><i style="height:100%"></i></div>
+<div class="line mono">Янв <span>Дек</span></div></div>
+<div class="chip glass"><small>Осталось</small><b>60 000 ₽</b></div>
+<aside><img class="photo" src="media/frame-25.webp" alt="Горный хребет ночью"><div>До цели — 3 месяца<br><small>20 000 ₽ в месяц</small></div></aside></div>
+</section>
+<section id="story" class="wrap air flow" data-reveal><small>Сценарии / цель 240 000 ₽</small><h2>Выберите свой ритм</h2>
+<div class="line numbers"><div><small>6 месяцев</small><b>40 000 ₽</b></div><div><small>12 месяцев</small><b>20 000 ₽</b></div><div><small>24 месяца</small><b>10 000 ₽</b></div></div><p>Ежемесячный взнос без учёта доходности. Увеличьте срок, чтобы оставить больше денег на повседневные расходы.</p></section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Личные финансы</small>
+<h2>Сколько откладывать?</h2>
+<form class="tool split"><div class="flow"><label>Цель, ₽ <input name="amount" type="number" min="1" max="99999999" value="240000" required></label><label style="display:block">Срок: <b>12</b> мес.<input type="range" min="1" max="48" value="12" name="months"></label></div>
+<div>Каждый месяц<output></output><small>Без процентов и комиссий</small></div></form>
+<script>
+const form=document.querySelector('form');
+form.onsubmit=e=>e.preventDefault();
+form.oninput=()=>{
+  const {amount,months}=form.elements;
+  form.querySelector('b').textContent=months.value;
+  form.querySelector('output').value=amount.validity.valid?Math.ceil(amount.value/months.value).toLocaleString('ru-RU')+' ₽':'Проверьте сумму';
+};
+form.oninput();
+</script>
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">слой. ↑</a><small>Демо / Личные финансы</small></div><a class="action" href="mailto:hello@fintech.example">Написать</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

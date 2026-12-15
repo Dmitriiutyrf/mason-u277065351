@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>лица+ — Семейная клиника</title>
+<link rel="stylesheet" href="../palettes/medicine-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.care header{display:flex;align-items:end;justify-content:space-between;gap:2rem;padding-block:3vw 4vw}
+.care h1{font-size:clamp(3.4rem,7.6vw,8rem);letter-spacing:-.075em}
+.care em{font:italic 600 1.29em/.77 var(--book);color:var(--accent);letter-spacing:-.05em}
+.care p{max-width:26ch}.puzzle{display:grid;grid-template-columns:1.45fr .82fr 1fr 1.05fr;gap:1vw}
+.puzzle>*{border-radius:var(--radius);height:clamp(16rem,26vw,32rem)}
+.puzzle img:first-child{object-position:50% 30%}
+.puzzle a,.cross{background:var(--surface);display:flex;flex-direction:column;justify-content:space-between;padding:2vw;text-decoration:none}
+.puzzle b{font-size:3.6vw;letter-spacing:-.075em;margin-top:auto}
+.cross{background:var(--accent);color:var(--accent-contrast);align-items:center;text-align:center}
+.cross svg{width:88%;margin:auto}
+@media(max-width:800px){.care header{display:block}.care header div{margin:2rem 0}.care h1{font-size:11vw}.puzzle{grid-template-columns:1fr 1fr;gap:.7rem}.puzzle>*{height:13rem}.puzzle a,.cross{padding:1rem}.puzzle b{font-size:7vw}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">ближе+</a>
+<div class="jump"><a href="#story">Пространство</a><a href="#details">Врачи</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage care wrap">
+<header><h1>Врач, который<br><em>рядом.</em></h1><div class="flow"><small>Семейная практика / Москва</small><p>Для детей, родителей и тех, кто давно откладывал визит.</p><a class="action" href="#details">Подобрать приём</a></div></header>
+<div class="puzzle"><img class="photo" src="media/0.webp" alt="Врач на прогулке"><div class="cross"><svg viewBox="0 0 200 200" aria-hidden="true"><path d="M100 34V166M34 100H166" stroke="var(--accent-contrast)" stroke-linecap="round" stroke-width="62"/></svg><small>Чистые пруды / 08–20</small></div>
+<img class="photo" src="media/1.webp" alt="Приём терапевта"><a href="#story"><small>01 / В клинике ↗</small><b>60 мин</b>на первую встречу</a></div></section>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-32.webp" alt="Светлое пространство для ожидания">
+<div class="flow"><div class="mono">Пространство / 01</div><h2>Время задать вопросы</h2><p>Возьмите с собой заключения и список лекарств. На встрече оставляем время, чтобы обсудить назначения и записать дальнейшие шаги.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Семейная клиника</small>
+<h2>С чего начнём?</h2>
+<div class="split"><img src="media/1.webp" alt="На консультации"><style>
+.switch [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem}
+.switch button{font:inherit;padding:.8em 1.25em;cursor:pointer;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+.switch [aria-selected=true]{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}
+.switch article{padding:2rem 0;line-height:1.6;max-width:54ch}
+.switch strong{display:block;font-size:1.8em;line-height:1.2;margin-bottom:.6em}
+</style>
+<section class="switch"><div role="tablist" aria-label="Варианты"><button type="button">Взрослым</button><button type="button">Детям</button><button type="button">Повторно</button></div>
+<article><strong>Терапевт · 60 минут</strong>Возьмите прошлые заключения. Вместе уточним, что изменилось с последнего визита.</article>
+<article><strong>Педиатр · 45 минут</strong>Сначала познакомимся и покажем ребёнку инструменты. Можно взять любимую игрушку.</article>
+<article><strong>Ваш врач · 30 минут</strong>Обсудим результаты обследования и следующие шаги.</article>
+</section>
+<script>
+((el)=>{
+  const buttons=[...el.querySelectorAll('button')],panels=el.querySelectorAll('article');
+  const prefix='switch-'+document.querySelectorAll('.switch').length+'-';
+  function show(i){
+    buttons.forEach((b,j)=>{
+      b.tabIndex=i===j?0:-1;b.setAttribute('aria-selected',i===j);
+      panels[j].hidden=i!==j;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    const p=panels[i];b.id=prefix+i;p.id=b.id+'-panel';p.tabIndex=0;
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',p.id);
+    p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>show(i);
+    b.onkeydown=e=>{
+      const n=buttons.length;
+      const j={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(j!==undefined){e.preventDefault();show(j);buttons[j].focus()}
+    };
+  });
+  show(0);
+})(document.currentScript.previousElementSibling);
+</script>
+</div>
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">лица+ ↑</a><small>Демо / Семейная клиника</small></div><a class="action" href="mailto:hello@medicine.example">Спросить о записи</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

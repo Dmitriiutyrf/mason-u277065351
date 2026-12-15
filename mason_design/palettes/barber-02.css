@@ -1,0 +1,9 @@
+:root {
+  --bg: #e9e4d9; --bg-2: #d8d3c7; --surface: #fffbf2;
+  --text: #201e1a; --text-dim: #514f46;
+  --accent: #783422; --accent-2: #b5825e; --accent-contrast: #ffffed;
+  --border: #aba599; --radius: 0px; --radius-sm: 0px;
+  --shadow: 0 5px 18px #201e1a0d, 0 34px 80px -22px #201e1a32;
+  --grad: radial-gradient(ellipse at 74% 24%, #b5825e70, transparent 51%),
+          radial-gradient(ellipse at 12% 76%, #78342224, transparent 54%), #d8d3c7;
+}

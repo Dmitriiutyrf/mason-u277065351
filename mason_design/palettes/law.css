@@ -1,0 +1,10 @@
+/* palette: law */
+:root {
+  --bg: #101c34; --bg-2: #182942; --surface: #21324c;
+  --text: #fff8e9; --text-dim: #bcc7d9;
+  --accent: #eac182; --accent-2: #94663a; --accent-contrast: #111c30;
+  --border: #49566a; --radius: 0px; --radius-sm: 0px;
+  --shadow: 0 2px 10px #fff8e90c, 0 24px 56px -20px #fff8e942;
+  --grad: radial-gradient(ellipse at 76% 18%, #94663a82, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #eac1822a, transparent 60%), #182942;
+}

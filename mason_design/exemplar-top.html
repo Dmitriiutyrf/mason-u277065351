@@ -1,0 +1,485 @@
+<!doctype html>
+<!-- УЧЕБНЫЙ ЭТАЛОН УРОВНЯ. Изучи решения и грамматику (HOWTOP.md) —
+     копировать разметку и композицию запрещено: пиши свою страницу. -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#080a08">
+<title>Private Find 001 — lead-pipeline | Лёгкий Бизнес</title>
+<style>
+/* __FONT_FACE_HERE__ */
+:root{
+ --bg:#080a08;--ink:#f3f5ed;--muted:#a3ad9c;--dim:#687363;--lime:#d3f58a;
+ --line:rgba(230,240,220,.13);--glass:rgba(255,255,255,.035);
+ --font:"Manrope","Segoe UI",-apple-system,Roboto,sans-serif;
+ --wide:1180px;--reading:760px;
+}
+*{box-sizing:border-box}
+html{background:var(--bg);scroll-behavior:smooth}
+body{margin:0;min-width:320px;background:var(--bg);color:var(--ink);font:15px/1.7 var(--font);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:10;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");mix-blend-mode:soft-light}
+a{color:var(--lime);text-underline-offset:4px;text-decoration-color:rgba(211,245,138,.4)}
+a:hover{text-decoration-color:var(--lime)}
+.wrap{width:min(var(--wide),calc(100% - 72px));margin:auto}
+.top{height:78px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:2}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none}
+.brand-icon{width:35px;height:35px;display:grid;place-items:center;border:1px solid rgba(211,245,138,.38);border-radius:11px;background:rgba(211,245,138,.07);color:var(--lime);box-shadow:0 0 30px rgba(211,245,138,.06)}
+.brand-title{font-size:13px;font-weight:850;letter-spacing:-.04em;line-height:1.1}
+.brand-sub{display:block;margin-top:5px;color:var(--dim);font-size:9px;font-weight:750;letter-spacing:.16em;text-transform:uppercase}
+.top-right{display:flex;align-items:center;gap:18px;color:#778171;font-size:9px;letter-spacing:.15em;text-transform:uppercase}
+.live-indicator{display:flex;align-items:center;gap:8px;color:#b9c5ad}
+.live-dot{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 13px var(--lime);animation:pulse 2.4s ease-in-out infinite}
+.hero{min-height:calc(100svh - 78px);padding:75px 0 58px;display:flex;flex-direction:column;justify-content:center;position:relative}
+.hero:before{content:"";position:absolute;width:780px;height:780px;left:50%;top:43%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(170,220,104,.105),rgba(99,137,60,.045) 34%,transparent 67%);filter:blur(16px);pointer-events:none;animation:breath 9s ease-in-out infinite}
+.hero-content{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:35px;align-items:center}
+.hero-copy{padding:20px 0}
+.overline{display:flex;align-items:center;gap:12px;color:var(--lime);font-size:10px;font-weight:850;letter-spacing:.2em;text-transform:uppercase;opacity:0;animation:rise .8s .12s forwards}
+.overline:before{content:"";width:31px;height:1px;background:var(--lime);box-shadow:0 0 12px rgba(211,245,138,.6)}
+.hero h1{margin:27px 0 0;font-size:clamp(58px,8.5vw,112px);font-weight:780;letter-spacing:-.095em;line-height:.84;opacity:0;animation:rise 1s .25s cubic-bezier(.16,1,.3,1) forwards}
+.hero h1 .line2{display:block;color:var(--lime);padding-bottom:.09em}
+.hero-desc{max-width:530px;margin:28px 0 0;color:#b6c0ad;font-size:clamp(16px,1.8vw,20px);line-height:1.6;letter-spacing:-.025em;opacity:0;animation:rise .9s .42s forwards}
+.hero-foot{display:flex;align-items:center;gap:20px;margin-top:39px;opacity:0;animation:rise .9s .58s forwards}
+.status-pill{display:inline-flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid rgba(211,245,138,.25);background:rgba(211,245,138,.055);color:var(--lime);font-size:9px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+.status-pill i{width:5px;height:5px;border-radius:50%;background:var(--lime);box-shadow:0 0 10px var(--lime)}
+.hero-foot small{color:#7d8876;font-size:10px;letter-spacing:.04em}
+.art-wrap{height:480px;position:relative;display:grid;place-items:center;opacity:0;animation:artIn 1.4s .35s cubic-bezier(.16,1,.3,1) forwards}
+.art-glow{position:absolute;width:80%;height:80%;border-radius:50%;background:radial-gradient(circle,rgba(211,245,138,.13),rgba(211,245,138,.035) 44%,transparent 70%);filter:blur(18px);animation:breath 7s ease-in-out infinite}
+.art{width:100%;height:100%;position:relative;overflow:visible}
+.orbit{transform-origin:380px 235px;animation:orbit 32s linear infinite}
+.orbit.reverse{animation-direction:reverse;animation-duration:43s}
+.core-breathe{transform-origin:380px 235px;animation:core 5s ease-in-out infinite}
+.spark{transform-origin:center;animation:spark 3s ease-in-out infinite}
+.spark.s2{animation-delay:1s}.spark.s3{animation-delay:2s}
+.art-label{position:absolute;color:#8b9881;font:9px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
+.label-a{left:1%;top:18%}.label-b{right:0;top:31%}.label-c{left:9%;bottom:18%}
+.scroll-cue{position:absolute;bottom:25px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;color:#65705f;font-size:9px;font-weight:750;letter-spacing:.17em;text-transform:uppercase}
+.scroll-cue:after{content:"";display:block;width:35px;height:1px;background:linear-gradient(90deg,var(--lime),transparent);animation:cue 2s ease-in-out infinite}
+.hero-meta{position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);margin-top:42px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);opacity:0;animation:rise .8s .75s forwards}
+.meta{padding:17px 20px 18px 0}.meta+.meta{padding-left:22px;border-left:1px solid var(--line)}
+.meta-label{display:block;color:#6f7a68;font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.meta-value{display:block;margin-top:6px;color:#e5eadf;font-size:12px;font-weight:700}
+.meta-value a{color:inherit;text-decoration-color:rgba(229,234,223,.3)}
+/* Editorial body */
+.body-shell{position:relative;padding:100px 0 0;border-top:1px solid rgba(211,245,138,.12)}
+.section-intro{display:grid;grid-template-columns:1fr 1.4fr;gap:70px;margin-bottom:75px;align-items:start}
+.section-index{color:var(--lime);font:11px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.12em}
+.section-intro h2{margin:12px 0 0;font-size:clamp(33px,4.7vw,54px);font-weight:760;letter-spacing:-.075em;line-height:1.02}
+.section-intro p{max-width:550px;margin:3px 0 0;color:#aab4a2;font-size:16px;line-height:1.8}
+.content-grid{display:grid;grid-template-columns:200px minmax(0,var(--reading));gap:78px;align-items:start}
+.side-note{position:sticky;top:28px}
+.side-note-label{color:#66715f;font-size:9px;font-weight:850;letter-spacing:.17em;text-transform:uppercase;margin-bottom:15px}
+.side-note a{display:block;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.07);color:#9ba592;font-size:11px;text-decoration:none;transition:color .25s,padding-left .25s}
+.side-note a:hover{color:var(--lime);padding-left:5px}
+.side-note-box{margin-top:23px;padding:15px;border:1px solid var(--line);background:rgba(255,255,255,.02);color:#778270;font-size:10px;line-height:1.65}
+.markdown-body h2{margin:0 0 18px;padding-top:51px;display:flex;align-items:center;gap:14px;font-size:27px;font-weight:780;letter-spacing:-.055em;line-height:1.2;scroll-margin-top:24px}
+.markdown-body h2:before{content:"";width:5px;height:22px;background:var(--lime);box-shadow:0 0 15px rgba(211,245,138,.25)}
+.markdown-body h2:first-child{padding-top:0}
+.markdown-body p{margin:0 0 18px;color:#b8c2b0;font-size:14px;line-height:1.9}
+.markdown-body strong{color:#f2f5eb;font-weight:780}
+.markdown-body em{color:#e0ebd3}
+.markdown-body ul{list-style:none;padding:0;margin:18px 0 27px}
+.markdown-body li{position:relative;padding:12px 0 12px 25px;border-bottom:1px solid rgba(255,255,255,.07);color:#c1cabb;font-size:13px;line-height:1.7}
+.markdown-body li:before{content:"";position:absolute;left:2px;top:20px;width:7px;height:7px;border:1px solid var(--lime);transform:rotate(45deg)}
+.markdown-body blockquote{margin:26px 0;padding:19px 22px;background:linear-gradient(110deg,rgba(211,245,138,.08),rgba(211,245,138,.015));border:1px solid rgba(211,245,138,.19);border-left:2px solid var(--lime)}
+.markdown-body blockquote p{margin:0;color:#d9e3ce;font-size:13px}
+.markdown-body code{padding:3px 7px;border:1px solid rgba(211,245,138,.2);background:rgba(211,245,138,.07);border-radius:4px;color:#e4f6c6;font:.88em ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere}
+.markdown-body a{overflow-wrap:anywhere}
+.model-card{margin:35px 0;padding:25px;border:1px solid rgba(211,245,138,.23);background:linear-gradient(145deg,#141b12,#0e110e);position:relative;overflow:hidden}
+.model-card:after{content:"";position:absolute;width:200px;height:200px;right:-100px;top:-120px;border:1px solid rgba(211,245,138,.14);border-radius:50%;box-shadow:0 0 0 25px rgba(211,245,138,.025),0 0 0 50px rgba(211,245,138,.018)}
+.model-kicker{color:var(--lime);font-size:9px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.model-card h3{margin:15px 0 9px;font-size:31px;letter-spacing:-.065em;line-height:1.1}
+.model-card>p{max-width:540px;margin:0;color:#aeb9a5;font-size:13px}
+.model-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:25px;background:var(--line);border:1px solid var(--line)}
+.model-stats div{padding:14px;background:#131911}
+.model-stats small{display:block;color:#74806d;font-size:8px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+.model-stats b{display:block;margin-top:6px;color:#e8eee0;font-size:12px}
+.risk{margin:32px 0;padding:20px 22px;border:1px solid rgba(255,255,255,.14);background:#101310}
+.risk-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;color:#e3e9dc;font-size:9px;font-weight:850;letter-spacing:.15em;text-transform:uppercase}
+.risk-head i{width:18px;height:18px;display:grid;place-items:center;border:1px solid #87917e;border-radius:50%;font-style:normal}
+.risk p{margin:0;color:#aeb8a5;font-size:12px;line-height:1.8}
+.end-card{position:relative;margin:110px 0 0;padding:58px 60px 48px;min-height:400px;border:1px solid rgba(211,245,138,.27);background:radial-gradient(ellipse at 82% 20%,rgba(211,245,138,.14),transparent 42%),linear-gradient(125deg,#151d12,#0d100c 72%);overflow:hidden}
+.end-card:before{content:"";position:absolute;right:-100px;bottom:-230px;width:500px;height:500px;border:1px solid rgba(211,245,138,.1);border-radius:50%;box-shadow:0 0 0 35px rgba(211,245,138,.018),0 0 0 75px rgba(211,245,138,.012),0 0 0 120px rgba(211,245,138,.008);animation:slowturn 45s linear infinite}
+.end-inner{position:relative;z-index:1;max-width:720px}
+.end-kicker{display:flex;align-items:center;gap:11px;color:var(--lime);font-size:9px;font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+.end-kicker:before{content:"";width:25px;height:1px;background:var(--lime)}
+.end-card h2{margin:23px 0 15px;font-size:clamp(39px,5.6vw,65px);font-weight:780;letter-spacing:-.08em;line-height:.98}
+.end-card p{max-width:550px;margin:0;color:#b4c0aa;font-size:14px;line-height:1.8}
+.end-bottom{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:38px;padding-top:22px;border-top:1px solid var(--line)}
+.end-bottom small{color:#84907c;font-size:10px}
+.invite{display:inline-flex;align-items:center;gap:23px;padding:15px 18px;background:var(--lime);color:#17200f;text-decoration:none;font-size:10px;font-weight:900;letter-spacing:.1em;transition:transform .25s,box-shadow .25s}
+.invite:hover{transform:translateY(-3px);box-shadow:0 12px 35px rgba(211,245,138,.16)}
+.disclaimer{display:flex;gap:12px;margin:24px 0 0;color:#697463;font-size:10px;line-height:1.7}
+.disclaimer b{color:#aab49f}
+.footer{margin-top:75px;padding:23px 0 31px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;color:#5e6958;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+
+/* Opening sequence — a quiet, cinematic reveal */
+.intro{
+ position:fixed;inset:0;z-index:30;display:grid;place-items:center;overflow:hidden;
+ background:#050705;isolation:isolate;pointer-events:none;
+ animation:introExit 2.15s cubic-bezier(.76,0,.24,1) .85s forwards;
+}
+.intro:before{
+ content:"";position:absolute;width:min(78vw,760px);aspect-ratio:1;border-radius:50%;
+ background:radial-gradient(circle,rgba(174,222,111,.13),rgba(174,222,111,.035) 35%,transparent 68%);
+ filter:blur(20px);animation:introGlow 3.2s ease-in-out infinite;
+}
+.intro:after{
+ content:"";position:absolute;inset:0;opacity:.17;
+ background:linear-gradient(rgba(211,245,138,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(211,245,138,.045) 1px,transparent 1px);
+ background-size:72px 72px;
+ mask-image:radial-gradient(ellipse at center,#000 0%,transparent 72%);
+}
+.intro-center{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:24px}
+.intro-emblem{width:112px;height:112px;position:relative;display:grid;place-items:center;margin-bottom:35px}
+.intro-emblem svg{width:44px;height:44px;color:var(--lime);filter:drop-shadow(0 0 18px rgba(211,245,138,.45));animation:introMark 2.4s ease-in-out infinite}
+.intro-ring{position:absolute;inset:0;border:1px solid rgba(211,245,138,.24);border-radius:50%;animation:introRing 3.4s ease-out infinite}
+.intro-ring.r2{inset:13px;border-style:dashed;opacity:.65;animation-direction:reverse;animation-duration:18s}
+.intro-ring.r3{inset:-13px;border-color:rgba(211,245,138,.09);animation-delay:1.1s}
+.intro-kicker{color:#87947d;font-size:9px;font-weight:800;letter-spacing:.28em;text-transform:uppercase;opacity:0;animation:rise .7s .2s forwards}
+.intro-title{margin:18px 0 0;color:#f0f4e9;font-size:clamp(25px,4vw,39px);font-weight:650;letter-spacing:-.065em;line-height:1.1;opacity:0;animation:rise .8s .38s forwards}
+.intro-title span{color:var(--lime)}
+.intro-sub{margin-top:15px;color:#77836e;font-size:10px;letter-spacing:.13em;text-transform:uppercase;opacity:0;animation:rise .7s .58s forwards}
+.intro-progress{width:138px;height:1px;margin-top:34px;background:rgba(211,245,138,.12);overflow:hidden}
+.intro-progress:after{content:"";display:block;width:100%;height:100%;background:var(--lime);transform:scaleX(0);transform-origin:left;animation:introLoad 1.75s .35s cubic-bezier(.65,0,.35,1) forwards;box-shadow:0 0 12px var(--lime)}
+@keyframes introExit{0%{opacity:1;visibility:visible}72%{opacity:1}100%{opacity:0;visibility:hidden}}
+@keyframes introRing{0%{transform:scale(.72);opacity:0}35%{opacity:.8}100%{transform:scale(1.16);opacity:0}}
+@keyframes introMark{0%,100%{transform:scale(.94);opacity:.82}50%{transform:scale(1.06);opacity:1}}
+@keyframes introGlow{0%,100%{transform:scale(.86);opacity:.65}50%{transform:scale(1.12);opacity:1}}
+@keyframes introLoad{to{transform:scaleX(1)}}
+
+/* Motion system */
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes artIn{from{opacity:0;transform:translateY(18px) scale(.96);filter:blur(7px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+@keyframes pulse{0%,100%{opacity:.55;box-shadow:0 0 5px var(--lime)}50%{opacity:1;box-shadow:0 0 16px var(--lime)}}
+@keyframes breath{0%,100%{transform:translate(-50%,-50%) scale(.92);opacity:.65}50%{transform:translate(-50%,-50%) scale(1.08);opacity:1}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes core{0%,100%{transform:scale(.97)}50%{transform:scale(1.035)}}
+@keyframes spark{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+@keyframes cue{0%,100%{transform:scaleX(.5);transform-origin:left;opacity:.4}50%{transform:scaleX(1);opacity:1}}
+@keyframes slowturn{to{transform:rotate(360deg)}}
+@media(max-width:850px){.wrap{width:calc(100% - 48px)}.hero-content{grid-template-columns:1fr .8fr;gap:10px}.art-wrap{height:390px}.content-grid{grid-template-columns:150px minmax(0,1fr);gap:42px}.section-intro{gap:35px}}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 36px)}.top{height:67px}.top-right{font-size:8px}.top-right>span:first-child{display:none}
+ .hero{min-height:auto;padding:62px 0 40px}.hero-content{display:flex;flex-direction:column;align-items:stretch;gap:0}.hero-copy{padding:0}.hero h1{font-size:clamp(58px,16vw,84px)}.hero-desc{font-size:16px;margin-top:21px}.hero-foot{margin-top:25px;flex-wrap:wrap;gap:12px}.art-wrap{height:310px;margin-top:15px}.art-label{font-size:8px}.hero-meta{grid-template-columns:1fr 1fr;margin-top:12px}.meta{padding:14px 8px 14px 0}.meta+.meta{padding-left:13px}.meta:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--line)}.meta:nth-child(4){border-top:1px solid var(--line)}
+ .scroll-cue{display:none}.body-shell{padding-top:64px}.section-intro{display:block;margin-bottom:43px}.section-intro h2{font-size:40px;margin-top:10px}.section-intro p{margin-top:18px;font-size:14px}.content-grid{display:block}.side-note{display:none}
+ .markdown-body h2{font-size:23px;padding-top:42px}.markdown-body p{font-size:13px}.model-card{padding:19px}.model-card h3{font-size:27px}.model-stats{grid-template-columns:1fr}.model-stats div{padding:11px 13px}
+ .end-card{margin-top:70px;padding:34px 23px 27px;min-height:0}.end-card h2{font-size:43px}.end-bottom{align-items:stretch;flex-direction:column;gap:17px}.invite{justify-content:space-between}.footer{margin-top:50px;flex-direction:column;gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* PREMIUM EXPERIENCE LAYER */
+:root{--electric:#e3ffb2;--glassline:rgba(222,255,190,.22)}
+html{scroll-padding-top:30px}
+body{background:
+ radial-gradient(ellipse at 50% 5%,rgba(113,151,72,.105),transparent 38%),
+ radial-gradient(ellipse at 100% 58%,rgba(90,118,62,.055),transparent 34%),#070907}
+body:after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.22;background:linear-gradient(115deg,transparent 0 48%,rgba(211,245,138,.018) 49%,transparent 50% 100%);background-size:9px 9px;mask-image:linear-gradient(to bottom,transparent,#000 22%,#000 75%,transparent)}
+.wrap,.end-card,.disclaimer,.footer{position:relative;z-index:1}
+.reading-progress{position:fixed;z-index:40;left:0;top:0;width:100%;height:2px;background:rgba(211,245,138,.08)}
+.reading-progress i{display:block;width:0;height:100%;background:var(--lime);box-shadow:0 0 12px var(--lime)}
+.pointer-light{position:fixed;z-index:0;pointer-events:none;width:460px;height:460px;left:var(--mx,50%);top:var(--my,30%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(184,232,119,.075),transparent 68%);filter:blur(12px);opacity:.8}
+.top{border-bottom-color:rgba(220,244,204,.16)}
+.brand-icon{box-shadow:inset 0 0 18px rgba(211,245,138,.08),0 0 35px rgba(211,245,138,.1)}
+.hero{isolation:isolate}
+.hero:after{content:"";position:absolute;inset:8% -10% 12%;z-index:-1;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(211,245,138,.025),transparent);transform:skewY(-8deg);mask-image:radial-gradient(ellipse at center,#000,transparent 70%)}
+.hero h1{text-shadow:0 12px 55px rgba(0,0,0,.4)}
+.art-wrap{perspective:1100px;transform-style:preserve-3d}
+.art{position:relative;z-index:2;opacity:.32;mix-blend-mode:screen;pointer-events:none;transition:transform .35s ease}
+.art-glow{z-index:0}
+.particle-field{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.scene3d{position:absolute;inset:0;z-index:2;display:grid;place-items:center;transform-style:preserve-3d;perspective:1000px;pointer-events:none;transition:transform .22s ease-out}
+.scene-aura{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(207,255,145,.16),rgba(120,174,75,.055) 42%,transparent 72%);filter:blur(22px);animation:auraPulse 6s ease-in-out infinite}
+.crystal3d{position:relative;width:190px;height:190px;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(34deg);animation:crystalFloat 8s ease-in-out infinite}
+.crystal-face{position:absolute;inset:0;border:1px solid rgba(220,255,182,.68);background:linear-gradient(135deg,rgba(224,255,185,.14),rgba(135,184,86,.025) 48%,rgba(218,255,175,.09));backdrop-filter:blur(1px);box-shadow:inset 0 0 35px rgba(201,255,151,.055),0 0 24px rgba(194,242,135,.06);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.face-front{transform:translateZ(66px)}
+.face-back{transform:rotateY(180deg) translateZ(66px)}
+.face-left{transform:rotateY(-90deg) translateZ(66px)}
+.face-right{transform:rotateY(90deg) translateZ(66px)}
+.face-top{transform:rotateX(90deg) translateZ(66px)}
+.face-bottom{transform:rotateX(-90deg) translateZ(66px)}
+.crystal-core{position:absolute;left:50%;top:50%;width:68px;height:68px;transform:translate(-50%,-50%) translateZ(8px) rotate(45deg);border:1px solid rgba(229,255,196,.9);background:radial-gradient(circle at 35% 30%,rgba(244,255,219,.75),rgba(193,239,130,.18) 30%,rgba(106,151,65,.06) 72%);box-shadow:0 0 30px rgba(211,245,138,.3),inset 0 0 24px rgba(231,255,198,.3);animation:corePulse 4s ease-in-out infinite}
+.crystal-core span{position:absolute;inset:12px;border:1px solid rgba(241,255,222,.75);transform:rotate(0deg)}
+.crystal-core i{position:absolute;width:8px;height:8px;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%);background:#efffd7;box-shadow:0 0 22px 8px rgba(211,245,138,.65)}
+.scene-orbit{position:absolute;width:74%;height:28%;border:1px solid rgba(211,245,138,.3);border-radius:50%;transform-style:preserve-3d;box-shadow:0 0 24px rgba(211,245,138,.035);animation:orbit3d 18s linear infinite}
+.scene-orbit i,.scene-orbit b{position:absolute;width:5px;height:5px;border-radius:50%;background:#e5ffbd;box-shadow:0 0 14px 3px rgba(211,245,138,.8)}
+.scene-orbit i{left:10%;top:18%}.scene-orbit b{right:12%;bottom:16%;width:3px;height:3px}
+.orbit-one{transform:rotateX(68deg) rotateZ(-28deg)}
+.orbit-two{width:64%;height:48%;transform:rotateY(64deg) rotateZ(25deg);animation-duration:24s;animation-direction:reverse;opacity:.7}
+.orbit-three{width:86%;height:20%;transform:rotateX(76deg) rotateZ(70deg);animation-duration:31s;opacity:.5}
+.scene-scan{position:absolute;width:55%;height:1px;top:50%;background:linear-gradient(90deg,transparent,rgba(222,255,180,.7),transparent);box-shadow:0 0 16px rgba(211,245,138,.45);animation:scanMove 5.5s ease-in-out infinite}
+.scene-coordinate{position:absolute;color:rgba(203,226,180,.7);font:8px ui-monospace,monospace;letter-spacing:.16em}
+.coord-a{left:5%;top:25%}.coord-b{right:2%;bottom:24%}
+.scene-crosshair{position:absolute;right:13%;top:18%;font:24px/1 ui-monospace;color:rgba(211,245,138,.65);animation:crossPulse 3s ease-in-out infinite}
+@keyframes crystalFloat{0%,100%{transform:translateY(0) rotateX(-24deg) rotateY(34deg)}50%{transform:translateY(-13px) rotateX(-18deg) rotateY(48deg)}}
+@keyframes corePulse{0%,100%{filter:brightness(.85);box-shadow:0 0 22px rgba(211,245,138,.22),inset 0 0 24px rgba(231,255,198,.22)}50%{filter:brightness(1.35);box-shadow:0 0 42px rgba(211,245,138,.48),inset 0 0 30px rgba(231,255,198,.42)}}
+@keyframes orbit3d{to{rotate:0 0 1 360deg}}
+@keyframes auraPulse{0%,100%{transform:scale(.88);opacity:.65}50%{transform:scale(1.13);opacity:1}}
+@keyframes scanMove{0%,100%{transform:translateY(-105px);opacity:0}20%,80%{opacity:.8}50%{transform:translateY(105px)}}
+@keyframes crossPulse{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+.signal-strip{margin:0 auto 78px;padding:17px 0 15px;border-top:1px solid rgba(211,245,138,.24);border-bottom:1px solid var(--line);position:relative}
+.signal-top,.signal-bottom{display:flex;justify-content:space-between;gap:15px;color:#77836e;font:8px ui-monospace,monospace;letter-spacing:.16em}
+.signal-top span:last-child{color:#b4c39f}
+.signal-top i{display:inline-block;width:5px;height:5px;margin-right:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 9px var(--lime)}
+.signal-items{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:25px 0}
+.signal-items>div{display:flex;flex-direction:column;gap:5px;padding-left:17px;border-left:1px solid rgba(211,245,138,.2)}
+.signal-items small{color:#77836e;font:8px ui-monospace,monospace;letter-spacing:.13em}
+.signal-items b{font-size:17px;letter-spacing:-.04em;color:#e8efdf}
+.signal-items span{color:#899582;font-size:10px}
+.signal-bottom{color:#5f6b58}
+.reveal-block,.markdown-body h2,.markdown-body>p,.markdown-body>ul,.markdown-body>blockquote,.model-card,.risk{transition:opacity .8s ease,transform .8s cubic-bezier(.16,1,.3,1)}
+.js-reveal{opacity:0;transform:translateY(24px)}
+.js-reveal.is-visible{opacity:1;transform:translateY(0)}
+.model-card{box-shadow:0 24px 80px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.035)}
+.risk{box-shadow:inset 3px 0 rgba(211,245,138,.45)}
+.end-card{box-shadow:0 35px 100px rgba(0,0,0,.24),inset 0 1px rgba(255,255,255,.04)}
+.invite{box-shadow:0 0 0 1px rgba(227,255,178,.3),0 10px 35px rgba(211,245,138,.1)}
+@media(max-width:650px){
+ .signal-strip{margin-bottom:52px}.signal-items{grid-template-columns:1fr;gap:15px;padding:20px 0}
+ .signal-items>div{padding:0 0 0 13px}.signal-top,.signal-bottom{font-size:7px}
+ .crystal3d{width:145px;height:145px}.face-front{transform:translateZ(50px)}.face-back{transform:rotateY(180deg) translateZ(50px)}.face-left{transform:rotateY(-90deg) translateZ(50px)}.face-right{transform:rotateY(90deg) translateZ(50px)}.face-top{transform:rotateX(90deg) translateZ(50px)}.face-bottom{transform:rotateX(-90deg) translateZ(50px)}
+ .scene-coordinate{font-size:6px}.scene-crosshair{right:7%}
+}
+@media(prefers-reduced-motion:reduce){
+ .crystal3d,.scene-orbit,.scene-aura,.scene-scan,.scene-crosshair{animation:none!important}
+ .js-reveal{opacity:1;transform:none}
+}
+
+</style>
+</head>
+<body>
+
+<div class="intro" aria-label="Лёгкий Бизнес — открытие находки">
+ <div class="intro-center">
+  <div class="intro-emblem" aria-hidden="true">
+   <i class="intro-ring"></i><i class="intro-ring r2"></i><i class="intro-ring r3"></i>
+   <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M24 4 43 24 24 44 5 24 24 4Z" stroke="currentColor" stroke-width="1.15"/>
+    <path d="M24 4v40M5 24h38M12 12l24 24M36 12 12 36" stroke="currentColor" stroke-opacity=".48" stroke-width=".8"/>
+    <circle cx="24" cy="24" r="4" fill="currentColor"/>
+   </svg>
+  </div>
+  <div class="intro-kicker">Лёгкий Бизнес · private collection</div>
+  <div class="intro-title">Одна находка.<br><span>Новая возможность.</span></div>
+  <div class="intro-sub">Материал подготовлен. Доступ открыт.</div>
+  <div class="intro-progress"></div>
+ </div>
+</div>
+
+<div class="reading-progress" aria-hidden="true"><i id="readingProgress"></i></div>
+<div class="pointer-light" aria-hidden="true"></div>
+<div class="wrap">
+<header class="top">
+ <a class="brand" href="#" aria-label="Лёгкий Бизнес">
+  <span class="brand-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4.5 16.8 11.8 3.2l7.7 13.6-7.7 4-7.3-4Z" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/><path d="m4.5 16.8 7.3-2.7 7.7 2.7M11.8 3.2v10.9" stroke="currentColor" stroke-width="1.2"/><path d="m15.4 6.1 3.3-3.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></span>
+  <span><span class="brand-title">Лёгкий Бизнес</span><span class="brand-sub">Закрытая витрина проектов</span></span>
+ </a>
+ <div class="top-right"><span>Private collection</span><span class="live-indicator"><i class="live-dot"></i> Your access / active</span></div>
+</header>
+
+<section class="hero">
+ <div class="hero-content">
+  <div class="hero-copy">
+   <div class="overline">Private find · 001 · B2B systems</div>
+   <!-- __TITLE__ -->
+   <h1>lead-<span class="line2">pipeline</span></h1>
+   <!-- /__TITLE__ -->
+   <p class="hero-desc">Техническая основа для бизнеса на лидогенерации. Не продавать код — продавать компаниям управляемый поток потенциальных клиентов.</p>
+   <div class="hero-foot"><span class="status-pill"><i></i> Находка открыта · эксклюзив</span><small>Подготовлено для покупателя</small></div>
+  </div>
+  <div class="art-wrap">
+   <div class="art-glow"></div>
+   <span class="art-label label-a">01 / signal</span><span class="art-label label-b">02 / value</span><span class="art-label label-c">Private asset · 2026</span>
+   <svg class="art" viewBox="0 0 760 470" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Абстрактная визуализация найденной бизнес-возможности">
+    <defs>
+     <linearGradient id="crystal" x1="210" y1="70" x2="560" y2="400" gradientUnits="userSpaceOnUse"><stop stop-color="#E8FFC1" stop-opacity=".85"/><stop offset=".42" stop-color="#A7D66B" stop-opacity=".24"/><stop offset="1" stop-color="#D3F58A" stop-opacity=".04"/></linearGradient>
+     <radialGradient id="centerGlow"><stop stop-color="#D3F58A" stop-opacity=".34"/><stop offset="1" stop-color="#D3F58A" stop-opacity="0"/></radialGradient>
+     <filter id="softGlow" x="80" y="-10" width="600" height="500" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+    </defs>
+    <circle cx="380" cy="235" r="175" fill="url(#centerGlow)" filter="url(#softGlow)"/>
+    <g opacity=".25" stroke="#D3F58A"><circle cx="380" cy="235" r="204" stroke-dasharray="1 9"/><circle cx="380" cy="235" r="160" stroke-dasharray="2 8"/><circle cx="380" cy="235" r="119" stroke-dasharray="1 7"/></g>
+    <g class="orbit" stroke="#D3F58A" stroke-opacity=".46"><ellipse cx="380" cy="235" rx="270" ry="92" transform="rotate(-28 380 235)"/><ellipse cx="380" cy="235" rx="245" ry="112" transform="rotate(49 380 235)" stroke-opacity=".22"/></g>
+    <g class="orbit reverse" stroke="#D3F58A" stroke-opacity=".25"><ellipse cx="380" cy="235" rx="205" ry="142" transform="rotate(15 380 235)" stroke-dasharray="3 9"/><path d="M125 235h510M380 4v462" stroke-opacity=".16" stroke-dasharray="2 10"/></g>
+    <g class="core-breathe">
+     <path d="m380 75 119 92-29 153-90 75-90-75-29-153 119-92Z" fill="url(#crystal)" fill-opacity=".12" stroke="#D3F58A" stroke-opacity=".8" stroke-width="1.2"/>
+     <path d="m380 75 0 320m-119-228 119 61 119-61m-148 214 29-153 29 153m-148-214 90 61 90-61" stroke="#D3F58A" stroke-opacity=".5" stroke-width="1"/>
+     <path d="m380 75 90 214-90 106-90-106 90-214Z" fill="url(#crystal)" fill-opacity=".13"/>
+     <path d="m261 167 119 61 119-61M290 289l90-61 90 61" stroke="#E4FFC0" stroke-opacity=".7"/>
+     <circle cx="380" cy="228" r="5" fill="#E9FFC7"/><circle cx="380" cy="228" r="17" stroke="#D3F58A" stroke-opacity=".4"/>
+    </g>
+    <g class="spark"><circle cx="150" cy="127" r="3" fill="#D3F58A"/><circle cx="150" cy="127" r="10" stroke="#D3F58A" stroke-opacity=".25"/></g>
+    <g class="spark s2"><circle cx="588" cy="328" r="2.5" fill="#D3F58A"/><circle cx="588" cy="328" r="9" stroke="#D3F58A" stroke-opacity=".25"/></g>
+    <g class="spark s3"><circle cx="570" cy="110" r="2" fill="#D3F58A"/><circle cx="570" cy="110" r="8" stroke="#D3F58A" stroke-opacity=".25"/></g>
+    <path d="M151 127 218 150M588 328l-53-24M570 110l-39 28" stroke="#D3F58A" stroke-opacity=".35" stroke-dasharray="2 5"/>
+    <g fill="#A4B394" font-family="monospace" font-size="8" letter-spacing="1.4"><text x="104" y="115">DISCOVER</text><text x="590" y="348">EXTRACT</text><text x="575" y="96">BUILD VALUE</text></g>
+   </svg>
+  </div>
+ </div>
+ <div class="hero-meta">
+  <div class="meta"><span class="meta-label">Формат</span><span class="meta-value">Open-source asset</span></div>
+  <div class="meta"><span class="meta-label">Бизнес-модель</span><span class="meta-value">Service → SaaS</span></div>
+  <div class="meta"><span class="meta-label">Лицензия</span><span class="meta-value">MIT · демо-значение</span></div>
+  <div class="meta"><span class="meta-label">Исходник</span><span class="meta-value"><a href="https://github.com/example/lead-pipeline">GitHub ↗</a></span></div>
+ </div>
+ <div class="scroll-cue">Прокрути, чтобы изучить находку</div>
+</section>
+
+<section class="body-shell">
+ <div class="section-intro">
+  <div><div class="section-index">FIELD REPORT / 001</div><h2>За что здесь<br>можно брать деньги.</h2></div>
+  <p>Мы смотрим на проект не глазами разработчика. Нас интересует, какую задачу он снимает с бизнеса, кто за это платит и как превратить техническую основу в понятное предложение.</p>
+ </div>
+ <div class="content-grid">
+  <aside class="side-note">
+   <div class="side-note-label">Навигация по разбору</div>
+   <a href="#what">01 — Что это</a><a href="#doing">02 — Что делает</a><a href="#audience">03 — Кому нужно</a><a href="#payer">04 — Кто платит</a><a href="#business">05 — Монетизация</a><a href="#risk">06 — Риски</a><a href="#source">07 — Исходники</a>
+   <div class="side-note-box">Покупательский экземпляр. Сохрани файл — он открывается локально, без подключения к сервисам.</div>
+  </aside>
+
+  <article class="markdown-body">
+   <!-- __BODY__ -->
+   <!-- НАЧАЛО ДИНАМИЧЕСКОЙ ЗОНЫ: сюда программно подставляется HTML, отрендеренный из Markdown -->
+   <h2 id="what">Что это</h2>
+   <p><strong>lead-pipeline</strong> — демонстрационное название open-source пайплайна для автоматизации холодных B2B-продаж. В одном процессе соединены поиск компаний через Google Maps, подготовка базы, отправка персонализированных писем и отслеживание ответов.</p>
+   <p>Идея не в том, чтобы продать архив с кодом. На этой основе можно упаковать сервис или агентскую услугу для компаний, которым нужны новые клиенты, но не нужна ещё одна техническая задача внутри команды.</p>
+
+   <h2 id="doing">Что реально делает</h2>
+   <ul>
+    <li><strong>Находит компании.</strong> Собирает организации по выбранной нише и географии из доступных источников.</li>
+    <li><strong>Готовит контакты.</strong> Структурирует данные для проверки, сегментации и дальнейшей работы.</li>
+    <li><strong>Запускает касания.</strong> Формирует персонализированные письма и управляет последовательностью отправки.</li>
+    <li><strong>Фиксирует реакцию.</strong> Помогает отслеживать статусы и ответы без разрозненных таблиц.</li>
+   </ul>
+   <blockquote><p>Это не автономный продавец и не гарантия заявок. Система сокращает ручные операции; качество базы, предложения и коммуникации по-прежнему определяет человек.</p></blockquote>
+
+   <h2 id="audience">Кому это может быть нужно</h2>
+   <p>Наиболее понятная аудитория — небольшие B2B-команды, которым нужен постоянный поиск потенциальных клиентов, но которые не хотят самостоятельно собирать и поддерживать технический стек.</p>
+   <ul><li>Маркетинговые агентства, продающие лидогенерацию как услугу.</li><li>Локальные подрядчики и интеграторы, которым нужны компании в конкретном регионе.</li><li>Небольшие SaaS-команды, тестирующие новые отрасли и сегменты.</li></ul>
+
+   <h2 id="payer">Кто платит</h2>
+   <p>Платит владелец бизнеса, руководитель продаж или маркетолог. Он покупает не парсер и не Python-скрипт, а <strong>понятный процесс получения и обработки потенциальных клиентов</strong>.</p>
+   <p>Для клиента ценность — экономия времени команды, регулярность поиска и прозрачность работы с контактами. Продавать лучше именно этот результат, а не технические функции.</p>
+
+   <h2 id="business">Как монетизировать</h2>
+   <p>Разумный первый шаг — не строить большой SaaS, а проверить спрос на услугу в одной нише. Сначала сопровождать несколько кампаний, понять экономику и только затем автоматизировать клиентский интерфейс.</p>
+   <div class="model-card">
+    <div class="model-kicker">Business model / first offer</div>
+    <h3>Лидогенерация<br>как услуга</h3>
+    <p>Ты берёшь на себя настройку и ведение процесса. Клиент получает согласованный объём работы и регулярный отчёт, а не архив с инструкцией по установке.</p>
+    <div class="model-stats"><div><small>Клиент</small><b>Малый B2B-бизнес</b></div><div><small>Оплата</small><b>Запуск + абонентская плата</b></div><div><small>Результат</small><b>Кампании и отчётность</b></div></div>
+   </div>
+   <p>Альтернативы — облачный сервис по подписке или внутренний инструмент собственного агентства. Но начинать проще с одного сегмента: например, одного типа подрядчиков в одном регионе. Так легче проверить спрос и посчитать стоимость привлечения клиента.</p>
+
+   <h2 id="risk">Главные риски</h2>
+   <div class="risk"><div class="risk-head"><i>!</i> Проверить до запуска</div><p>Доступность источников данных и их правила использования; ограничения почтовых провайдеров; качество контактов; требования к персональным данным и коммерческим рассылкам в целевых странах. Без этого автоматизация может увеличить не продажи, а количество проблем.</p></div>
+   <ul><li>Правила платформ и доступность данных могут меняться.</li><li>Массовая отправка и плохая база вредят репутации домена.</li><li>Сервис требует поддержки, мониторинга и обработки исключений.</li><li>Спрос нужно подтвердить разговорами с потенциальными клиентами, а не предполагать.</li></ul>
+   <blockquote><p>Главная неопределённость здесь коммерческая: готовы ли конкретные компании регулярно платить за такую услугу и сколько стоит обеспечить им результат.</p></blockquote>
+
+   <h2 id="source">Исходники</h2>
+   <p>В реальном разборе здесь указываются проверенный репозиторий, лицензия, дата последнего коммита, зависимости и инструкция по запуску. Здесь используется условный адрес <code>github.com/example/lead-pipeline</code> исключительно для демонстрации вёрстки.</p>
+   <p><strong>Важно:</strong> ссылка и лицензия в демо не подтверждают существование или характеристики конкретного репозитория. Их нельзя использовать как факт при продаже находки.</p>
+   <!-- КОНЕЦ ДИНАМИЧЕСКОЙ ЗОНЫ -->
+   <!-- /__BODY__ -->
+  </article>
+ </div>
+</section>
+
+<section class="end-card reveal-block">
+ <div class="end-inner">
+  <div class="end-kicker">Твой следующий шаг · вместе с Алиной</div>
+  <h2>Хорошая находка.<br>Давай проверим,<br>можно ли на ней заработать.</h2>
+  <p>Алина поможет превратить идею в план: выбрать нишу, сформулировать предложение, найти первых потенциальных клиентов и разложить запуск на конкретные действия. Без необходимости становиться разработчиком.</p>
+  <div class="end-bottom"><small>Это продолжение твоего разбора. Начни с одного слова в чате.</small><a class="invite" href="https://t.me/your_bot">НАПИСАТЬ «ПОГНАЛИ» <span>↗</span></a></div>
+ </div>
+</section>
+<div class="disclaimer"><span style="color:var(--lime)">✳</span><span><b>Важно:</b> разбор — бизнес-гипотеза на проверенных данных, не гарантия дохода. Проверяй спрос, ограничения и экономику до вложений в запуск.</span></div>
+<footer class="footer"><span>ЛЁГКИЙ БИЗНЕС · PRIVATE FIND SERIES</span><span>Личный экземпляр покупателя · 2026</span></footer>
+</div>
+
+<script>
+(() => {
+ const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const root = document.documentElement;
+ const progress = document.getElementById('readingProgress');
+ const light = document.querySelector('.pointer-light');
+ const scene = document.getElementById('scene3d');
+ let pointerX = 0, pointerY = 0, raf = 0;
+
+ const updateScroll = () => {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  if (progress) progress.style.width = (max > 0 ? scrollY / max * 100 : 0) + '%';
+ };
+ addEventListener('scroll', updateScroll, {passive:true}); updateScroll();
+
+ if (!reduce && matchMedia('(pointer:fine)').matches) {
+  addEventListener('pointermove', e => {
+   pointerX = e.clientX; pointerY = e.clientY;
+   root.style.setProperty('--mx', pointerX + 'px');
+   root.style.setProperty('--my', pointerY + 'px');
+   if (!raf) raf = requestAnimationFrame(() => {
+    const r = scene && scene.getBoundingClientRect();
+    if (r && pointerX >= r.left && pointerX <= r.right && pointerY >= r.top && pointerY <= r.bottom) {
+     const x = (pointerX - r.left) / r.width - .5;
+     const y = (pointerY - r.top) / r.height - .5;
+     scene.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 8}deg)`;
+    } else if (scene) scene.style.transform = '';
+    raf = 0;
+   });
+  }, {passive:true});
+ }
+
+ const revealTargets = document.querySelectorAll(
+  '.markdown-body h2,.markdown-body>p,.markdown-body>ul,.markdown-body>blockquote,.model-card,.risk,.end-card,.signal-strip'
+ );
+ revealTargets.forEach(el => el.classList.add('js-reveal'));
+ if ('IntersectionObserver' in window && !reduce) {
+  const observer = new IntersectionObserver(entries => {
+   entries.forEach(entry => {
+    if (entry.isIntersecting) {
+     entry.target.classList.add('is-visible');
+     observer.unobserve(entry.target);
+    }
+   });
+  }, {threshold:.12,rootMargin:'0px 0px -35px 0px'});
+  revealTargets.forEach(el => observer.observe(el));
+ } else revealTargets.forEach(el => el.classList.add('is-visible'));
+
+ // A restrained particle constellation: depth, drift and occasional connections.
+ const canvas = document.getElementById('particleField');
+ if (canvas && !reduce) {
+  const ctx = canvas.getContext('2d');
+  let w=0,h=0,dpr=1,points=[],frame=0;
+  const resize = () => {
+   const box = canvas.getBoundingClientRect();
+   dpr = Math.min(devicePixelRatio || 1, 2); w=box.width; h=box.height;
+   canvas.width=Math.round(w*dpr); canvas.height=Math.round(h*dpr);
+   ctx.setTransform(dpr,0,0,dpr,0,0);
+   const count = Math.max(34,Math.min(76,Math.round(w/8)));
+   points = Array.from({length:count},()=>({
+    x:Math.random()*w,y:Math.random()*h,z:.25+Math.random()*.75,
+    vx:(Math.random()-.5)*.16,vy:(Math.random()-.5)*.16,r:.5+Math.random()*1.25,
+    phase:Math.random()*Math.PI*2
+   }));
+  };
+  const draw = () => {
+   frame++;ctx.clearRect(0,0,w,h);
+   for(let i=0;i<points.length;i++){
+    const p=points[i];p.x+=p.vx;p.y+=p.vy;
+    if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;
+    const alpha=(.2+.22*Math.sin(frame*.012+p.phase))*p.z;
+    for(let j=i+1;j<points.length;j++){
+     const q=points[j],dx=p.x-q.x,dy=p.y-q.y,dist=Math.hypot(dx,dy);
+     if(dist<95){ctx.strokeStyle=`rgba(205,244,158,${(1-dist/95)*.12*Math.min(p.z,q.z)})`;ctx.lineWidth=.65;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}
+    }
+    ctx.fillStyle=`rgba(224,255,190,${alpha})`;ctx.beginPath();ctx.arc(p.x,p.y,p.r*p.z,0,Math.PI*2);ctx.fill();
+   }
+   requestAnimationFrame(draw);
+  };
+  resize();addEventListener('resize',resize,{passive:true});draw();
+ }
+})();
+</script>
+
+</body>
+</html>

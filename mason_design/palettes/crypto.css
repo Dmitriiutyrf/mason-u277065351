@@ -1,0 +1,10 @@
+/* palette: crypto */
+:root {
+  --bg: #090f10; --bg-2: #101b1b; --surface: #162222;
+  --text: #eafff4; --text-dim: #9ebcb8;
+  --accent: #72ffbc; --accent-2: #008e86; --accent-contrast: #061411;
+  --border: #294042; --radius: 12px; --radius-sm: 6px;
+  --shadow: 0 2px 10px #eafff40c, 0 24px 56px -20px #eafff442;
+  --grad: radial-gradient(ellipse at 76% 18%, #008e8682, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #72ffbc2a, transparent 60%), #101b1b;
+}

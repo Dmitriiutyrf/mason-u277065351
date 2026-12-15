@@ -1,0 +1,12 @@
+<!-- компонент: отзывы -->
+<style>
+.tst{padding:96px 5vw;max-width:1200px;margin:0 auto}
+.tst h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--text);margin:0 0 48px;text-align:center}
+.tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tst-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px}
+.tst-card .stars{color:var(--accent);letter-spacing:3px;margin-bottom:16px}
+.tst-card p{color:var(--text);font-size:1rem;line-height:1.6;margin:0 0 20px;font-style:italic}
+.tst-card .who{color:var(--text-dim);font-size:.9rem;font-weight:600}
+@media(max-width:860px){.tst-grid{grid-template-columns:1fr}}
+</style>
+<section class="tst"><h2>ОТЗЫВЫ</h2><div class="tst-grid"><div class="tst-card"><div class="stars">★★★★★</div><p>«Текст отзыва клиента.»</p><span class="who">Имя — роль</span></div><div class="tst-card"><div class="stars">★★★★★</div><p>«Отзыв.»</p><span class="who">Имя — роль</span></div><div class="tst-card"><div class="stars">★★★★★</div><p>«Отзыв.»</p><span class="who">Имя — роль</span></div></div></section>

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>БРИТВА — Парикмахерская</title>
+<link rel="stylesheet" href="../palettes/barber-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.shop h1{font:700 min(17.6vw,315px)/1.12 var(--wide);letter-spacing:-.079em;text-align:center;white-space:nowrap}
+.shop .line{border-bottom:0}.shop .line:last-child{border-top:0;border-bottom:3px double}
+.triptych{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:1vw;margin-top:-1vw;position:relative}
+.triptych img{height:37vh;filter:grayscale(1) sepia(.2)}
+.triptych img:nth-child(2){object-position:50% 32%}
+.shop em{font:italic 500 clamp(1.2rem,2vw,2.4rem) var(--book)}
+.story h2{font-family:var(--tall);text-transform:uppercase}.brand{font-family:var(--tall)}
+@media(max-width:800px){.triptych{grid-template-columns:1fr 2fr}.triptych img:last-child{display:none}.shop .line:last-child{justify-content:center}.shop h1{margin:.25em 0}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">Б/Р</a>
+<div class="jump"><a href="#story">Инструменты</a><a href="#details">Услуги</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage shop wrap">
+<div class="line mono">Казань · Барбершоп <span>с 2016 года</span></div>
+<h1>БРИТВА</h1>
+<div class="triptych"><img class="photo" src="media/8.webp" alt="Бритьё"> <img class="photo" src="media/frame-4.webp" alt="Мужской портрет"> <img class="photo" src="media/9.webp" alt="Интерьер"></div>
+<div class="line"><em>Мужская парикмахерская</em><a class="action" href="#details">Выбрать услугу</a><small>Без выходных / 10–21</small></div>
+</section>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-6.webp" alt="Ножницы, помазок и бритва">
+<div class="flow"><div class="mono">02 / Ремесло</div><h2>Ножницы вместо насадок</h2><p>Проверяем, как ложатся волосы без укладки. Подбираем силуэт под естественный рост, а в конце показываем, как повторить его дома.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Парикмахерская</small>
+<h2>Работа мастера</h2>
+<div class="split"><style>
+.switch [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem}
+.switch button{font:inherit;padding:.8em 1.25em;cursor:pointer;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+.switch [aria-selected=true]{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}
+.switch article{padding:2rem 0;line-height:1.6;max-width:54ch}
+.switch strong{display:block;font-size:1.8em;line-height:1.2;margin-bottom:.6em}
+</style>
+<section class="switch"><div role="tablist" aria-label="Варианты"><button type="button">Волосы</button><button type="button">Борода</button><button type="button">Вместе</button></div>
+<article><strong>Стрижка / 1 800 ₽</strong>Консультация, мытьё, стрижка и укладка. 60 минут.</article>
+<article><strong>Контур / 1 100 ₽</strong>Форма и уход с горячим полотенцем. 30 минут.</article>
+<article><strong>Комплекс / 2 600 ₽</strong>Полтора часа на стрижку и оформление бороды.</article>
+</section>
+<script>
+((el)=>{
+  const buttons=[...el.querySelectorAll('button')],panels=el.querySelectorAll('article');
+  const prefix='switch-'+document.querySelectorAll('.switch').length+'-';
+  function show(i){
+    buttons.forEach((b,j)=>{
+      b.tabIndex=i===j?0:-1;b.setAttribute('aria-selected',i===j);
+      panels[j].hidden=i!==j;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    const p=panels[i];b.id=prefix+i;p.id=b.id+'-panel';p.tabIndex=0;
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',p.id);
+    p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>show(i);
+    b.onkeydown=e=>{
+      const n=buttons.length;
+      const j={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(j!==undefined){e.preventDefault();show(j);buttons[j].focus()}
+    };
+  });
+  show(0);
+})(document.currentScript.previousElementSibling);
+</script>
+<img src="media/9.webp" alt="Рабочие места"></div><style>
+.marks{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-around;gap:2rem;padding:3rem 0;color:var(--text-dim);border-block:1px solid var(--border);font:700 clamp(1.3rem,3vw,3rem) Georgia,serif}
+.marks b{font:900 1em sans-serif;letter-spacing:-.08em}
+.marks span{font:600 .68em monospace;letter-spacing:.28em}
+.marks em{border:2px solid;border-radius:50%;padding:.25em .8em;transform:rotate(-9deg)}
+</style>
+<div class="marks" aria-label="Пример марок ухода"><i>Forma</i><b>unit/01</b><span>NORD</span><em>orbit</em></div>
+
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">БРИТВА ↑</a><small>Демо / Парикмахерская</small></div><a class="action" href="mailto:hello@barber.example">Выбрать время</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+/* palette: warm-cafe — скопируй блок в :root своей страницы */
+:root {
+  --bg: #faf6f0; --bg-2: #f3ece2; --surface: #ffffff;
+  --text: #2b2118; --text-dim: #7a6a58;
+  --accent: #b46a3c; --accent-2: #d99a5b; --accent-contrast: #ffffff;
+  --border: #e6d9c8; --radius: 20px; --radius-sm: 14px;
+  --shadow: 0 12px 40px -12px rgba(43,33,24,.18);
+  --grad: linear-gradient(135deg,#f3e2cf,#e8c9a8);
+}

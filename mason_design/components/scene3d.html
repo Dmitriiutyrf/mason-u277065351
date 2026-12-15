@@ -1,0 +1,117 @@
+<!-- компонент: CSS-3D сцена — куб-кристалл, орбиты, скан, частицы, наклон за курсором -->
+<style>
+.scene3d{position:relative;width:100%;min-height:430px;display:grid;place-items:center;transform-style:preserve-3d;perspective:1000px;pointer-events:none;transition:transform .22s ease-out}
+.scene-aura{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 16%,transparent),color-mix(in srgb,var(--accent) 6%,transparent) 42%,transparent 72%);filter:blur(22px);animation:auraPulse 6s ease-in-out infinite}
+.particle-field{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.crystal3d{position:relative;width:190px;height:190px;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(34deg);animation:crystalFloat 8s ease-in-out infinite;z-index:2}
+.crystal-face{position:absolute;inset:0;border:1px solid color-mix(in srgb,var(--accent) 68%,transparent);background:linear-gradient(135deg,color-mix(in srgb,var(--accent-2) 14%,transparent),color-mix(in srgb,var(--accent) 3%,transparent) 48%,color-mix(in srgb,var(--accent-2) 9%,transparent));backdrop-filter:blur(1px);box-shadow:inset 0 0 35px color-mix(in srgb,var(--accent) 6%,transparent),0 0 24px color-mix(in srgb,var(--accent) 6%,transparent);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.face-front{transform:translateZ(66px)}
+.face-back{transform:rotateY(180deg) translateZ(66px)}
+.face-left{transform:rotateY(-90deg) translateZ(66px)}
+.face-right{transform:rotateY(90deg) translateZ(66px)}
+.face-top{transform:rotateX(90deg) translateZ(66px)}
+.face-bottom{transform:rotateX(-90deg) translateZ(66px)}
+.crystal-core{position:absolute;left:50%;top:50%;width:68px;height:68px;transform:translate(-50%,-50%) translateZ(8px) rotate(45deg);border:1px solid color-mix(in srgb,var(--accent-2) 90%,transparent);background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--accent-2) 75%,transparent),color-mix(in srgb,var(--accent) 18%,transparent) 30%,color-mix(in srgb,var(--accent) 6%,transparent) 72%);box-shadow:0 0 30px color-mix(in srgb,var(--accent) 30%,transparent),inset 0 0 24px color-mix(in srgb,var(--accent-2) 30%,transparent);animation:corePulse 4s ease-in-out infinite}
+.crystal-core span{position:absolute;inset:12px;border:1px solid color-mix(in srgb,var(--accent-2) 75%,transparent)}
+.crystal-core i{position:absolute;width:8px;height:8px;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%);background:var(--accent-2);box-shadow:0 0 22px 8px color-mix(in srgb,var(--accent) 65%,transparent)}
+.scene-orbit{position:absolute;width:74%;height:28%;border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:50%;transform-style:preserve-3d;box-shadow:0 0 24px color-mix(in srgb,var(--accent) 4%,transparent);animation:orbit3d 18s linear infinite;z-index:1}
+.scene-orbit i,.scene-orbit b{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 14px 3px color-mix(in srgb,var(--accent) 80%,transparent)}
+.scene-orbit i{left:10%;top:18%}.scene-orbit b{right:12%;bottom:16%;width:3px;height:3px}
+.orbit-one{transform:rotateX(68deg) rotateZ(-28deg)}
+.orbit-two{width:64%;height:48%;transform:rotateY(64deg) rotateZ(25deg);animation-duration:24s;animation-direction:reverse;opacity:.7}
+.orbit-three{width:86%;height:20%;transform:rotateX(76deg) rotateZ(70deg);animation-duration:31s;opacity:.5}
+.scene-scan{position:absolute;width:55%;height:1px;top:50%;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent-2) 70%,transparent),transparent);box-shadow:0 0 16px color-mix(in srgb,var(--accent) 45%,transparent);animation:scanMove 5.5s ease-in-out infinite;z-index:2}
+.scene-coordinate{position:absolute;color:color-mix(in srgb,var(--text-dim) 70%,transparent);font:8px ui-monospace,Consolas,monospace;letter-spacing:.16em;z-index:2}
+.coord-a{left:5%;top:25%}.coord-b{right:2%;bottom:24%}
+.scene-crosshair{position:absolute;right:13%;top:18%;font:24px/1 ui-monospace,Consolas,monospace;color:color-mix(in srgb,var(--accent) 65%,transparent);animation:crossPulse 3s ease-in-out infinite;z-index:2}
+@keyframes crystalFloat{0%,100%{transform:translateY(0) rotateX(-24deg) rotateY(34deg)}50%{transform:translateY(-13px) rotateX(-18deg) rotateY(48deg)}}
+@keyframes corePulse{0%,100%{filter:brightness(.85);box-shadow:0 0 22px color-mix(in srgb,var(--accent) 22%,transparent),inset 0 0 24px color-mix(in srgb,var(--accent-2) 22%,transparent)}50%{filter:brightness(1.35);box-shadow:0 0 42px color-mix(in srgb,var(--accent) 48%,transparent),inset 0 0 30px color-mix(in srgb,var(--accent-2) 42%,transparent)}}
+@keyframes orbit3d{to{rotate:0 0 1 360deg}}
+@keyframes auraPulse{0%,100%{transform:scale(.88);opacity:.65}50%{transform:scale(1.13);opacity:1}}
+@keyframes scanMove{0%,100%{transform:translateY(-105px);opacity:0}20%,80%{opacity:.8}50%{transform:translateY(105px)}}
+@keyframes crossPulse{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@media(max-width:650px){
+ .scene3d{min-height:320px}.crystal3d{width:145px;height:145px}.face-front{transform:translateZ(50px)}.face-back{transform:rotateY(180deg) translateZ(50px)}.face-left{transform:rotateY(-90deg) translateZ(50px)}.face-right{transform:rotateY(90deg) translateZ(50px)}.face-top{transform:rotateX(90deg) translateZ(50px)}.face-bottom{transform:rotateX(-90deg) translateZ(50px)}
+ .scene-coordinate{font-size:6px}.scene-crosshair{right:7%}
+}
+@media(prefers-reduced-motion:reduce){.crystal3d,.scene-orbit,.scene-aura,.scene-scan,.scene-crosshair{animation:none!important}}
+</style>
+<div class="scene3d">
+ <div class="scene-aura"></div>
+ <canvas class="particle-field" aria-hidden="true"></canvas>
+ <div class="scene-orbit orbit-one"><i></i><b></b></div>
+ <div class="scene-orbit orbit-two"><i></i><b></b></div>
+ <div class="scene-orbit orbit-three"><i></i><b></b></div>
+ <div class="crystal3d">
+  <div class="crystal-face face-front"></div><div class="crystal-face face-back"></div>
+  <div class="crystal-face face-left"></div><div class="crystal-face face-right"></div>
+  <div class="crystal-face face-top"></div><div class="crystal-face face-bottom"></div>
+  <div class="crystal-core"><span></span><i></i></div>
+ </div>
+ <div class="scene-scan"></div>
+ <span class="scene-coordinate coord-a">LOCK / 48.2dB</span>
+ <span class="scene-coordinate coord-b">ASSET / 001 · LIVE</span>
+ <div class="scene-crosshair">+</div>
+</div>
+<script>
+(() => {
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (reduce) return;
+ const scene = document.querySelector('.scene3d');
+ if (!scene) return;
+ // наклон сцены за курсором
+ let raf = 0;
+ if (matchMedia('(pointer:fine)').matches) {
+  addEventListener('pointermove', e => {
+   if (raf) return;
+   raf = requestAnimationFrame(() => {
+    const r = scene.getBoundingClientRect();
+    if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
+     const x = (e.clientX - r.left) / r.width - .5;
+     const y = (e.clientY - r.top) / r.height - .5;
+     scene.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 8}deg)`;
+    } else scene.style.transform = '';
+    raf = 0;
+   });
+  }, {passive:true});
+ }
+ // созвездие частиц
+ const canvas = scene.querySelector('.particle-field');
+ if (!canvas) return;
+ const ctx = canvas.getContext('2d');
+ let w = 0, h = 0, points = [], frame = 0;
+ const accentRGB = () => {
+  const c = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#d3f58a';
+  const m = c.match(/#(..)(..)(..)/); return m ? `${parseInt(m[1],16)},${parseInt(m[2],16)},${parseInt(m[3],16)}` : '211,245,138';
+ };
+ let rgb = accentRGB();
+ const resize = () => {
+  const box = canvas.getBoundingClientRect();
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  w = box.width; h = box.height;
+  canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const count = Math.max(34, Math.min(76, Math.round(w / 8)));
+  points = Array.from({length: count}, () => ({
+   x: Math.random() * w, y: Math.random() * h, z: .25 + Math.random() * .75,
+   vx: (Math.random() - .5) * .16, vy: (Math.random() - .5) * .16,
+   r: .5 + Math.random() * 1.25, phase: Math.random() * Math.PI * 2
+  }));
+ };
+ const draw = () => {
+  frame++; ctx.clearRect(0, 0, w, h);
+  for (let i = 0; i < points.length; i++) {
+   const p = points[i]; p.x += p.vx; p.y += p.vy;
+   if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
+   const alpha = (.2 + .22 * Math.sin(frame * .012 + p.phase)) * p.z;
+   for (let j = i + 1; j < points.length; j++) {
+    const q = points[j], dx = p.x - q.x, dy = p.y - q.y, dist = Math.hypot(dx, dy);
+    if (dist < 95) { ctx.strokeStyle = `rgba(${rgb},${(1 - dist / 95) * .12 * Math.min(p.z, q.z)})`; ctx.lineWidth = .65; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
+   }
+   ctx.fillStyle = `rgba(${rgb},${alpha})`; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * p.z, 0, Math.PI * 2); ctx.fill();
+  }
+  requestAnimationFrame(draw);
+ };
+ resize(); addEventListener('resize', () => { rgb = accentRGB(); resize(); }, {passive:true}); draw();
+})();
+</script>

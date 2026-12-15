@@ -1,0 +1,34 @@
+<style>
+.switch [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem}
+.switch button{font:inherit;padding:.8em 1.25em;cursor:pointer;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+.switch [aria-selected=true]{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}
+.switch article{padding:2rem 0;line-height:1.6;max-width:54ch}
+.switch strong{display:block;font-size:1.8em;line-height:1.2;margin-bottom:.6em}
+</style>
+<section class="switch"><div role="tablist" aria-label="Варианты"><button type="button">Утро</button><button type="button">Вечер</button></div>
+<article><strong>08:00</strong>Встречаем рассвет на берегу.</article>
+<article><strong>18:30</strong>Провожаем солнце с перевала.</article></section>
+<script>
+((el)=>{
+  const buttons=[...el.querySelectorAll('button')],panels=el.querySelectorAll('article');
+  const prefix='switch-'+document.querySelectorAll('.switch').length+'-';
+  function show(i){
+    buttons.forEach((b,j)=>{
+      b.tabIndex=i===j?0:-1;b.setAttribute('aria-selected',i===j);
+      panels[j].hidden=i!==j;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    const p=panels[i];b.id=prefix+i;p.id=b.id+'-panel';p.tabIndex=0;
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',p.id);
+    p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>show(i);
+    b.onkeydown=e=>{
+      const n=buttons.length;
+      const j={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(j!==undefined){e.preventDefault();show(j);buttons[j].focus()}
+    };
+  });
+  show(0);
+})(document.currentScript.previousElementSibling);
+</script>

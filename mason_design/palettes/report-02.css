@@ -1,0 +1,9 @@
+/* palette: private-find — скопируй блок в :root своей страницы */
+:root {
+  --bg: #080a08; --bg-2: #0e110e; --surface: rgba(255,255,255,.035);
+  --text: #f3f5ed; --text-dim: #a3ad9c;
+  --accent: #d3f58a; --accent-2: #e8ffc1; --accent-contrast: #17200f;
+  --border: rgba(230,240,220,.13); --radius: 2px; --radius-sm: 0px;
+  --shadow: 0 12px 35px rgba(211,245,138,.16);
+  --grad: linear-gradient(125deg,#151d12,#0d100c 72%);
+}

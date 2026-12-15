@@ -1,0 +1,35 @@
+<!-- компонент: path-scroll — объект летит по SVG-пути от скролла страницы -->
+<style>
+.pscene{position:relative;min-height:60vh;padding:40px 0;overflow:hidden}
+.pscene svg{position:absolute;inset:0;width:100%;height:100%}
+.pscene path{stroke:var(--border);fill:none;stroke-width:1;stroke-dasharray:3 7}
+.pship{position:absolute;left:0;top:0;width:14px;height:14px;offset-path:path("M -40 300 C 200 80, 480 460, 760 160 S 1200 320, 1500 120");offset-rotate:auto;will-change:offset-distance}
+.pship i{position:absolute;inset:0;background:var(--accent);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 16px var(--accent)}
+.pship:after{content:"";position:absolute;inset:-12px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:50%}
+.ps-label{position:absolute;color:var(--text-dim);font:9px ui-monospace,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase}
+@supports not (offset-path:path("M 0 0")){.pscene svg,.pship{display:none}}
+</style>
+<section class="pscene">
+ <svg viewBox="0 0 1500 400" preserveAspectRatio="none" aria-hidden="true"><path d="M -40 300 C 200 80, 480 460, 760 160 S 1200 320, 1500 120"/></svg>
+ <div class="pship" aria-hidden="true"><i></i></div>
+ <span class="ps-label" style="left:8%;top:22%">waypoint / a</span>
+ <span class="ps-label" style="right:10%;bottom:20%">waypoint / b</span>
+</section>
+<script>
+(() => {
+ const ship = document.querySelector('.pship'), sec = document.querySelector('.pscene');
+ if (!ship || !CSS.supports('offset-path', 'path("M 0 0")')) return;
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (reduce) { ship.style.offsetDistance = '55%'; return; }
+ let ticking = false;
+ const update = () => {
+  ticking = false;
+  const r = sec.getBoundingClientRect();
+  const p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
+  ship.style.offsetDistance = (p * 100) + '%';
+ };
+ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, {passive:true});
+ addEventListener('resize', update, {passive:true});
+ update();
+})();
+</script>

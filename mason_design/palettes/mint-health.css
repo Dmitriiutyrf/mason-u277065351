@@ -1,0 +1,9 @@
+/* palette: mint-health — скопируй блок в :root своей страницы */
+:root {
+  --bg: #f4faf7; --bg-2: #e8f4ee; --surface: #ffffff;
+  --text: #173b2c; --text-dim: #5c7a6c;
+  --accent: #1fa97a; --accent-2: #3cc494; --accent-contrast: #ffffff;
+  --border: #d3e8dd; --radius: 22px; --radius-sm: 14px;
+  --shadow: 0 12px 36px -12px rgba(23,59,44,.16);
+  --grad: linear-gradient(135deg,#c9ecd9,#a4dfc4);
+}

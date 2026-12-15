@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AXIS / 09 — Студия автомобильной съёмки</title>
+<link rel="stylesheet" href="../palettes/auto-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.track{min-height:95svh;display:grid;align-items:end;padding-top:9rem}
+.track:after{content:'';inset:0;position:absolute;z-index:-1;background:linear-gradient(90deg,var(--bg),transparent 68%),linear-gradient(var(--bg),transparent 24% 67%,var(--bg))}
+.track img{object-position:50% 65%}
+.track h1{font:600 clamp(4.3rem,9vw,9.6rem)/.97 var(--tall);text-transform:uppercase;letter-spacing:-.055em;margin:.24em 0}
+.track h1 i{font:italic 500 1.05em/.85 var(--book);text-transform:lowercase}
+.track .line{margin-top:10vh;border-bottom:0}.track .controls{gap:.65rem}
+.story img{clip-path:polygon(10% 0,100% 0,90% 100%,0 100%)}
+#details>img{width:100%}
+@media(max-width:800px){.track img{object-position:58% center}.track .line{margin-top:18vh}.track:after{background:linear-gradient(var(--bg),transparent 75%,var(--bg))}.track .mono{max-width:17ch}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap overlay">
+<a class="brand" href="#start">AXIS<span class="ink">®</span></a>
+<div class="jump"><a href="#story">За кадром</a><a href="#details">Цветокоррекция</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage track" data-slides='[["media/frame-2.webp", "Красный / Maranello"], ["media/2.webp", "Графит / Stuttgart"], ["media/frame-0.webp", "Жёлтый / California"]]'>
+<img class="bleed" src="media/frame-2.webp" alt="Красный спорткар у ворот">
+<div class="wrap">
+<div class="mono">Автомобильная фотография &nbsp; / &nbsp; 2025</div>
+<h1>Скорость<br><i>в покое.</i></h1>
+<a class="action" href="#details">Смотреть обработку</a>
+<div class="line"><span class="mono" data-caption>Красный / Maranello</span><div class="controls"><button aria-label="Предыдущий кадр" data-step="-1">←</button><output>01 / 03</output><button aria-label="Следующий кадр" data-step="1">→</button></div></div>
+</div></section>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-3.webp" alt="Спорткар в светлом зале">
+<div class="flow"><div class="mono">01 / Свет</div><h2>Блик длиной в кузов</h2><p>Сначала ставим отражение, потом камеру. Один длинный источник света подчёркивает линию крыши, второй отделяет колесо от тени.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Студия автомобильной съёмки</small>
+<h2>Цвет в движении</h2>
+<p>Потяните разделитель: от чёрно-белой пробы к холодному вечернему свету.</p><style>
+.compare{position:relative;aspect-ratio:1.6;overflow:hidden;background:var(--bg-2);--cut:50%}
+.compare img,.compare input{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0}
+.compare img+img{clip-path:inset(0 calc(100% - var(--cut)) 0 0);filter:grayscale(1)}
+.compare input{cursor:ew-resize;opacity:0}
+.compare:focus-within{outline:3px solid var(--accent);outline-offset:3px}
+.compare i{position:absolute;left:var(--cut);height:100%;width:2px;background:var(--accent);pointer-events:none}
+.compare i:after{content:'↔';position:absolute;top:50%;transform:translate(-50%,-50%);padding:1rem;border-radius:50%;background:var(--accent);color:var(--accent-contrast)}
+</style>
+<div class="compare"><img src="media/2.webp" alt="После цветокоррекции"><img src="media/2.webp" alt="Монохромный исходник"><i></i><input type="range" aria-label="Сравнить монохром и цвет" value="50" oninput="this.parentElement.style.setProperty('--cut',this.value+'%')"></div>
+<img data-reveal src="media/3.webp" alt="Серия 02 — автомобиль в гараже">
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">AXIS / 09 ↑</a><small>Демо / Студия автомобильной съёмки</small></div><a class="action" href="mailto:hello@auto.example">Обсудить съёмку</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

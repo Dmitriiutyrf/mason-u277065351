@@ -1,0 +1,13 @@
+<!-- компонент: aurora-фон — живой mesh-градиент вместо плоского поля -->
+<style>
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:var(--bg)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;will-change:transform}
+.aurora .a1{width:55vmax;height:55vmax;left:-15%;top:-20%;background:color-mix(in srgb,var(--accent) 22%,transparent);animation:aurA 26s ease-in-out infinite}
+.aurora .a2{width:45vmax;height:45vmax;right:-18%;top:15%;background:color-mix(in srgb,var(--accent-2) 14%,transparent);animation:aurB 33s ease-in-out infinite}
+.aurora .a3{width:50vmax;height:50vmax;left:20%;bottom:-30%;background:color-mix(in srgb,var(--accent) 10%,transparent);animation:aurC 40s ease-in-out infinite}
+@keyframes aurA{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(9vw,6vh) scale(1.12)}66%{transform:translate(-4vw,10vh) scale(.94)}}
+@keyframes aurB{0%,100%{transform:translate(0,0) scale(1)}40%{transform:translate(-10vw,-7vh) scale(1.08)}75%{transform:translate(6vw,-3vh) scale(1.15)}}
+@keyframes aurC{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(7vw,-8vh) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.aurora i{animation:none}}
+</style>
+<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>

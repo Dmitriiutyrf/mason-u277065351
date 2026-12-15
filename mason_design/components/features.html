@@ -1,0 +1,15 @@
+<!-- компонент: преимущества bento-сеткой -->
+<style>
+.feat{padding:96px 5vw;max-width:1200px;margin:0 auto}
+.feat h2{font-size:clamp(1.9rem,4vw,3rem);letter-spacing:-.02em;color:var(--text);margin:0 0 12px}
+.feat>p{color:var(--text-dim);font-size:1.1rem;margin:0 0 48px;max-width:56ch}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.feat-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:32px;transition:transform .3s,box-shadow .3s}
+.feat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feat-card.wide{grid-column:span 2}
+.feat-ico{width:52px;height:52px;border-radius:14px;background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:20px}
+.feat-card h3{color:var(--text);font-size:1.15rem;margin:0 0 10px}
+.feat-card p{color:var(--text-dim);font-size:.95rem;line-height:1.55;margin:0}
+@media(max-width:860px){.feat-grid{grid-template-columns:1fr}.feat-card.wide{grid-column:auto}}
+</style>
+<section class="feat" id="offer"><h2>ПОЧЕМУ МЫ</h2><p>Лид-секции одной строкой.</p><div class="feat-grid"><div class="feat-card wide"><div class="feat-ico">◆</div><h3>Главное преимущество</h3><p>Описание в одну-две строки.</p></div><div class="feat-card"><div class="feat-ico">◆</div><h3>Плюс</h3><p>Описание.</p></div><div class="feat-card"><div class="feat-ico">◆</div><h3>Плюс</h3><p>Описание.</p></div><div class="feat-card"><div class="feat-ico">◆</div><h3>Плюс</h3><p>Описание.</p></div><div class="feat-card"><div class="feat-ico">◆</div><h3>Плюс</h3><p>Описание.</p></div></div></section>

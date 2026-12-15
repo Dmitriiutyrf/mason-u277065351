@@ -1,0 +1,35 @@
+<!-- компонент: line-draw — SVG-контур прорисовывается штрихом при появлении -->
+<style>
+.ld{display:grid;place-items:center;padding:40px 0}
+.ld svg{width:min(520px,90%);height:auto;overflow:visible}
+.ld path,.ld circle,.ld polyline{stroke:var(--accent);fill:none;stroke-width:1.2}
+.ld .ld-thin{stroke:var(--text-dim);stroke-opacity:.4;stroke-width:.8}
+</style>
+<div class="ld">
+ <svg viewBox="0 0 520 220" aria-hidden="true">
+  <path class="ld-path" d="M40 180 C 90 60, 160 40, 220 110 S 340 200, 400 90 S 480 60, 490 110"/>
+  <circle class="ld-path" cx="40" cy="180" r="5"/>
+  <circle class="ld-path" cx="490" cy="110" r="5"/>
+  <polyline class="ld-path ld-thin" points="40,180 40,200 490,200 490,110"/>
+ </svg>
+</div>
+<script>
+(() => {
+ const paths = document.querySelectorAll('.ld-path');
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ paths.forEach(p => {
+  const len = p.getTotalLength();
+  p.style.strokeDasharray = len;
+  p.style.strokeDashoffset = reduce ? 0 : len;
+ });
+ if (reduce || !('IntersectionObserver' in window)) return;
+ const draw = el => {
+  el.style.transition = 'stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1)';
+  el.style.strokeDashoffset = '0';
+ };
+ const ob = new IntersectionObserver(en => {
+  en.forEach(e => { if (e.isIntersecting) { draw(e.target); ob.unobserve(e.target); } });
+ }, {threshold:.4});
+ paths.forEach(p => ob.observe(p));
+})();
+</script>

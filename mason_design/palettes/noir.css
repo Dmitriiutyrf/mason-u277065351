@@ -1,0 +1,9 @@
+/* palette: noir — скопируй блок в :root своей страницы */
+:root {
+  --bg: #0a0a0a; --bg-2: #111111; --surface: #181818;
+  --text: #f5f5f3; --text-dim: #8f8f8b;
+  --accent: #f5f5f3; --accent-2: #ffffff; --accent-contrast: #0a0a0a;
+  --border: #262626; --radius: 8px; --radius-sm: 6px;
+  --shadow: 0 18px 50px -18px rgba(0,0,0,.8);
+  --grad: linear-gradient(135deg,#2a2a2a,#0a0a0a);
+}

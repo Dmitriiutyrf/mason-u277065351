@@ -1,0 +1,36 @@
+<!-- компонент: стопка карточек — каждая следующая наезжает, прежняя сжимается -->
+<style>
+.stack{display:grid;gap:0;padding:20px 0}
+.stack-card{position:sticky;top:calc(70px + var(--i,0) * 26px);margin-bottom:26px;padding:44px 48px;border:1px solid var(--border);background:var(--bg-2);min-height:230px;transform-origin:top center}
+.stack-card .s-kicker{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.stack-card h3{margin:16px 0 10px;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.06em;line-height:1.05;color:var(--text)}
+.stack-card p{margin:0;max-width:560px;color:var(--text-dim);font-size:14px;line-height:1.8}
+.stack-card .s-num{position:absolute;right:26px;top:20px;color:color-mix(in srgb,var(--accent) 28%,transparent);font:700 58px/1 ui-monospace,Consolas,monospace}
+@media(max-width:650px){.stack-card{top:calc(60px + var(--i,0) * 20px);padding:26px 24px;min-height:190px}}
+</style>
+<div class="stack">
+ <div class="stack-card" style="--i:0"><span class="s-num">01</span><div class="s-kicker">Шаг первый</div><h3>Карточки кладутся стопкой</h3><p>Каждая прилипает к верху, а предыдущая уходит глубже и темнеет — как колода на столе.</p></div>
+ <div class="stack-card" style="--i:1"><span class="s-num">02</span><div class="s-kicker">Шаг второй</div><h3>Следующая наезжает сверху</h3><p>Липкая позиция + смещённый top дают эффект без единой строки JS.</p></div>
+ <div class="stack-card" style="--i:2"><span class="s-num">03</span><div class="s-kicker">Шаг третий</div><h3>История раскладывается слоями</h3><p>Шаги процесса, тарифы, этапы проекта — всё, что читается последовательно.</p></div>
+ <div class="stack-card" style="--i:3"><span class="s-num">04</span><div class="s-kicker">Финал</div><h3>Последняя закрывает колоду</h3><p>После стопки страница продолжает обычный ход.</p></div>
+</div>
+<script>
+(() => {
+ // лёгкое затемнение+сжатие уходящих карточек
+ const cards = document.querySelectorAll('.stack-card');
+ if (!cards.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const update = () => {
+  cards.forEach((c, i) => {
+   const next = cards[i + 1];
+   if (!next) { c.style.transform = ''; c.style.filter = ''; return; }
+   const gap = next.getBoundingClientRect().top - c.getBoundingClientRect().top;
+   const p = Math.min(1, Math.max(0, 1 - gap / 140));
+   c.style.transform = `scale(${1 - p * .045})`;
+   c.style.filter = `brightness(${1 - p * .28})`;
+  });
+ };
+ let ticking = false;
+ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; update(); }); } }, {passive:true});
+ update();
+})();
+</script>

@@ -1,0 +1,9 @@
+/* palette: mono-editor — скопируй блок в :root своей страницы */
+:root {
+  --bg: #fbfbf9; --bg-2: #f1f0ec; --surface: #ffffff;
+  --text: #1a1a18; --text-dim: #6f6f6a;
+  --accent: #1a1a18; --accent-2: #3d3d3a; --accent-contrast: #ffffff;
+  --border: #e2e1dc; --radius: 10px; --radius-sm: 8px;
+  --shadow: 0 8px 30px -10px rgba(26,26,24,.14);
+  --grad: linear-gradient(135deg,#e8e7e2,#d6d5cf);
+}

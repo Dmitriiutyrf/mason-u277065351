@@ -1,0 +1,10 @@
+/* palette: restaurant */
+:root {
+  --bg: #210e14; --bg-2: #30161c; --surface: #40202a;
+  --text: #fff1d8; --text-dim: #d8bfb5;
+  --accent: #fbc382; --accent-2: #b64438; --accent-contrast: #301316;
+  --border: #633d3d; --radius: 180px; --radius-sm: 60px;
+  --shadow: 0 2px 10px #fff1d80c, 0 24px 56px -20px #fff1d842;
+  --grad: radial-gradient(ellipse at 76% 18%, #b6443882, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #fbc3822a, transparent 60%), #30161c;
+}

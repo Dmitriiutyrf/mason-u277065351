@@ -1,0 +1,9 @@
+/* palette: sunset — скопируй блок в :root своей страницы */
+:root {
+  --bg: #fff7f2; --bg-2: #ffeade; --surface: #ffffff;
+  --text: #402022; --text-dim: #8f6360;
+  --accent: #ff5f45; --accent-2: #ff8a5c; --accent-contrast: #ffffff;
+  --border: #f2d5cc; --radius: 20px; --radius-sm: 14px;
+  --shadow: 0 14px 40px -14px rgba(64,32,34,.2);
+  --grad: linear-gradient(135deg,#ff8a5c,#ffc26e);
+}

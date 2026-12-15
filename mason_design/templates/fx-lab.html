@@ -1,0 +1,619 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FX LAB — палитра эффектов</title>
+<link rel="stylesheet" href="../palettes/report-02.css"><link rel="stylesheet" href="../components/studio.css"><link rel="stylesheet" href="../components/edition.css"><style>
+body{min-width:320px;padding-top:70px}
+.wrap{width:min(1180px,calc(100% - 72px));margin:auto}
+.demo-label{display:flex;gap:10px;align-items:center;color:var(--accent);font:10px ui-monospace,Consolas,monospace;letter-spacing:.2em;text-transform:uppercase;margin:60px 0 14px}
+.demo-label:before{content:"";width:25px;height:1px;background:var(--accent)}
+</style></head><body>
+<style>
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:var(--bg)}
+.aurora i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;will-change:transform}
+.aurora .a1{width:55vmax;height:55vmax;left:-15%;top:-20%;background:color-mix(in srgb,var(--accent) 22%,transparent);animation:aurA 26s ease-in-out infinite}
+.aurora .a2{width:45vmax;height:45vmax;right:-18%;top:15%;background:color-mix(in srgb,var(--accent-2) 14%,transparent);animation:aurB 33s ease-in-out infinite}
+.aurora .a3{width:50vmax;height:50vmax;left:20%;bottom:-30%;background:color-mix(in srgb,var(--accent) 10%,transparent);animation:aurC 40s ease-in-out infinite}
+@keyframes aurA{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(9vw,6vh) scale(1.12)}66%{transform:translate(-4vw,10vh) scale(.94)}}
+@keyframes aurB{0%,100%{transform:translate(0,0) scale(1)}40%{transform:translate(-10vw,-7vh) scale(1.08)}75%{transform:translate(6vw,-3vh) scale(1.15)}}
+@keyframes aurC{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(7vw,-8vh) scale(1.1)}}
+@media(prefers-reduced-motion:reduce){.aurora i{animation:none}}
+</style>
+<div class="aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+
+<style>
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:99;border-radius:50%;will-change:transform}
+.cursor-dot{width:6px;height:6px;background:var(--accent);margin:-3px 0 0 -3px}
+.cursor-ring{width:34px;height:34px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);margin:-17px 0 0 -17px;transition:width .25s,height .25s,margin .25s,border-color .25s,background .25s}
+.cursor-ring.is-hover{width:58px;height:58px;margin:-29px 0 0 -29px;border-color:color-mix(in srgb,var(--accent) 70%,transparent);background:color-mix(in srgb,var(--accent) 6%,transparent)}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.cursor-dot,.cursor-ring{display:none}}
+</style>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<script>
+(() => {
+ if (!matchMedia('(pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const dot = document.querySelector('.cursor-dot'), ring = document.querySelector('.cursor-ring');
+ let mx = -100, my = -100, rx = -100, ry = -100;
+ addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; }, {passive:true});
+ const loop = () => {
+  rx += (mx - rx) * .16; ry += (my - ry) * .16;
+  dot.style.transform = `translate(${mx}px,${my}px)`;
+  ring.style.transform = `translate(${rx}px,${ry}px)`;
+  requestAnimationFrame(loop);
+ };
+ loop();
+ document.querySelectorAll('a,button,[role="button"]').forEach(el => {
+  el.addEventListener('pointerenter', () => ring.classList.add('is-hover'));
+  el.addEventListener('pointerleave', () => ring.classList.remove('is-hover'));
+ });
+})();
+</script>
+
+<style>
+.snav{position:fixed;top:0;left:0;right:0;z-index:55;display:flex;align-items:center;justify-content:space-between;padding:18px 32px;transition:transform .45s cubic-bezier(.4,0,.2,1),background .3s,border-color .3s,padding .3s;border-bottom:1px solid transparent}
+.snav.is-solid{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom-color:var(--border);padding-top:12px;padding-bottom:12px}
+.snav.is-hidden{transform:translateY(-110%)}
+.snav-logo{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none;letter-spacing:-.02em}
+.snav-links{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.snav-links a{color:var(--text-dim);text-decoration:none;font-weight:500;font-size:.95rem;transition:color .25s}
+.snav-links a:hover{color:var(--accent)}
+.snav-cta{color:var(--accent);text-decoration:none;font-size:10px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:720px){.snav-links{display:none}}
+</style>
+<nav class="snav"><a class="snav-logo" href="#">НАЗВАНИЕ</a><ul class="snav-links"><li><a href="#s1">Раздел</a></li><li><a href="#s2">Раздел</a></li><li><a href="#s3">Раздел</a></li></ul><a class="snav-cta" href="#cta">Связаться ↗</a></nav>
+<script>
+(() => {
+ const nav = document.querySelector('.snav');
+ if (!nav) return;
+ let last = 0;
+ addEventListener('scroll', () => {
+  const y = scrollY;
+  nav.classList.toggle('is-solid', y > 40);
+  if (y > last && y > 140) nav.classList.add('is-hidden');
+  else nav.classList.remove('is-hidden');
+  last = y;
+ }, {passive:true});
+})();
+</script>
+
+<div class="wrap"><div class="demo-label">01 / split-text · cursor · nav-smart (проскролль — прячется)</div></div>
+<style>
+.st{overflow:hidden}
+.st .st-w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.st .st-i{display:inline-block;transform:translateY(115%) rotate(3deg);transform-origin:left top;transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.st.is-in .st-i{transform:translateY(0) rotate(0)}
+@media(prefers-reduced-motion:reduce){.st .st-i{transform:none;transition:none}}
+</style>
+<h2 class="st" data-st style="font-size:clamp(40px,6vw,90px);font-weight:780;letter-spacing:-.07em;line-height:.95;margin:0;color:var(--text)">Каждое слово влетает по очереди из маски</h2>
+<script>
+(() => {
+ if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ document.querySelectorAll('[data-st]').forEach(el => {
+  const words = el.textContent.trim().split(/\s+/);
+  el.innerHTML = words.map(w =>
+   `<span class="st-w"><span class="st-i">${w}</span></span>`).join(' ');
+  const inner = el.querySelectorAll('.st-i');
+  inner.forEach((s, i) => s.style.transitionDelay = (i * .07) + 's');
+  if ('IntersectionObserver' in window) {
+   const ob = new IntersectionObserver(en => {
+    en.forEach(e => { if (e.isIntersecting) { el.classList.add('is-in'); ob.unobserve(el); } });
+   }, {threshold:.3});
+   ob.observe(el);
+  } else el.classList.add('is-in');
+ });
+})();
+</script>
+
+<style>
+.scroll-scene{position:relative;height:300vh}
+.ss-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;place-items:center;perspective:1100px}
+.ss-layer{position:absolute;will-change:transform,opacity;transition:none}
+.ss-hero{position:relative;z-index:3;text-align:center;padding:0 20px}
+.ss-hero h2{font-size:clamp(44px,7vw,96px);font-weight:780;letter-spacing:-.08em;line-height:.92;margin:0;color:var(--text)}
+.ss-hero h2 span{color:var(--accent)}
+.ss-hero p{color:var(--text-dim);font-size:14px;margin-top:18px}
+.ss-ring{position:absolute;border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);border-radius:50%;z-index:1}
+.ss-ring.r1{width:60vmin;height:60vmin}
+.ss-ring.r2{width:82vmin;height:82vmin;border-style:dashed;opacity:.5}
+.ss-ring.r3{width:105vmin;height:105vmin;opacity:.25}
+.ss-caption{position:absolute;bottom:7%;left:50%;transform:translateX(-50%);color:var(--text-dim);font:9px ui-monospace,Consolas,monospace;letter-spacing:.2em;text-transform:uppercase;z-index:3}
+@media(prefers-reduced-motion:reduce){.scroll-scene{height:auto}.ss-stage{position:relative;height:auto;padding:80px 0}}
+</style>
+<section class="scroll-scene">
+ <div class="ss-stage">
+  <div class="ss-ring r1 ss-layer" data-ss="ring"></div>
+  <div class="ss-ring r2 ss-layer" data-ss="ring2"></div>
+  <div class="ss-ring r3 ss-layer" data-ss="ring3"></div>
+  <div class="ss-hero ss-layer" data-ss="copy">
+   <h2>Скролл двигает<br><span>камеру, а не страницу</span></h2>
+   <p>Сцена прибита — глубина меняется от прокрутки.</p>
+  </div>
+  <div class="ss-caption ss-layer" data-ss="cap">scroll / camera · 001</div>
+ </div>
+</section>
+<script>
+(() => {
+ const scene = document.querySelector('.scroll-scene');
+ if (!scene || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const layers = {
+  copy: scene.querySelector('[data-ss="copy"]'),
+  ring: scene.querySelector('[data-ss="ring"]'),
+  ring2: scene.querySelector('[data-ss="ring2"]'),
+  ring3: scene.querySelector('[data-ss="ring3"]'),
+  cap: scene.querySelector('[data-ss="cap"]')
+ };
+ let ticking = false;
+ const update = () => {
+  ticking = false;
+  const r = scene.getBoundingClientRect();
+  const total = r.height - innerHeight;
+  const p = Math.min(1, Math.max(0, -r.top / (total || 1))); // 0..1 прогресс сцены
+  // камера: copy уплывает вглубь и вверх, кольца приближаются с разной скоростью
+  layers.copy.style.transform = `translateZ(${-p * 500}px) translateY(${-p * 60}px)`;
+  layers.copy.style.opacity = 1 - Math.max(0, p - .55) * 2.2;
+  layers.ring.style.transform = `translateZ(${-300 + p * 900}px) rotate(${p * 40}deg)`;
+  layers.ring.style.opacity = .4 + p * .6;
+  layers.ring2.style.transform = `translateZ(${-600 + p * 1300}px) rotate(${-p * 30}deg)`;
+  layers.ring3.style.transform = `translateZ(${-900 + p * 1700}px)`;
+  layers.cap.style.opacity = 1 - p * 1.5;
+ };
+ addEventListener('scroll', () => {
+  if (!ticking) { ticking = true; requestAnimationFrame(update); }
+ }, {passive:true});
+ update();
+})();
+</script>
+
+<div class="wrap"><div class="demo-label">02 / path-scroll — точка летит по маршруту</div>
+<style>
+.pscene{position:relative;min-height:60vh;padding:40px 0;overflow:hidden}
+.pscene svg{position:absolute;inset:0;width:100%;height:100%}
+.pscene path{stroke:var(--border);fill:none;stroke-width:1;stroke-dasharray:3 7}
+.pship{position:absolute;left:0;top:0;width:14px;height:14px;offset-path:path("M -40 300 C 200 80, 480 460, 760 160 S 1200 320, 1500 120");offset-rotate:auto;will-change:offset-distance}
+.pship i{position:absolute;inset:0;background:var(--accent);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 16px var(--accent)}
+.pship:after{content:"";position:absolute;inset:-12px;border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);border-radius:50%}
+.ps-label{position:absolute;color:var(--text-dim);font:9px ui-monospace,Consolas,monospace;letter-spacing:.16em;text-transform:uppercase}
+@supports not (offset-path:path("M 0 0")){.pscene svg,.pship{display:none}}
+</style>
+<section class="pscene">
+ <svg viewBox="0 0 1500 400" preserveAspectRatio="none" aria-hidden="true"><path d="M -40 300 C 200 80, 480 460, 760 160 S 1200 320, 1500 120"/></svg>
+ <div class="pship" aria-hidden="true"><i></i></div>
+ <span class="ps-label" style="left:8%;top:22%">waypoint / a</span>
+ <span class="ps-label" style="right:10%;bottom:20%">waypoint / b</span>
+</section>
+<script>
+(() => {
+ const ship = document.querySelector('.pship'), sec = document.querySelector('.pscene');
+ if (!ship || !CSS.supports('offset-path', 'path("M 0 0")')) return;
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (reduce) { ship.style.offsetDistance = '55%'; return; }
+ let ticking = false;
+ const update = () => {
+  ticking = false;
+  const r = sec.getBoundingClientRect();
+  const p = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight + r.height)));
+  ship.style.offsetDistance = (p * 100) + '%';
+ };
+ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, {passive:true});
+ addEventListener('resize', update, {passive:true});
+ update();
+})();
+</script>
+
+<div class="demo-label">03 / magnetic + tilt</div>
+<style>
+.magnetic{display:inline-flex;align-items:center;gap:18px;padding:16px 22px;background:var(--accent);color:var(--accent-contrast);text-decoration:none;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;transition:box-shadow .3s;will-change:transform}
+.magnetic:hover{box-shadow:0 12px 35px color-mix(in srgb,var(--accent) 20%,transparent)}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.magnetic{transition:none}}
+</style>
+<a class="magnetic" href="#cta">Погнали <span>↗</span></a>
+<script>
+(() => {
+ if (!matchMedia('(pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ document.querySelectorAll('.magnetic').forEach(el => {
+  const strength = 26;
+  el.style.transition = 'transform .18s ease-out, box-shadow .3s';
+  el.addEventListener('pointermove', e => {
+   const r = el.getBoundingClientRect();
+   const x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
+   el.style.transform = `translate(${x / r.width * strength}px,${y / r.height * strength}px)`;
+  });
+  el.addEventListener('pointerleave', () => {
+   el.style.transition = 'transform .55s cubic-bezier(.2,1.6,.4,1), box-shadow .3s';
+   el.style.transform = '';
+   setTimeout(() => el.style.transition = 'transform .18s ease-out, box-shadow .3s', 550);
+  });
+ });
+})();
+</script>
+
+<style>
+.tilt-zone{perspective:900px}
+.tilt-card{position:relative;transform-style:preserve-3d;transition:transform .18s ease-out,border-color .3s;border:1px solid var(--border);background:var(--bg-2);padding:34px;overflow:hidden}
+.tilt-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--tx,50%) var(--ty,50%),color-mix(in srgb,var(--accent) 14%,transparent),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tilt-card:hover:before{opacity:1}
+.tilt-card:hover{border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.tilt-card>*{position:relative;transform:translateZ(30px)}
+.tilt-card .t-kicker{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.tilt-card h3{margin:14px 0 8px;font-size:26px;letter-spacing:-.05em;line-height:1.1;color:var(--text)}
+.tilt-card p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.75}
+@media(hover:none),(prefers-reduced-motion:reduce){.tilt-card{transition:none}}
+</style>
+<div class="tilt-zone">
+ <div class="tilt-card">
+  <div class="t-kicker">Offer / 01</div>
+  <h3>Карточка с объёмом</h3>
+  <p>Наклоняется за курсором, блик следует за точкой касания. Работает на любом содержимом.</p>
+ </div>
+</div>
+<script>
+(() => {
+ if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ document.querySelectorAll('.tilt-card').forEach(card => {
+  card.addEventListener('pointermove', e => {
+   const r = card.getBoundingClientRect();
+   const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+   card.style.transform = `rotateY(${(x - .5) * 10}deg) rotateX(${(0.5 - y) * 8}deg)`;
+   card.style.setProperty('--tx', (x * 100) + '%');
+   card.style.setProperty('--ty', (y * 100) + '%');
+  });
+  card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+ });
+})();
+</script>
+
+</div>
+<style>
+.hscroll{position:relative;height:260vh}
+.hs-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center}
+.hs-track{display:flex;gap:28px;padding:0 6vw;will-change:transform}
+.hs-card{flex:none;width:min(420px,72vw);border:1px solid var(--border);background:var(--bg-2);padding:34px;position:relative;overflow:hidden}
+.hs-card .n{position:absolute;right:18px;top:12px;color:color-mix(in srgb,var(--accent) 30%,transparent);font:700 64px/1 ui-monospace,Consolas,monospace;letter-spacing:-.05em}
+.hs-card small{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.hs-card h3{margin:16px 0 8px;font-size:26px;letter-spacing:-.05em;line-height:1.08;color:var(--text)}
+.hs-card p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.75}
+.hs-progress{position:absolute;left:6vw;bottom:7%;right:6vw;height:1px;background:var(--border)}
+.hs-progress i{display:block;height:100%;width:0;background:var(--accent);box-shadow:0 0 10px var(--accent)}
+@media(max-width:650px){.hscroll{height:220vh}.hs-card{width:78vw;padding:24px}}
+@media(prefers-reduced-motion:reduce){.hscroll{height:auto}.hs-stage{position:relative;height:auto;padding:60px 0}.hs-track{overflow-x:auto;transform:none!important}}
+</style>
+<section class="hscroll">
+ <div class="hs-stage">
+  <div class="hs-track">
+   <div class="hs-card"><span class="n">01</span><small>Глава</small><h3>Первая карточка</h3><p>Вертикальный скролл ведёт ленту вбок — фирменный приём портфолио-сайтов.</p></div>
+   <div class="hs-card"><span class="n">02</span><small>Глава</small><h3>Вторая</h3><p>Карточки могут быть любыми: офферы, кейсы, шаги, тарифы.</p></div>
+   <div class="hs-card"><span class="n">03</span><small>Глава</small><h3>Третья</h3><p>Прогресс-линия внизу показывает, сколько ленты осталось.</p></div>
+   <div class="hs-card"><span class="n">04</span><small>Глава</small><h3>Четвёртая</h3><p>На мобильном та же механика — лента просто короче.</p></div>
+   <div class="hs-card"><span class="n">05</span><small>Глава</small><h3>Финал</h3><p>После ленты страница продолжает обычный вертикальный ход.</p></div>
+  </div>
+  <div class="hs-progress"><i id="hsBar"></i></div>
+ </div>
+</section>
+<script>
+(() => {
+ const sec = document.querySelector('.hscroll');
+ if (!sec || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const track = sec.querySelector('.hs-track'), bar = sec.querySelector('#hsBar');
+ let ticking = false;
+ const update = () => {
+  ticking = false;
+  const r = sec.getBoundingClientRect();
+  const total = r.height - innerHeight;
+  const p = Math.min(1, Math.max(0, -r.top / (total || 1)));
+  const dist = Math.max(0, track.scrollWidth - innerWidth);
+  track.style.transform = `translateX(${-p * dist}px)`;
+  if (bar) bar.style.width = (p * 100) + '%';
+ };
+ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, {passive:true});
+ addEventListener('resize', update, {passive:true});
+ update();
+})();
+</script>
+
+<div class="wrap"><div class="demo-label">04 / stack-cards — стопка по скроллу</div>
+<style>
+.stack{display:grid;gap:0;padding:20px 0}
+.stack-card{position:sticky;top:calc(70px + var(--i,0) * 26px);margin-bottom:26px;padding:44px 48px;border:1px solid var(--border);background:var(--bg-2);min-height:230px;transform-origin:top center}
+.stack-card .s-kicker{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.stack-card h3{margin:16px 0 10px;font-size:clamp(26px,3.4vw,40px);letter-spacing:-.06em;line-height:1.05;color:var(--text)}
+.stack-card p{margin:0;max-width:560px;color:var(--text-dim);font-size:14px;line-height:1.8}
+.stack-card .s-num{position:absolute;right:26px;top:20px;color:color-mix(in srgb,var(--accent) 28%,transparent);font:700 58px/1 ui-monospace,Consolas,monospace}
+@media(max-width:650px){.stack-card{top:calc(60px + var(--i,0) * 20px);padding:26px 24px;min-height:190px}}
+</style>
+<div class="stack">
+ <div class="stack-card" style="--i:0"><span class="s-num">01</span><div class="s-kicker">Шаг первый</div><h3>Карточки кладутся стопкой</h3><p>Каждая прилипает к верху, а предыдущая уходит глубже и темнеет — как колода на столе.</p></div>
+ <div class="stack-card" style="--i:1"><span class="s-num">02</span><div class="s-kicker">Шаг второй</div><h3>Следующая наезжает сверху</h3><p>Липкая позиция + смещённый top дают эффект без единой строки JS.</p></div>
+ <div class="stack-card" style="--i:2"><span class="s-num">03</span><div class="s-kicker">Шаг третий</div><h3>История раскладывается слоями</h3><p>Шаги процесса, тарифы, этапы проекта — всё, что читается последовательно.</p></div>
+ <div class="stack-card" style="--i:3"><span class="s-num">04</span><div class="s-kicker">Финал</div><h3>Последняя закрывает колоду</h3><p>После стопки страница продолжает обычный ход.</p></div>
+</div>
+<script>
+(() => {
+ // лёгкое затемнение+сжатие уходящих карточек
+ const cards = document.querySelectorAll('.stack-card');
+ if (!cards.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const update = () => {
+  cards.forEach((c, i) => {
+   const next = cards[i + 1];
+   if (!next) { c.style.transform = ''; c.style.filter = ''; return; }
+   const gap = next.getBoundingClientRect().top - c.getBoundingClientRect().top;
+   const p = Math.min(1, Math.max(0, 1 - gap / 140));
+   c.style.transform = `scale(${1 - p * .045})`;
+   c.style.filter = `brightness(${1 - p * .28})`;
+  });
+ };
+ let ticking = false;
+ addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; update(); }); } }, {passive:true});
+ update();
+})();
+</script>
+
+<div class="demo-label">05 / hover-preview — превью за курсором</div>
+<style>
+.hv-list{border-top:1px solid var(--border)}
+.hv-row{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:24px 8px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);transition:padding-left .3s}
+.hv-row:hover{padding-left:20px}
+.hv-row .hv-title{font-size:clamp(22px,3vw,36px);font-weight:750;letter-spacing:-.05em;transition:color .3s}
+.hv-row:hover .hv-title{color:var(--accent)}
+.hv-row small{color:var(--text-dim);font:9px ui-monospace,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;flex:none}
+.hv-ghost{position:fixed;z-index:60;width:240px;height:160px;pointer-events:none;opacity:0;transform:scale(.85) rotate(-3deg);transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);background:var(--bg-2);display:grid;place-items:center;color:var(--accent);font:10px ui-monospace,Consolas,monospace;letter-spacing:.2em}
+.hv-ghost.is-on{opacity:1;transform:scale(1) rotate(0)}
+@media(hover:none),(pointer:coarse){.hv-ghost{display:none}}
+</style>
+<div class="hv-list">
+ <a class="hv-row" href="#" data-ghost="01 / SIGNAL"><span class="hv-title">Первый проект</span><small>2026 · branding</small></a>
+ <a class="hv-row" href="#" data-ghost="02 / SIGNAL"><span class="hv-title">Второй проект</span><small>2025 · web</small></a>
+ <a class="hv-row" href="#" data-ghost="03 / SIGNAL"><span class="hv-title">Третий проект</span><small>2025 · 3d</small></a>
+ <a class="hv-row" href="#" data-ghost="04 / SIGNAL"><span class="hv-title">Четвёртый</span><small>2024 · editorial</small></a>
+</div>
+<div class="hv-ghost" aria-hidden="true"><span>preview</span></div>
+<script>
+(() => {
+ const ghost = document.querySelector('.hv-ghost');
+ if (!ghost || !matchMedia('(pointer:fine)').matches) return;
+ const label = ghost.querySelector('span');
+ let x = 0, y = 0, gx = 0, gy = 0;
+ addEventListener('pointermove', e => { x = e.clientX; y = e.clientY; }, {passive:true});
+ const loop = () => {
+  gx += (x - gx) * .14; gy += (y - gy) * .14;
+  ghost.style.left = (gx + 26) + 'px';
+  ghost.style.top = (gy - 80) + 'px';
+  requestAnimationFrame(loop);
+ };
+ loop();
+ document.querySelectorAll('.hv-row').forEach(row => {
+  row.addEventListener('pointerenter', () => { label.textContent = row.dataset.ghost || 'preview'; ghost.classList.add('is-on'); });
+  row.addEventListener('pointerleave', () => ghost.classList.remove('is-on'));
+ });
+})();
+</script>
+
+<div class="demo-label">06 / scene3d</div>
+<style>
+.scene3d{position:relative;width:100%;min-height:430px;display:grid;place-items:center;transform-style:preserve-3d;perspective:1000px;pointer-events:none;transition:transform .22s ease-out}
+.scene-aura{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 16%,transparent),color-mix(in srgb,var(--accent) 6%,transparent) 42%,transparent 72%);filter:blur(22px);animation:auraPulse 6s ease-in-out infinite}
+.particle-field{position:absolute;inset:0;width:100%;height:100%;z-index:1}
+.crystal3d{position:relative;width:190px;height:190px;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(34deg);animation:crystalFloat 8s ease-in-out infinite;z-index:2}
+.crystal-face{position:absolute;inset:0;border:1px solid color-mix(in srgb,var(--accent) 68%,transparent);background:linear-gradient(135deg,color-mix(in srgb,var(--accent-2) 14%,transparent),color-mix(in srgb,var(--accent) 3%,transparent) 48%,color-mix(in srgb,var(--accent-2) 9%,transparent));backdrop-filter:blur(1px);box-shadow:inset 0 0 35px color-mix(in srgb,var(--accent) 6%,transparent),0 0 24px color-mix(in srgb,var(--accent) 6%,transparent);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.face-front{transform:translateZ(66px)}
+.face-back{transform:rotateY(180deg) translateZ(66px)}
+.face-left{transform:rotateY(-90deg) translateZ(66px)}
+.face-right{transform:rotateY(90deg) translateZ(66px)}
+.face-top{transform:rotateX(90deg) translateZ(66px)}
+.face-bottom{transform:rotateX(-90deg) translateZ(66px)}
+.crystal-core{position:absolute;left:50%;top:50%;width:68px;height:68px;transform:translate(-50%,-50%) translateZ(8px) rotate(45deg);border:1px solid color-mix(in srgb,var(--accent-2) 90%,transparent);background:radial-gradient(circle at 35% 30%,color-mix(in srgb,var(--accent-2) 75%,transparent),color-mix(in srgb,var(--accent) 18%,transparent) 30%,color-mix(in srgb,var(--accent) 6%,transparent) 72%);box-shadow:0 0 30px color-mix(in srgb,var(--accent) 30%,transparent),inset 0 0 24px color-mix(in srgb,var(--accent-2) 30%,transparent);animation:corePulse 4s ease-in-out infinite}
+.crystal-core span{position:absolute;inset:12px;border:1px solid color-mix(in srgb,var(--accent-2) 75%,transparent)}
+.crystal-core i{position:absolute;width:8px;height:8px;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%);background:var(--accent-2);box-shadow:0 0 22px 8px color-mix(in srgb,var(--accent) 65%,transparent)}
+.scene-orbit{position:absolute;width:74%;height:28%;border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);border-radius:50%;transform-style:preserve-3d;box-shadow:0 0 24px color-mix(in srgb,var(--accent) 4%,transparent);animation:orbit3d 18s linear infinite;z-index:1}
+.scene-orbit i,.scene-orbit b{position:absolute;width:5px;height:5px;border-radius:50%;background:var(--accent-2);box-shadow:0 0 14px 3px color-mix(in srgb,var(--accent) 80%,transparent)}
+.scene-orbit i{left:10%;top:18%}.scene-orbit b{right:12%;bottom:16%;width:3px;height:3px}
+.orbit-one{transform:rotateX(68deg) rotateZ(-28deg)}
+.orbit-two{width:64%;height:48%;transform:rotateY(64deg) rotateZ(25deg);animation-duration:24s;animation-direction:reverse;opacity:.7}
+.orbit-three{width:86%;height:20%;transform:rotateX(76deg) rotateZ(70deg);animation-duration:31s;opacity:.5}
+.scene-scan{position:absolute;width:55%;height:1px;top:50%;background:linear-gradient(90deg,transparent,color-mix(in srgb,var(--accent-2) 70%,transparent),transparent);box-shadow:0 0 16px color-mix(in srgb,var(--accent) 45%,transparent);animation:scanMove 5.5s ease-in-out infinite;z-index:2}
+.scene-coordinate{position:absolute;color:color-mix(in srgb,var(--text-dim) 70%,transparent);font:8px ui-monospace,Consolas,monospace;letter-spacing:.16em;z-index:2}
+.coord-a{left:5%;top:25%}.coord-b{right:2%;bottom:24%}
+.scene-crosshair{position:absolute;right:13%;top:18%;font:24px/1 ui-monospace,Consolas,monospace;color:color-mix(in srgb,var(--accent) 65%,transparent);animation:crossPulse 3s ease-in-out infinite;z-index:2}
+@keyframes crystalFloat{0%,100%{transform:translateY(0) rotateX(-24deg) rotateY(34deg)}50%{transform:translateY(-13px) rotateX(-18deg) rotateY(48deg)}}
+@keyframes corePulse{0%,100%{filter:brightness(.85);box-shadow:0 0 22px color-mix(in srgb,var(--accent) 22%,transparent),inset 0 0 24px color-mix(in srgb,var(--accent-2) 22%,transparent)}50%{filter:brightness(1.35);box-shadow:0 0 42px color-mix(in srgb,var(--accent) 48%,transparent),inset 0 0 30px color-mix(in srgb,var(--accent-2) 42%,transparent)}}
+@keyframes orbit3d{to{rotate:0 0 1 360deg}}
+@keyframes auraPulse{0%,100%{transform:scale(.88);opacity:.65}50%{transform:scale(1.13);opacity:1}}
+@keyframes scanMove{0%,100%{transform:translateY(-105px);opacity:0}20%,80%{opacity:.8}50%{transform:translateY(105px)}}
+@keyframes crossPulse{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1.1)}}
+@media(max-width:650px){
+ .scene3d{min-height:320px}.crystal3d{width:145px;height:145px}.face-front{transform:translateZ(50px)}.face-back{transform:rotateY(180deg) translateZ(50px)}.face-left{transform:rotateY(-90deg) translateZ(50px)}.face-right{transform:rotateY(90deg) translateZ(50px)}.face-top{transform:rotateX(90deg) translateZ(50px)}.face-bottom{transform:rotateX(-90deg) translateZ(50px)}
+ .scene-coordinate{font-size:6px}.scene-crosshair{right:7%}
+}
+@media(prefers-reduced-motion:reduce){.crystal3d,.scene-orbit,.scene-aura,.scene-scan,.scene-crosshair{animation:none!important}}
+</style>
+<div class="scene3d">
+ <div class="scene-aura"></div>
+ <canvas class="particle-field" aria-hidden="true"></canvas>
+ <div class="scene-orbit orbit-one"><i></i><b></b></div>
+ <div class="scene-orbit orbit-two"><i></i><b></b></div>
+ <div class="scene-orbit orbit-three"><i></i><b></b></div>
+ <div class="crystal3d">
+  <div class="crystal-face face-front"></div><div class="crystal-face face-back"></div>
+  <div class="crystal-face face-left"></div><div class="crystal-face face-right"></div>
+  <div class="crystal-face face-top"></div><div class="crystal-face face-bottom"></div>
+  <div class="crystal-core"><span></span><i></i></div>
+ </div>
+ <div class="scene-scan"></div>
+ <span class="scene-coordinate coord-a">LOCK / 48.2dB</span>
+ <span class="scene-coordinate coord-b">ASSET / 001 · LIVE</span>
+ <div class="scene-crosshair">+</div>
+</div>
+<script>
+(() => {
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if (reduce) return;
+ const scene = document.querySelector('.scene3d');
+ if (!scene) return;
+ // наклон сцены за курсором
+ let raf = 0;
+ if (matchMedia('(pointer:fine)').matches) {
+  addEventListener('pointermove', e => {
+   if (raf) return;
+   raf = requestAnimationFrame(() => {
+    const r = scene.getBoundingClientRect();
+    if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
+     const x = (e.clientX - r.left) / r.width - .5;
+     const y = (e.clientY - r.top) / r.height - .5;
+     scene.style.transform = `rotateY(${x * 9}deg) rotateX(${-y * 8}deg)`;
+    } else scene.style.transform = '';
+    raf = 0;
+   });
+  }, {passive:true});
+ }
+ // созвездие частиц
+ const canvas = scene.querySelector('.particle-field');
+ if (!canvas) return;
+ const ctx = canvas.getContext('2d');
+ let w = 0, h = 0, points = [], frame = 0;
+ const accentRGB = () => {
+  const c = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#d3f58a';
+  const m = c.match(/#(..)(..)(..)/); return m ? `${parseInt(m[1],16)},${parseInt(m[2],16)},${parseInt(m[3],16)}` : '211,245,138';
+ };
+ let rgb = accentRGB();
+ const resize = () => {
+  const box = canvas.getBoundingClientRect();
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  w = box.width; h = box.height;
+  canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  const count = Math.max(34, Math.min(76, Math.round(w / 8)));
+  points = Array.from({length: count}, () => ({
+   x: Math.random() * w, y: Math.random() * h, z: .25 + Math.random() * .75,
+   vx: (Math.random() - .5) * .16, vy: (Math.random() - .5) * .16,
+   r: .5 + Math.random() * 1.25, phase: Math.random() * Math.PI * 2
+  }));
+ };
+ const draw = () => {
+  frame++; ctx.clearRect(0, 0, w, h);
+  for (let i = 0; i < points.length; i++) {
+   const p = points[i]; p.x += p.vx; p.y += p.vy;
+   if (p.x < 0 || p.x > w) p.vx *= -1; if (p.y < 0 || p.y > h) p.vy *= -1;
+   const alpha = (.2 + .22 * Math.sin(frame * .012 + p.phase)) * p.z;
+   for (let j = i + 1; j < points.length; j++) {
+    const q = points[j], dx = p.x - q.x, dy = p.y - q.y, dist = Math.hypot(dx, dy);
+    if (dist < 95) { ctx.strokeStyle = `rgba(${rgb},${(1 - dist / 95) * .12 * Math.min(p.z, q.z)})`; ctx.lineWidth = .65; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); }
+   }
+   ctx.fillStyle = `rgba(${rgb},${alpha})`; ctx.beginPath(); ctx.arc(p.x, p.y, p.r * p.z, 0, Math.PI * 2); ctx.fill();
+  }
+  requestAnimationFrame(draw);
+ };
+ resize(); addEventListener('resize', () => { rgb = accentRGB(); resize(); }, {passive:true}); draw();
+})();
+</script>
+
+<div class="demo-label">07 / count-up · line-draw · полосы</div>
+<style>
+.cu{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border)}
+.cu>div{padding:26px;background:var(--bg-2)}
+.cu b{display:block;font-size:clamp(34px,4vw,54px);font-weight:780;letter-spacing:-.06em;line-height:1;color:var(--text)}
+.cu b em{font-style:normal;color:var(--accent)}
+.cu small{display:block;margin-top:10px;color:var(--text-dim);font-size:9px;font-weight:850;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:650px){.cu{grid-template-columns:1fr}.cu>div{padding:18px}}
+</style>
+<div class="cu">
+ <div><b><span data-cu="97">0</span><em>%</em></b><small>Метрика первая</small></div>
+ <div><b><span data-cu="1240">0</span><em>+</em></b><small>Метрика вторая</small></div>
+ <div><b><span data-cu="18">0</span><em>×</em></b><small>Метрика третья</small></div>
+</div>
+<script>
+(() => {
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const fmt = n => n.toLocaleString('ru-RU');
+ const run = el => {
+  const target = +el.dataset.cu || 0;
+  if (reduce) { el.textContent = fmt(target); return; }
+  const t0 = performance.now(), dur = 1400;
+  const tick = t => {
+   const p = Math.min(1, (t - t0) / dur);
+   const e = 1 - Math.pow(1 - p, 3);
+   el.textContent = fmt(Math.round(target * e));
+   if (p < 1) requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+ };
+ const els = document.querySelectorAll('[data-cu]');
+ if (!('IntersectionObserver' in window)) { els.forEach(run); return; }
+ const ob = new IntersectionObserver(en => {
+  en.forEach(e => { if (e.isIntersecting) { run(e.target); ob.unobserve(e.target); } });
+ }, {threshold:.6});
+ els.forEach(el => ob.observe(el));
+})();
+</script>
+
+<style>
+.ld{display:grid;place-items:center;padding:40px 0}
+.ld svg{width:min(520px,90%);height:auto;overflow:visible}
+.ld path,.ld circle,.ld polyline{stroke:var(--accent);fill:none;stroke-width:1.2}
+.ld .ld-thin{stroke:var(--text-dim);stroke-opacity:.4;stroke-width:.8}
+</style>
+<div class="ld">
+ <svg viewBox="0 0 520 220" aria-hidden="true">
+  <path class="ld-path" d="M40 180 C 90 60, 160 40, 220 110 S 340 200, 400 90 S 480 60, 490 110"/>
+  <circle class="ld-path" cx="40" cy="180" r="5"/>
+  <circle class="ld-path" cx="490" cy="110" r="5"/>
+  <polyline class="ld-path ld-thin" points="40,180 40,200 490,200 490,110"/>
+ </svg>
+</div>
+<script>
+(() => {
+ const paths = document.querySelectorAll('.ld-path');
+ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ paths.forEach(p => {
+  const len = p.getTotalLength();
+  p.style.strokeDasharray = len;
+  p.style.strokeDashoffset = reduce ? 0 : len;
+ });
+ if (reduce || !('IntersectionObserver' in window)) return;
+ const draw = el => {
+  el.style.transition = 'stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1)';
+  el.style.strokeDashoffset = '0';
+ };
+ const ob = new IntersectionObserver(en => {
+  en.forEach(e => { if (e.isIntersecting) { draw(e.target); ob.unobserve(e.target); } });
+ }, {threshold:.4});
+ paths.forEach(p => ob.observe(p));
+})();
+</script>
+
+<style>
+.signal-strip{margin:0 auto 78px;padding:17px 0 15px;border-top:1px solid color-mix(in srgb,var(--accent) 24%,transparent);border-bottom:1px solid var(--border);position:relative}
+.signal-top,.signal-bottom{display:flex;justify-content:space-between;gap:15px;color:var(--text-dim);font:8px ui-monospace,Consolas,monospace;letter-spacing:.16em}
+.signal-top span:last-child{color:var(--accent)}
+.signal-top i{display:inline-block;width:5px;height:5px;margin-right:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 9px var(--accent)}
+.signal-items{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:25px 0}
+.signal-items>div{display:flex;flex-direction:column;gap:5px;padding-left:17px;border-left:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
+.signal-items small{color:var(--text-dim);font:8px ui-monospace,Consolas,monospace;letter-spacing:.13em}
+.signal-items b{font-size:17px;letter-spacing:-.04em;color:var(--text)}
+.signal-items span{color:var(--text-dim);font-size:10px}
+.signal-bottom{color:var(--text-dim);opacity:.7}
+@media(max-width:650px){.signal-strip{margin-bottom:52px}.signal-items{grid-template-columns:1fr;gap:15px;padding:20px 0}.signal-items>div{padding:0 0 0 13px}.signal-top,.signal-bottom{font-size:7px}}
+</style>
+<div class="signal-strip">
+ <div class="signal-top"><span><i></i>LIVE MONITORING</span><span>UPDATED · TODAY</span></div>
+ <div class="signal-items">
+  <div><small>МЕТРИКА 01</small><b>Значение</b><span>пояснение одной строкой</span></div>
+  <div><small>МЕТРИКА 02</small><b>Значение</b><span>пояснение одной строкой</span></div>
+  <div><small>МЕТРИКА 03</small><b>Значение</b><span>пояснение одной строкой</span></div>
+ </div>
+ <div class="signal-bottom"><span>DATA VERIFIED · SOURCE DISCLOSED IN REPORT</span><span>SIG/001</span></div>
+</div>
+
+<style>
+.meta-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.meta-cell{padding:17px 20px 18px 0}
+.meta-cell+.meta-cell{padding-left:22px;border-left:1px solid var(--border)}
+.meta-label{display:block;color:var(--text-dim);font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.meta-value{display:block;margin-top:6px;color:var(--text);font-size:12px;font-weight:700}
+.meta-value a{color:inherit;text-decoration-color:color-mix(in srgb,var(--text) 30%,transparent)}
+@media(max-width:650px){.meta-strip{grid-template-columns:1fr 1fr}.meta-cell{padding:14px 8px 14px 0}.meta-cell+.meta-cell{padding-left:13px}.meta-cell:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--border)}.meta-cell:nth-child(4){border-top:1px solid var(--border)}}
+</style>
+<div class="meta-strip">
+ <div class="meta-cell"><span class="meta-label">Формат</span><span class="meta-value">Цифровой продукт</span></div>
+ <div class="meta-cell"><span class="meta-label">Модель</span><span class="meta-value">Услуга → подписка</span></div>
+ <div class="meta-cell"><span class="meta-label">Статус</span><span class="meta-value">Проверено · активно</span></div>
+ <div class="meta-cell"><span class="meta-label">Источник</span><span class="meta-value"><a href="#">Ссылка ↗</a></span></div>
+</div>
+
+</div></body></html>

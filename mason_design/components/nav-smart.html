@@ -1,0 +1,27 @@
+<!-- компонент: умная навигация — прячется при скролле вниз, вылезает вверх, сжимается -->
+<style>
+.snav{position:fixed;top:0;left:0;right:0;z-index:55;display:flex;align-items:center;justify-content:space-between;padding:18px 32px;transition:transform .45s cubic-bezier(.4,0,.2,1),background .3s,border-color .3s,padding .3s;border-bottom:1px solid transparent}
+.snav.is-solid{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom-color:var(--border);padding-top:12px;padding-bottom:12px}
+.snav.is-hidden{transform:translateY(-110%)}
+.snav-logo{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none;letter-spacing:-.02em}
+.snav-links{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.snav-links a{color:var(--text-dim);text-decoration:none;font-weight:500;font-size:.95rem;transition:color .25s}
+.snav-links a:hover{color:var(--accent)}
+.snav-cta{color:var(--accent);text-decoration:none;font-size:10px;font-weight:850;letter-spacing:.12em;text-transform:uppercase}
+@media(max-width:720px){.snav-links{display:none}}
+</style>
+<nav class="snav"><a class="snav-logo" href="#">НАЗВАНИЕ</a><ul class="snav-links"><li><a href="#s1">Раздел</a></li><li><a href="#s2">Раздел</a></li><li><a href="#s3">Раздел</a></li></ul><a class="snav-cta" href="#cta">Связаться ↗</a></nav>
+<script>
+(() => {
+ const nav = document.querySelector('.snav');
+ if (!nav) return;
+ let last = 0;
+ addEventListener('scroll', () => {
+  const y = scrollY;
+  nav.classList.toggle('is-solid', y > 40);
+  if (y > last && y > 140) nav.classList.add('is-hidden');
+  else nav.classList.remove('is-hidden');
+  last = y;
+ }, {passive:true});
+})();
+</script>

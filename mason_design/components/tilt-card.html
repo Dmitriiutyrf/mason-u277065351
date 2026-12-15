@@ -1,0 +1,35 @@
+<!-- компонент: 3D-наклон карточки за курсором + блик -->
+<style>
+.tilt-zone{perspective:900px}
+.tilt-card{position:relative;transform-style:preserve-3d;transition:transform .18s ease-out,border-color .3s;border:1px solid var(--border);background:var(--bg-2);padding:34px;overflow:hidden}
+.tilt-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--tx,50%) var(--ty,50%),color-mix(in srgb,var(--accent) 14%,transparent),transparent 55%);opacity:0;transition:opacity .3s;pointer-events:none}
+.tilt-card:hover:before{opacity:1}
+.tilt-card:hover{border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.tilt-card>*{position:relative;transform:translateZ(30px)}
+.tilt-card .t-kicker{color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.tilt-card h3{margin:14px 0 8px;font-size:26px;letter-spacing:-.05em;line-height:1.1;color:var(--text)}
+.tilt-card p{margin:0;color:var(--text-dim);font-size:13px;line-height:1.75}
+@media(hover:none),(prefers-reduced-motion:reduce){.tilt-card{transition:none}}
+</style>
+<div class="tilt-zone">
+ <div class="tilt-card">
+  <div class="t-kicker">Offer / 01</div>
+  <h3>Карточка с объёмом</h3>
+  <p>Наклоняется за курсором, блик следует за точкой касания. Работает на любом содержимом.</p>
+ </div>
+</div>
+<script>
+(() => {
+ if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ document.querySelectorAll('.tilt-card').forEach(card => {
+  card.addEventListener('pointermove', e => {
+   const r = card.getBoundingClientRect();
+   const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+   card.style.transform = `rotateY(${(x - .5) * 10}deg) rotateX(${(0.5 - y) * 8}deg)`;
+   card.style.setProperty('--tx', (x * 100) + '%');
+   card.style.setProperty('--ty', (y * 100) + '%');
+  });
+  card.addEventListener('pointerleave', () => { card.style.transform = ''; });
+ });
+})();
+</script>

@@ -1,0 +1,16 @@
+<!-- компонент: полоса метаданных — 4 колонки с тонкими разделителями -->
+<style>
+.meta-strip{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.meta-cell{padding:17px 20px 18px 0}
+.meta-cell+.meta-cell{padding-left:22px;border-left:1px solid var(--border)}
+.meta-label{display:block;color:var(--text-dim);font-size:9px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.meta-value{display:block;margin-top:6px;color:var(--text);font-size:12px;font-weight:700}
+.meta-value a{color:inherit;text-decoration-color:color-mix(in srgb,var(--text) 30%,transparent)}
+@media(max-width:650px){.meta-strip{grid-template-columns:1fr 1fr}.meta-cell{padding:14px 8px 14px 0}.meta-cell+.meta-cell{padding-left:13px}.meta-cell:nth-child(3){border-left:0;padding-left:0;border-top:1px solid var(--border)}.meta-cell:nth-child(4){border-top:1px solid var(--border)}}
+</style>
+<div class="meta-strip">
+ <div class="meta-cell"><span class="meta-label">Формат</span><span class="meta-value">Цифровой продукт</span></div>
+ <div class="meta-cell"><span class="meta-label">Модель</span><span class="meta-value">Услуга → подписка</span></div>
+ <div class="meta-cell"><span class="meta-label">Статус</span><span class="meta-value">Проверено · активно</span></div>
+ <div class="meta-cell"><span class="meta-label">Источник</span><span class="meta-value"><a href="#">Ссылка ↗</a></span></div>
+</div>

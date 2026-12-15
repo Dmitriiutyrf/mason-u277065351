@@ -1,0 +1,10 @@
+/* palette: realty */
+:root {
+  --bg: #f5f2eb; --bg-2: #e6e1d5; --surface: #fffef8;
+  --text: #2f3529; --text-dim: #545d4e;
+  --accent: #535e33; --accent-2: #c4d095; --accent-contrast: #ffffff;
+  --border: #b9b8a8; --radius: 2px; --radius-sm: 2px;
+  --shadow: 0 2px 10px #2f35290c, 0 24px 56px -20px #2f352942;
+  --grad: radial-gradient(ellipse at 76% 18%, #c4d09582, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #535e332a, transparent 60%), #e6e1d5;
+}

@@ -1,0 +1,45 @@
+<!-- компонент: живая SVG-графика «сигнал» — орбиты, кристалл, искры (вместо фото) -->
+<style>
+.sig-wrap{position:relative;display:grid;place-items:center;min-height:420px}
+.sig-glow{position:absolute;width:80%;height:80%;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 13%,transparent),color-mix(in srgb,var(--accent) 4%,transparent) 44%,transparent 70%);filter:blur(18px);animation:sigBreath 7s ease-in-out infinite}
+.sig-art{width:100%;height:100%;position:relative;overflow:visible}
+.sig-orbit{transform-origin:380px 235px;animation:sigOrbit 32s linear infinite}
+.sig-orbit.reverse{animation-direction:reverse;animation-duration:43s}
+.sig-core{transform-origin:380px 235px;animation:sigCore 5s ease-in-out infinite}
+.sig-spark{transform-origin:center;animation:sigSpark 3s ease-in-out infinite}
+.sig-spark.s2{animation-delay:1s}.sig-spark.s3{animation-delay:2s}
+.sig-label{position:absolute;color:var(--text-dim);font:9px ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
+.sig-label-a{left:1%;top:18%}.sig-label-b{right:0;top:31%}.sig-label-c{left:9%;bottom:18%}
+@keyframes sigBreath{0%,100%{transform:scale(.92);opacity:.65}50%{transform:scale(1.08);opacity:1}}
+@keyframes sigOrbit{to{transform:rotate(360deg)}}
+@keyframes sigCore{0%,100%{transform:scale(.97)}50%{transform:scale(1.035)}}
+@keyframes sigSpark{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+@media(max-width:650px){.sig-wrap{min-height:300px}.sig-label{font-size:8px}}
+</style>
+<div class="sig-wrap">
+ <div class="sig-glow"></div>
+ <span class="sig-label sig-label-a">01 / signal</span><span class="sig-label sig-label-b">02 / value</span><span class="sig-label sig-label-c">Private asset</span>
+ <svg class="sig-art" viewBox="0 0 760 470" fill="none" aria-hidden="true">
+  <defs>
+   <linearGradient id="sigCrystal" x1="210" y1="70" x2="560" y2="400" gradientUnits="userSpaceOnUse"><stop style="stop-color:var(--accent-2);stop-opacity:.85"/><stop offset=".42" style="stop-color:var(--accent);stop-opacity:.24"/><stop offset="1" style="stop-color:var(--accent);stop-opacity:.04"/></linearGradient>
+   <radialGradient id="sigCenter"><stop style="stop-color:var(--accent);stop-opacity:.34"/><stop offset="1" style="stop-color:var(--accent);stop-opacity:0"/></radialGradient>
+   <filter id="sigSoft" x="80" y="-10" width="600" height="500" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="17"/></filter>
+  </defs>
+  <circle cx="380" cy="235" r="175" fill="url(#sigCenter)" filter="url(#sigSoft)"/>
+  <g opacity=".25" style="stroke:var(--accent)"><circle cx="380" cy="235" r="204" fill="none" stroke-dasharray="1 9"/><circle cx="380" cy="235" r="160" fill="none" stroke-dasharray="2 8"/><circle cx="380" cy="235" r="119" fill="none" stroke-dasharray="1 7"/></g>
+  <g class="sig-orbit" style="stroke:var(--accent)" stroke-opacity=".46"><ellipse cx="380" cy="235" rx="270" ry="92" fill="none" transform="rotate(-28 380 235)"/><ellipse cx="380" cy="235" rx="245" ry="112" fill="none" transform="rotate(49 380 235)" stroke-opacity=".22"/></g>
+  <g class="sig-orbit reverse" style="stroke:var(--accent)" stroke-opacity=".25"><ellipse cx="380" cy="235" rx="205" ry="142" fill="none" transform="rotate(15 380 235)" stroke-dasharray="3 9"/><path d="M125 235h510M380 4v462" stroke-opacity=".16" stroke-dasharray="2 10"/></g>
+  <g class="sig-core">
+   <path d="m380 75 119 92-29 153-90 75-90-75-29-153 119-92Z" fill="url(#sigCrystal)" fill-opacity=".12" style="stroke:var(--accent)" stroke-opacity=".8" stroke-width="1.2"/>
+   <path d="m380 75 0 320m-119-228 119 61 119-61m-148 214 29-153 29 153m-148-214 90 61 90-61" style="stroke:var(--accent)" stroke-opacity=".5" stroke-width="1" fill="none"/>
+   <path d="m380 75 90 214-90 106-90-106 90-214Z" fill="url(#sigCrystal)" fill-opacity=".13"/>
+   <path d="m261 167 119 61 119-61M290 289l90-61 90 61" style="stroke:var(--accent-2)" stroke-opacity=".7" fill="none"/>
+   <circle cx="380" cy="228" r="5" style="fill:var(--accent-2)"/><circle cx="380" cy="228" r="17" fill="none" style="stroke:var(--accent)" stroke-opacity=".4"/>
+  </g>
+  <g class="sig-spark"><circle cx="150" cy="127" r="3" style="fill:var(--accent)"/><circle cx="150" cy="127" r="10" fill="none" style="stroke:var(--accent)" stroke-opacity=".25"/></g>
+  <g class="sig-spark s2"><circle cx="588" cy="328" r="2.5" style="fill:var(--accent)"/><circle cx="588" cy="328" r="9" fill="none" style="stroke:var(--accent)" stroke-opacity=".25"/></g>
+  <g class="sig-spark s3"><circle cx="570" cy="110" r="2" style="fill:var(--accent)"/><circle cx="570" cy="110" r="8" fill="none" style="stroke:var(--accent)" stroke-opacity=".25"/></g>
+  <path d="M151 127 218 150M588 328l-53-24M570 110l-39 28" style="stroke:var(--accent)" stroke-opacity=".35" stroke-dasharray="2 5"/>
+  <g style="fill:var(--text-dim)" font-family="ui-monospace,Consolas,monospace" font-size="8" letter-spacing="1.4"><text x="104" y="115">DISCOVER</text><text x="590" y="348">EXTRACT</text><text x="575" y="96">BUILD VALUE</text></g>
+ </svg>
+</div>

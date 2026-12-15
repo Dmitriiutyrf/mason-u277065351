@@ -1,0 +1,9 @@
+/* palette: lux-gold — скопируй блок в :root своей страницы */
+:root {
+  --bg: #0e0d0b; --bg-2: #171512; --surface: #1e1b16;
+  --text: #f3ede1; --text-dim: #a89e86;
+  --accent: #c9a227; --accent-2: #e3c566; --accent-contrast: #141310;
+  --border: #2c2820; --radius: 14px; --radius-sm: 10px;
+  --shadow: 0 14px 44px -14px rgba(0,0,0,.6);
+  --grad: linear-gradient(135deg,#c9a227,#f0d989);
+}

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>§ Ордин — Юридическое бюро</title>
+<link rel="stylesheet" href="../palettes/law-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.brand,.statute h1,h2{font-family:var(--book);font-weight:550}
+.brand{font-size:clamp(1.6rem,3vw,3rem)}.brand i,em{color:var(--accent)}
+.columns{display:grid;grid-template-columns:1.5fr 1fr;gap:4vw;align-items:center;margin:3vw 0}
+.columns h1{font-size:clamp(4rem,9.5vw,10rem);line-height:.83;margin:.25em 0 .35em}
+.columns em{padding-left:6vw}
+.columns figure{margin:0;border-left:1px solid var(--border);padding-left:3vw}
+.columns img{height:64vh;filter:sepia(.23)}
+.columns figcaption{padding-top:1rem}
+.brief{display:flex;gap:2rem;align-items:center;flex-wrap:wrap}.brief p{font-size:1rem;max-width:29ch}
+@media(max-width:800px){.columns{grid-template-columns:1fr;gap:2rem}.columns img{height:34vh}.columns h1{font-size:15vw}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">Ордин <i>&</i> бюро</a>
+<div class="jump"><a href="#story">Подход</a><a href="#details">Практики</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage statute wrap">
+<div class="line mono">Коммерческое право <span>Москва &nbsp; / &nbsp; Санкт-Петербург</span></div>
+<div class="columns"><div><small>§ 01 &nbsp; / &nbsp; Позиция</small>
+<h1>Защищаем<br><em>интересы</em><br>бизнеса.</h1>
+<div class="brief"><p>Частная практика для собственников и руководителей компаний.</p><a class="action" href="#details">Практики</a></div></div>
+<figure><img class="photo" src="media/frame-33.webp" alt="Строгая геометрия высотного здания"><figcaption class="mono">I — III &nbsp; / &nbsp; Сделки · Споры · Партнёрство</figcaption></figure>
+</div></section>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-17.webp" alt="Специалист бюро">
+<div class="flow"><div class="mono">§ 02 / Первичная оценка</div><h2>Цена решения</h2><p>До начала спора сопоставляем возможный результат с расходами на процесс. Письменная записка фиксирует допущения, риски и варианты переговоров.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Юридическое бюро</small>
+<h2>Практики бюро</h2>
+<div class="split"><style>
+.switch [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem}
+.switch button{font:inherit;padding:.8em 1.25em;cursor:pointer;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+.switch [aria-selected=true]{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}
+.switch article{padding:2rem 0;line-height:1.6;max-width:54ch}
+.switch strong{display:block;font-size:1.8em;line-height:1.2;margin-bottom:.6em}
+</style>
+<section class="switch"><div role="tablist" aria-label="Варианты"><button type="button">I. Сделки</button><button type="button">II. Споры</button><button type="button">III. Бизнес</button></div>
+<article><strong>Проверка договора</strong>Анализ предмета, сроков, ответственности и условий выхода. Результат — протокол разногласий.</article>
+<article><strong>Досудебный этап</strong>Оцениваем доказательства и сроки. Готовим позицию для переговоров.</article>
+<article><strong>Партнёрское соглашение</strong>Фиксируем порядок принятия решений, распределения прибыли и выхода из проекта.</article>
+</section>
+<script>
+((el)=>{
+  const buttons=[...el.querySelectorAll('button')],panels=el.querySelectorAll('article');
+  const prefix='switch-'+document.querySelectorAll('.switch').length+'-';
+  function show(i){
+    buttons.forEach((b,j)=>{
+      b.tabIndex=i===j?0:-1;b.setAttribute('aria-selected',i===j);
+      panels[j].hidden=i!==j;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    const p=panels[i];b.id=prefix+i;p.id=b.id+'-panel';p.tabIndex=0;
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',p.id);
+    p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>show(i);
+    b.onkeydown=e=>{
+      const n=buttons.length;
+      const j={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(j!==undefined){e.preventDefault();show(j);buttons[j].focus()}
+    };
+  });
+  show(0);
+})(document.currentScript.previousElementSibling);
+</script>
+<img src="media/20.webp" alt="Архитектурные линии"></div>
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">§ Ордин ↑</a><small>Демо / Юридическое бюро</small></div><a class="action" href="mailto:hello@law.example">Запросить встречу</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+<style>
+.cinema{position:relative;background:var(--grad);overflow:hidden;border-radius:var(--radius)}
+.cinema video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.cinema button{position:absolute;inset:0;margin:auto;width:7rem;height:7rem;border-radius:50%;border:1px solid var(--border);background:color-mix(in srgb,var(--surface) 85%,transparent);backdrop-filter:blur(16px);color:var(--text);cursor:pointer}
+</style>
+<div class="cinema"><video controls playsinline muted preload="none" aria-label="Панорама горного хребта" poster="media/14.webp" src="media/ridge.mp4"></video><button type="button" hidden>Смотреть</button></div>
+<script>
+((el)=>{
+  const [v,b]=el.children;
+  b.hidden=false;v.controls=false;
+  b.onclick=()=>{b.hidden=true;v.controls=true;v.play().catch(()=>{b.hidden=false})};
+  v.onended=()=>{b.hidden=false;v.controls=false};
+})(document.currentScript.previousElementSibling);
+</script>

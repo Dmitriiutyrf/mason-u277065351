@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cendre — Авторская кухня</title>
+<link rel="stylesheet" href="../palettes/restaurant-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.brand,.dining h1,h2{font-family:var(--book);font-weight:500}
+.brand{font-size:2.4rem;font-style:italic}
+.cover{position:relative;display:grid;place-items:center;min-height:66vh;padding:2rem 0}
+.cover img{width:min(45vw,68vh);aspect-ratio:1;height:auto;border-radius:50%;filter:brightness(.69)}
+.cover h1{font-size:min(15vw,17rem);letter-spacing:-.06em;position:absolute;text-shadow:0 5px 26px var(--bg)}
+.cover em{color:var(--accent);font-size:.82em}
+.cover aside,.seal{position:absolute;bottom:8%;font-size:clamp(1.4rem,2.4vw,3rem);line-height:1.1}
+.cover aside{left:0;font-style:italic}
+.seal{right:2%;border:1px solid;border-radius:50%;text-align:center;color:var(--accent);padding:.7em 1em;transform:rotate(9deg);font-family:var(--book)}
+.dining .line:first-child{border-bottom:0}
+@media(max-width:800px){.cover img{width:80vw}.cover{min-height:60vh;padding-bottom:6rem}.cover h1{font-size:17vw;top:32%}.dining .line{justify-content:center}.cover aside{max-width:43%}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">Cendre</a>
+<div class="jump"><a href="#story">Кухня</a><a href="#details">Сет</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage dining wrap">
+<div class="mono line">Санкт-Петербург <span>Ужин / 18:00 — 23:00</span></div>
+<div class="cover"><img class="photo" src="media/frame-40.webp" alt="Авторская подача блюда"><h1>Соль <em>&</em> дым</h1>
+<aside class="book">Шесть подач.<br>Один вечер.</aside>
+<div class="seal"><small>Сет № 06</small><br>6 400 ₽</div></div>
+<div class="line"><small>Сезонное меню &nbsp; / &nbsp; у открытого огня</small><a class="action" href="#details">Открыть меню</a></div>
+</section>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-28.webp" alt="Блюдо на столе">
+<div class="flow"><div class="mono">Кухня / Огонь</div><h2>Жар и время</h2><p>Сначала — прохладный гребешок с зелёным яблоком. Затем жар нарастает от подачи к подаче, пока на стол не выйдет утка с копчёной сливой.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Авторская кухня</small>
+<h2>Вечерний сет</h2>
+<style>
+.switch [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem}
+.switch button{font:inherit;padding:.8em 1.25em;cursor:pointer;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+.switch [aria-selected=true]{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}
+.switch article{padding:2rem 0;line-height:1.6;max-width:54ch}
+.switch strong{display:block;font-size:1.8em;line-height:1.2;margin-bottom:.6em}
+</style>
+<section class="switch"><div role="tablist" aria-label="Варианты"><button type="button">Начало</button><button type="button">Огонь</button><button type="button">Финал</button></div>
+<article><strong>Морской гребешок</strong>Зелёное яблоко, масло укропа. Вторая подача — печёный порей и белые грибы.</article>
+<article><strong>Судак на углях</strong>Соус из мидий, сельдерей. Затем — утиная грудка с копчёной сливой.</article>
+<article><strong>Груша и шалфей</strong>Сорбет с чабрецом. Завершаем тёплой грушей и кремом из топлёного молока.</article>
+</section>
+<script>
+((el)=>{
+  const buttons=[...el.querySelectorAll('button')],panels=el.querySelectorAll('article');
+  const prefix='switch-'+document.querySelectorAll('.switch').length+'-';
+  function show(i){
+    buttons.forEach((b,j)=>{
+      b.tabIndex=i===j?0:-1;b.setAttribute('aria-selected',i===j);
+      panels[j].hidden=i!==j;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    const p=panels[i];b.id=prefix+i;p.id=b.id+'-panel';p.tabIndex=0;
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',p.id);
+    p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>show(i);
+    b.onkeydown=e=>{
+      const n=buttons.length;
+      const j={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(j!==undefined){e.preventDefault();show(j);buttons[j].focus()}
+    };
+  });
+  show(0);
+})(document.currentScript.previousElementSibling);
+</script>
+<p>6 400 ₽ на гостя · 2 часа. Сообщите об аллергиях при бронировании.</p>
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">Cendre ↑</a><small>Демо / Авторская кухня</small></div><a class="action" href="mailto:hello@restaurant.example">Запросить стол</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

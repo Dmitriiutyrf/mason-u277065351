@@ -1,0 +1,19 @@
+<style>
+.ticker{display:flex;overflow:hidden;border-block:1px solid var(--border);color:var(--accent);align-items:center}
+.ticker span{flex:none;white-space:nowrap;padding:1em 2em;min-width:100%;text-align:center;font:600 1.2rem monospace;animation:tape 30s linear infinite}
+.ticker button{position:absolute;z-index:1;background:var(--surface);color:var(--text);border:1px solid var(--border);padding:1em;cursor:pointer}
+@keyframes tape{to{transform:translateX(-100%)}}
+.ticker:is(:hover,[data-stop]) span{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.ticker span{animation:none;white-space:normal}.ticker :is(button,[aria-hidden]){display:none}}
+</style>
+<div class="ticker"><button type="button" aria-label="Остановить строку" aria-pressed="false">Ⅱ</button><span>СЕВЕР / 60° N &nbsp; · &nbsp; ОЗЁРА / ПЕРЕВАЛЫ / ЛЕДНИКИ</span></div>
+<script>
+((el)=>{
+  const copy=el.lastElementChild.cloneNode(true);
+  copy.setAttribute('aria-hidden','true');el.append(copy);
+  el.firstElementChild.onclick=function(){
+    const paused=el.toggleAttribute('data-stop');
+    this.setAttribute('aria-pressed',paused);this.textContent=paused?'▷':'Ⅱ';
+  };
+})(document.currentScript.previousElementSibling);
+</script>

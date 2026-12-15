@@ -1,0 +1,9 @@
+/* palette: corp-blue — скопируй блок в :root своей страницы */
+:root {
+  --bg: #f6f8fb; --bg-2: #eef2f7; --surface: #ffffff;
+  --text: #16233a; --text-dim: #5a6b85;
+  --accent: #1f5eff; --accent-2: #4d84ff; --accent-contrast: #ffffff;
+  --border: #dde5f0; --radius: 16px; --radius-sm: 10px;
+  --shadow: 0 10px 34px -12px rgba(22,35,58,.18);
+  --grad: linear-gradient(135deg,#1f5eff,#00c2ff);
+}

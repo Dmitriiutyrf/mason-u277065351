@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>дуга — Стоматология</title>
+<link rel="stylesheet" href="../palettes/dentistry-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.garden{display:grid;grid-template-columns:1fr 1fr;column-gap:4vw;padding-top:4vh}
+.garden h1{font-size:clamp(4.1rem,8.8vw,9rem);line-height:.86;letter-spacing:-.08em}
+.garden em{font:italic 600 1.25em/.85 var(--book);color:var(--accent);letter-spacing:-.06em}
+.garden svg{width:42%;margin:.5rem 0}.garden .line{grid-column:1/-1;margin-top:3rem}
+.garden .line p{max-width:48ch;font-size:1rem}.smile{position:relative}
+.smile img{height:100%;max-height:69vh;min-height:28rem;border-radius:48% 48% 48% 8%}
+.badge{position:absolute;bottom:6%;left:-10%;background:var(--accent-2);border-radius:50%;display:grid;align-content:center;text-align:center;width:clamp(8rem,13vw,13rem);aspect-ratio:1;transform:rotate(-11deg);font:650 3.2rem/1 var(--body)}
+@media(max-width:800px){.garden{display:block}.smile{margin-top:2rem}.smile img{min-height:0;height:42vh}.badge{left:0}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">дуга<span class="ink">.</span></a>
+<div class="jump"><a href="#story">Клиника</a><a href="#details">Первый визит</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage garden wrap">
+<div class="copy flow"><small>Стоматология на набережной</small>
+<h1>Ваша<br><em>улыбка</em><br>к лицу.</h1>
+<svg viewBox="0 0 300 48" aria-hidden="true"><path d="M4 4Q130 78 292 6" fill="none" stroke="var(--accent)" stroke-width="6" stroke-linecap="round"/></svg>
+<a class="action" href="#details">Первый визит</a></div>
+<div class="smile"><img class="photo" src="media/frame-35.webp" alt="Девушка в очках улыбается"><div class="badge">45<br><small>минут на<br>знакомство</small></div></div>
+<div class="line"><span>01 / 03</span><p>До осмотра познакомимся, обсудим ваши вопросы и договоримся о паузах.</p></div>
+</section>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-16.webp" alt="Светлый кабинет стоматолога">
+<div class="flow"><div class="mono">01 / Кабинет</div><h2>Без спешки и догадок</h2><p>Разбираем снимок вместе на большом экране. В плане отдельно отмечаем, что требует внимания сейчас и что можно обсудить позже.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Стоматология</small>
+<h2>План без сюрпризов</h2>
+<div class="split"><style>
+.switch [role=tablist]{display:flex;flex-wrap:wrap;gap:.5rem}
+.switch button{font:inherit;padding:.8em 1.25em;cursor:pointer;color:var(--text);background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm)}
+.switch [aria-selected=true]{background:var(--accent);color:var(--accent-contrast);border-color:var(--accent)}
+.switch article{padding:2rem 0;line-height:1.6;max-width:54ch}
+.switch strong{display:block;font-size:1.8em;line-height:1.2;margin-bottom:.6em}
+</style>
+<section class="switch"><div role="tablist" aria-label="Варианты"><button type="button">01 / Осмотр</button><button type="button">02 / Варианты</button><button type="button">03 / Смета</button></div>
+<article><strong>Слушаем и осматриваем</strong>Расскажите о прошлом опыте и о том, что беспокоит сейчас.</article>
+<article><strong>Сравниваем подходы</strong>Врач объяснит, какие исследования могут понадобиться и зачем.</article>
+<article><strong>Согласуем этапы</strong>До начала процедур получите письменный план с разбивкой стоимости.</article>
+</section>
+<script>
+((el)=>{
+  const buttons=[...el.querySelectorAll('button')],panels=el.querySelectorAll('article');
+  const prefix='switch-'+document.querySelectorAll('.switch').length+'-';
+  function show(i){
+    buttons.forEach((b,j)=>{
+      b.tabIndex=i===j?0:-1;b.setAttribute('aria-selected',i===j);
+      panels[j].hidden=i!==j;
+    });
+  }
+  buttons.forEach((b,i)=>{
+    const p=panels[i];b.id=prefix+i;p.id=b.id+'-panel';p.tabIndex=0;
+    b.setAttribute('role','tab');b.setAttribute('aria-controls',p.id);
+    p.setAttribute('role','tabpanel');p.setAttribute('aria-labelledby',b.id);
+    b.onclick=()=>show(i);
+    b.onkeydown=e=>{
+      const n=buttons.length;
+      const j={ArrowRight:(i+1)%n,ArrowLeft:(i+n-1)%n,Home:0,End:n-1}[e.key];
+      if(j!==undefined){e.preventDefault();show(j);buttons[j].focus()}
+    };
+  });
+  show(0);
+})(document.currentScript.previousElementSibling);
+</script>
+<img src="media/10.webp" alt="Обсуждение на модели зубов"></div>
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">дуга ↑</a><small>Демо / Стоматология</small></div><a class="action" href="mailto:hello@dentistry.example">Связаться с клиникой</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

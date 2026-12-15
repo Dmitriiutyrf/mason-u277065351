@@ -1,0 +1,9 @@
+/* palette: forest — скопируй блок в :root своей страницы */
+:root {
+  --bg: #f3f6f1; --bg-2: #e7efe3; --surface: #ffffff;
+  --text: #1d2e21; --text-dim: #66796a;
+  --accent: #3f7d4e; --accent-2: #5da66c; --accent-contrast: #ffffff;
+  --border: #d4e2d1; --radius: 18px; --radius-sm: 12px;
+  --shadow: 0 12px 36px -12px rgba(29,46,33,.18);
+  --grad: linear-gradient(135deg,#a8cba4,#7db383);
+}

@@ -1,0 +1,11 @@
+<!-- компонент: галерея (работы/фото — внутрь класть реальные img) -->
+<style>
+.gal{padding:96px 5vw;max-width:1200px;margin:0 auto}
+.gal h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--text);margin:0 0 48px;text-align:center}
+.gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gal-item{aspect-ratio:1;border-radius:var(--radius);background:var(--grad);display:flex;align-items:center;justify-content:center;font-size:2.5rem;overflow:hidden;transition:transform .35s,box-shadow .35s}
+.gal-item:hover{transform:scale(1.03);box-shadow:var(--shadow)}
+.gal-item img{width:100%;height:100%;object-fit:cover}
+@media(max-width:720px){.gal-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="gal"><h2>РАБОТЫ / ФОТО</h2><div class="gal-grid"><div class="gal-item">◆</div><div class="gal-item">◆</div><div class="gal-item">◆</div><div class="gal-item">◆</div><div class="gal-item">◆</div><div class="gal-item">◆</div></div></section>

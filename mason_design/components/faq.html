@@ -1,0 +1,11 @@
+<!-- компонент: вопросы (аккордеон без JS) -->
+<style>
+.faq{padding:96px 5vw;max-width:800px;margin:0 auto}
+.faq h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--text);margin:0 0 40px;text-align:center}
+.faq details{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-sm);margin-bottom:12px;padding:20px 24px}
+.faq summary{color:var(--text);font-weight:600;cursor:pointer;font-size:1.05rem;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.faq summary::after{content:'+';color:var(--accent);font-size:1.4rem;font-weight:400;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--text-dim);margin:14px 0 0;line-height:1.6}
+</style>
+<section class="faq"><h2>ВОПРОСЫ</h2><details><summary>Вопрос первый?</summary><p>Ответ.</p></details><details><summary>Вопрос второй?</summary><p>Ответ.</p></details><details><summary>Вопрос третий?</summary><p>Ответ.</p></details></section>

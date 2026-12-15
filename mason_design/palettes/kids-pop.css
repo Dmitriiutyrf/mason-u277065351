@@ -1,0 +1,9 @@
+/* palette: kids-pop — скопируй блок в :root своей страницы */
+:root {
+  --bg: #fff8ec; --bg-2: #ffefd6; --surface: #ffffff;
+  --text: #3b2d4d; --text-dim: #8a7ba0;
+  --accent: #ff5d8f; --accent-2: #ffb84d; --accent-contrast: #ffffff;
+  --border: #f0e2f4; --radius: 26px; --radius-sm: 18px;
+  --shadow: 0 14px 34px -10px rgba(59,45,77,.22);
+  --grad: linear-gradient(135deg,#ff9ecb,#ffd36e);
+}

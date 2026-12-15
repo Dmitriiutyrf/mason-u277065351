@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ТЕМП/ — Тренировочный клуб</title>
+<link rel="stylesheet" href="../palettes/fitness-02.css">
+<link rel="stylesheet" href="../components/studio.css">
+<link rel="stylesheet" href="../components/edition.css">
+<style>
+
+.record{position:relative;padding:4vw 0;min-height:68vh;display:flex;align-items:center}
+.record img{position:absolute;left:28%;width:54%;height:95%;object-position:50% 45%;clip-path:polygon(15% 0,100% 0,85% 100%,0 100%)}
+.record h1{position:relative;transform:skew(-8deg);font:700 min(13vw,14rem)/.94 var(--tall);letter-spacing:-.065em;color:var(--surface);text-shadow:.03em .03em var(--text)}
+.record i{font-style:normal;letter-spacing:-.05em}
+.time{position:absolute;right:0;bottom:8%;padding:1.4rem;background:var(--surface);transform:rotate(5deg)}
+.time b{font:650 4.4rem/1 var(--tall);display:block;margin-bottom:1.5rem}
+.timer{display:flex;align-items:center;flex-wrap:wrap;gap:2rem}.timer button:last-child{background:none;cursor:pointer;border:none;text-decoration:underline}
+.story h2,h2{font-family:var(--tall);text-transform:uppercase}
+@media(max-width:800px){.record img{left:5%;width:95%}.record h1{font-size:18vw;align-self:start;margin-top:10vh}.time{padding:.7rem;right:5%}.time b{font-size:2.6rem;margin-bottom:.5rem}}
+
+</style>
+</head>
+<body id="start">
+<nav class="top wrap ">
+<a class="brand" href="#start">ТЕМП//</a>
+<div class="jump"><a href="#story">Метод</a><a href="#details">Таймер</a></div>
+<a href="#contact">Связаться ↗</a>
+</nav>
+<main>
+
+<section class="stage gym wrap"><div class="line mono">Групповой тренинг · зал 01 <span>30 сек / подход</span></div>
+<div class="record"><img class="photo" src="media/frame-8.webp" alt="Атлет на тренировке"><h1>ДЕРЖИ<br><i>ТЕМП</i></h1>
+<div class="time"><small>Интервал</small><b>00:30</b><a class="action" href="#details">К таймеру</a></div></div>
+</section><div class="tape"><button aria-label="Пауза" aria-pressed="false">Ⅱ</button><span> &nbsp; / &nbsp; СИЛА • РИТМ • ПОВТОР &nbsp; / &nbsp; СИЛА • РИТМ • ПОВТОР &nbsp; / &nbsp; СИЛА • РИТМ • ПОВТОР &nbsp; / &nbsp; СИЛА • РИТМ • ПОВТОР &nbsp; </span></div>
+<section id="story" data-reveal class="wrap air story">
+<img class="photo" src="media/frame-10.webp" alt="Канаты в тренировочном зале">
+<div class="flow"><div class="mono">01 / Метод</div><h2>Работа по времени</h2><p>Один интервал — одно движение. Таймер отсчитывает 30 секунд, а продолжительность отдыха вы выбираете вместе с тренером.</p><a href="#details">Подробнее ↓</a></div>
+</section>
+<section id="details" class="wrap air flow" data-reveal>
+<small class="kicker">Тренировочный клуб</small>
+<h2>Включай интервал</h2>
+<div class="tool timer"><output role="timer">00:30</output><button class="action">Старт</button><button>Сброс</button></div>
+<script>
+const [clock,play,reset]=document.querySelector('.timer').children;
+let left=30000,end,id;
+function update(){
+  left=Math.max(0,end-Date.now());
+  clock.textContent='00:'+String(Math.ceil(left/1000)).padStart(2,'0');
+  if(!left)stop();
+}
+function stop(){clearInterval(id);id=null;play.textContent=left?'Продолжить':'Повторить'}
+play.onclick=()=>{
+  if(id){update();stop();return}
+  end=Date.now()+(left||30000);play.textContent='Пауза';id=setInterval(update,150);update();
+};
+reset.onclick=()=>{stop();left=30000;clock.textContent='00:30';play.textContent='Старт'};
+</script><style>
+.folio{display:grid;grid-template-columns:2fr 3fr;gap:6vw;align-items:start}
+.folio>header{position:sticky;top:10vh;border-top:1px solid var(--border);padding-top:1rem;color:var(--accent)}
+.folio figure{margin:0 0 8vh}
+.folio img{width:100%;height:60vh;object-fit:cover}
+.folio figcaption{padding-block:1em;color:var(--text-dim)}
+@media(max-width:720px),(max-height:480px){.folio{display:block}.folio>header{position:static}}
+</style>
+<section class="folio"><header>01 — 02<h2>Зоны клуба</h2></header><div>
+<figure><img src="media/21.webp" alt="Силовая зона"><figcaption>01 / Силовая зона</figcaption></figure>
+<figure><img src="media/23.webp" alt="Беговая дорожка"><figcaption>02 / Беговая дорожка</figcaption></figure>
+</div></section>
+
+</section>
+</main>
+<footer class="wrap bottom" id="contact"><div><a class="brand" href="#start">ТЕМП/ ↑</a><small>Демо / Тренировочный клуб</small></div><a class="action" href="mailto:hello@fitness.example">Прийти в клуб</a></footer>
+
+<script src="../components/edition.js"></script>
+<script src="../components/reveal.js"></script>
+</body>
+</html>

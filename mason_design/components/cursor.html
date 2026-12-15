@@ -1,0 +1,29 @@
+<!-- компонент: кастомный курсор — точка + отстающее кольцо, растёт над ссылками -->
+<style>
+.cursor-dot,.cursor-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:99;border-radius:50%;will-change:transform}
+.cursor-dot{width:6px;height:6px;background:var(--accent);margin:-3px 0 0 -3px}
+.cursor-ring{width:34px;height:34px;border:1px solid color-mix(in srgb,var(--accent) 45%,transparent);margin:-17px 0 0 -17px;transition:width .25s,height .25s,margin .25s,border-color .25s,background .25s}
+.cursor-ring.is-hover{width:58px;height:58px;margin:-29px 0 0 -29px;border-color:color-mix(in srgb,var(--accent) 70%,transparent);background:color-mix(in srgb,var(--accent) 6%,transparent)}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.cursor-dot,.cursor-ring{display:none}}
+</style>
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+<script>
+(() => {
+ if (!matchMedia('(pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ const dot = document.querySelector('.cursor-dot'), ring = document.querySelector('.cursor-ring');
+ let mx = -100, my = -100, rx = -100, ry = -100;
+ addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; }, {passive:true});
+ const loop = () => {
+  rx += (mx - rx) * .16; ry += (my - ry) * .16;
+  dot.style.transform = `translate(${mx}px,${my}px)`;
+  ring.style.transform = `translate(${rx}px,${ry}px)`;
+  requestAnimationFrame(loop);
+ };
+ loop();
+ document.querySelectorAll('a,button,[role="button"]').forEach(el => {
+  el.addEventListener('pointerenter', () => ring.classList.add('is-hover'));
+  el.addEventListener('pointerleave', () => ring.classList.remove('is-hover'));
+ });
+})();
+</script>

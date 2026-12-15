@@ -1,0 +1,9 @@
+<!-- компонент: hero слева текст, справа визуал -->
+<style>
+.hero2{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;padding:96px 5vw;min-height:80vh}
+.hero2 h1{font-size:clamp(2.4rem,5vw,4rem);line-height:1.08;letter-spacing:-.03em;color:var(--text);margin:0 0 24px}
+.hero2 p{font-size:1.15rem;color:var(--text-dim);line-height:1.65;margin:0 0 36px;max-width:46ch}
+.hero2-visual{aspect-ratio:4/5;border-radius:var(--radius);background:var(--grad);box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;font-size:5rem}
+@media(max-width:860px){.hero2{grid-template-columns:1fr;gap:40px}}
+</style>
+<section class="hero2"><div><h1>ЗАГОЛОВОК С АКЦЕНТОМ НА РЕЗУЛЬТАТ</h1><p>Текст-обещание: конкретная выгода клиента в двух строках.</p><a style="background:var(--accent);color:var(--accent-contrast);padding:16px 36px;border-radius:var(--radius-sm);text-decoration:none;font-weight:700;display:inline-block" href="#cta">Действие</a></div><div class="hero2-visual">✦</div></section>

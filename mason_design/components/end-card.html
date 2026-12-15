@@ -1,0 +1,24 @@
+<!-- компонент: финальная CTA-карта с медленным кольцом и радиальным акцентом -->
+<style>
+.end-card{position:relative;margin:110px 0 0;padding:58px 60px 48px;min-height:400px;border:1px solid color-mix(in srgb,var(--accent) 27%,transparent);background:radial-gradient(ellipse at 82% 20%,color-mix(in srgb,var(--accent) 14%,transparent),transparent 42%),var(--grad);overflow:hidden}
+.end-card:before{content:"";position:absolute;right:-100px;bottom:-230px;width:500px;height:500px;border:1px solid color-mix(in srgb,var(--accent) 10%,transparent);border-radius:50%;box-shadow:0 0 0 35px color-mix(in srgb,var(--accent) 2%,transparent),0 0 0 75px color-mix(in srgb,var(--accent) 1.2%,transparent),0 0 0 120px color-mix(in srgb,var(--accent) .8%,transparent);animation:endTurn 45s linear infinite}
+.end-inner{position:relative;z-index:1;max-width:720px}
+.end-kicker{display:flex;align-items:center;gap:11px;color:var(--accent);font-size:9px;font-weight:850;letter-spacing:.18em;text-transform:uppercase}
+.end-kicker:before{content:"";width:25px;height:1px;background:var(--accent)}
+.end-card h2{margin:23px 0 15px;font-size:clamp(39px,5.6vw,65px);font-weight:780;letter-spacing:-.08em;line-height:.98;color:var(--text)}
+.end-card p{max-width:550px;margin:0;color:var(--text-dim);font-size:14px;line-height:1.8}
+.end-bottom{display:flex;align-items:center;justify-content:space-between;gap:25px;margin-top:38px;padding-top:22px;border-top:1px solid var(--border)}
+.end-bottom small{color:var(--text-dim);font-size:10px}
+.end-invite{display:inline-flex;align-items:center;gap:23px;padding:15px 18px;background:var(--accent);color:var(--accent-contrast);text-decoration:none;font-size:10px;font-weight:900;letter-spacing:.1em;transition:transform .25s,box-shadow .25s}
+.end-invite:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+@keyframes endTurn{to{transform:rotate(360deg)}}
+@media(max-width:650px){.end-card{margin-top:70px;padding:34px 23px 27px;min-height:0}.end-card h2{font-size:43px}.end-bottom{align-items:stretch;flex-direction:column;gap:17px}.end-invite{justify-content:space-between}}
+</style>
+<section class="end-card">
+ <div class="end-inner">
+  <div class="end-kicker">Следующий шаг</div>
+  <h2>Сильный финал.<br>Одна фраза,<br>которую запомнят.</h2>
+  <p>Что сделать дальше — одним абзацем. Без давления, конкретный призыв.</p>
+  <div class="end-bottom"><small>Подпись или мягкий дисклеймер.</small><a class="end-invite" href="#cta">НАЧАТЬ <span>↗</span></a></div>
+ </div>
+</section>

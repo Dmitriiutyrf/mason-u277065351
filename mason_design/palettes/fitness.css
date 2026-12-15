@@ -1,0 +1,10 @@
+/* palette: fitness */
+:root {
+  --bg: #121211; --bg-2: #20211e; --surface: #2b2d28;
+  --text: #f7f8f0; --text-dim: #c2c5bc;
+  --accent: #dbff31; --accent-2: #92a419; --accent-contrast: #171a0c;
+  --border: #43453a; --radius: 8px; --radius-sm: 0px;
+  --shadow: 0 2px 10px #f7f8f00c, 0 24px 56px -20px #f7f8f042;
+  --grad: radial-gradient(ellipse at 76% 18%, #92a41982, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #dbff312a, transparent 60%), #20211e;
+}

@@ -1,0 +1,26 @@
+<!-- компонент: магнитная кнопка — тянется к курсору, возвращается с пружиной -->
+<style>
+.magnetic{display:inline-flex;align-items:center;gap:18px;padding:16px 22px;background:var(--accent);color:var(--accent-contrast);text-decoration:none;font-size:10px;font-weight:900;letter-spacing:.1em;text-transform:uppercase;transition:box-shadow .3s;will-change:transform}
+.magnetic:hover{box-shadow:0 12px 35px color-mix(in srgb,var(--accent) 20%,transparent)}
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce){.magnetic{transition:none}}
+</style>
+<a class="magnetic" href="#cta">Погнали <span>↗</span></a>
+<script>
+(() => {
+ if (!matchMedia('(pointer:fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+ document.querySelectorAll('.magnetic').forEach(el => {
+  const strength = 26;
+  el.style.transition = 'transform .18s ease-out, box-shadow .3s';
+  el.addEventListener('pointermove', e => {
+   const r = el.getBoundingClientRect();
+   const x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
+   el.style.transform = `translate(${x / r.width * strength}px,${y / r.height * strength}px)`;
+  });
+  el.addEventListener('pointerleave', () => {
+   el.style.transition = 'transform .55s cubic-bezier(.2,1.6,.4,1), box-shadow .3s';
+   el.style.transform = '';
+   setTimeout(() => el.style.transition = 'transform .18s ease-out, box-shadow .3s', 550);
+  });
+ });
+})();
+</script>

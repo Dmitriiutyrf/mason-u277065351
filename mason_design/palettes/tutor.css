@@ -1,0 +1,10 @@
+/* palette: tutor */
+:root {
+  --bg: #fff4da; --bg-2: #ffe7b5; --surface: #fffbee;
+  --text: #26214d; --text-dim: #56506c;
+  --accent: #5033c9; --accent-2: #ffb529; --accent-contrast: #ffffff;
+  --border: #c4b792; --radius: 24px; --radius-sm: 48px;
+  --shadow: 0 2px 10px #26214d0c, 0 24px 56px -20px #26214d42;
+  --grad: radial-gradient(ellipse at 76% 18%, #ffb52982, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #5033c92a, transparent 60%), #ffe7b5;
+}

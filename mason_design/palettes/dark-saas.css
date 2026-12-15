@@ -1,0 +1,9 @@
+/* palette: dark-saas — скопируй блок в :root своей страницы */
+:root {
+  --bg: #0b0e14; --bg-2: #12161f; --surface: #161c27;
+  --text: #eef2f8; --text-dim: #8b95a7;
+  --accent: #5b7cfa; --accent-2: #7c9bff; --accent-contrast: #ffffff;
+  --border: #232b3a; --radius: 18px; --radius-sm: 12px;
+  --shadow: 0 16px 48px -16px rgba(0,0,0,.55);
+  --grad: linear-gradient(135deg,#5b7cfa,#9d6bff);
+}

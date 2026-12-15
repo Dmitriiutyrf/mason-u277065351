@@ -1,0 +1,9 @@
+/* palette: neon-cyber — скопируй блок в :root своей страницы */
+:root {
+  --bg: #070912; --bg-2: #0d1120; --surface: #121731;
+  --text: #e8ecff; --text-dim: #7c86b8;
+  --accent: #00e0ff; --accent-2: #7a5cff; --accent-contrast: #070912;
+  --border: #1e2750; --radius: 16px; --radius-sm: 12px;
+  --shadow: 0 0 44px -8px rgba(0,224,255,.35);
+  --grad: linear-gradient(135deg,#00e0ff,#7a5cff);
+}

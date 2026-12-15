@@ -1,0 +1,12 @@
+<!-- компонент: меню/каталог с ценами (кафе, услуги, прайс) -->
+<style>
+.menu{padding:96px 5vw;max-width:900px;margin:0 auto}
+.menu h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--text);margin:0 0 48px;text-align:center}
+.menu-item{display:flex;align-items:baseline;gap:16px;padding:20px 8px;border-bottom:1px solid var(--border);transition:background .25s}
+.menu-item:hover{background:var(--bg-2);border-radius:var(--radius-sm)}
+.menu-item .n{color:var(--text);font-weight:600;font-size:1.05rem}
+.menu-item .d{color:var(--text-dim);font-size:.85rem;display:block;margin-top:4px}
+.menu-item .dots{flex:1;border-bottom:2px dotted var(--border)}
+.menu-item .p{color:var(--accent);font-weight:700;font-size:1.1rem;white-space:nowrap}
+</style>
+<section class="menu"><h2>МЕНЮ / ПРАЙС</h2><div class="menu-item"><span class="n">Позиция<span class="d">Описание одной строкой</span></span><span class="dots"></span><span class="p">350 ₽</span></div><div class="menu-item"><span class="n">Позиция<span class="d">Описание</span></span><span class="dots"></span><span class="p">420 ₽</span></div><div class="menu-item"><span class="n">Позиция<span class="d">Описание</span></span><span class="dots"></span><span class="p">280 ₽</span></div></section>

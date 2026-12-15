@@ -1,0 +1,10 @@
+/* palette: auto */
+:root {
+  --bg: #131415; --bg-2: #202224; --surface: #27292a;
+  --text: #fffaf2; --text-dim: #c0bfb9;
+  --accent: #ff6036; --accent-2: #ffba88; --accent-contrast: #161311;
+  --border: #484645; --radius: 0px; --radius-sm: 0px;
+  --shadow: 0 2px 10px #fffaf20c, 0 24px 56px -20px #fffaf242;
+  --grad: radial-gradient(ellipse at 76% 18%, #ffba8882, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #ff60362a, transparent 60%), #202224;
+}

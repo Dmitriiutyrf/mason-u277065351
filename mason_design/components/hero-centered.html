@@ -1,0 +1,14 @@
+<!-- компонент: hero по центру (самый универсальный) -->
+<style>
+.hero{min-height:88vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:96px 24px;background:var(--grad);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 60% 50% at 50% 40%,color-mix(in srgb,var(--surface) 60%,transparent),transparent);pointer-events:none}
+.hero-tag{display:inline-block;padding:8px 18px;border-radius:999px;background:var(--surface);border:1px solid var(--border);color:var(--accent);font-size:.85rem;font-weight:600;margin-bottom:28px;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.8rem);line-height:1.05;letter-spacing:-.03em;color:var(--text);margin:0 0 24px;max-width:16ch}
+.hero p{font-size:clamp(1.1rem,2vw,1.35rem);color:var(--text-dim);max-width:52ch;margin:0 0 40px;line-height:1.6}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.btn-primary{background:var(--accent);color:var(--accent-contrast);padding:16px 36px;border-radius:var(--radius-sm);text-decoration:none;font-weight:700;font-size:1.05rem;transition:transform .25s,box-shadow .25s}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.btn-ghost{border:1px solid var(--border);color:var(--text);padding:16px 36px;border-radius:var(--radius-sm);text-decoration:none;font-weight:600;transition:border-color .25s,background .25s}
+.btn-ghost:hover{border-color:var(--accent);background:var(--surface)}
+</style>
+<section class="hero"><span class="hero-tag">БЕЙДЖ / СЛОГАН</span><h1>КРУПНЫЙ ЗАГОЛОВОК ОБЕЩАНИЯ</h1><p>Подзаголовок: что клиент получает, почему именно вы, одна-две строки.</p><div class="hero-btns"><a class="btn-primary" href="#cta">Главное действие</a><a class="btn-ghost" href="#offer">Подробнее</a></div></section>

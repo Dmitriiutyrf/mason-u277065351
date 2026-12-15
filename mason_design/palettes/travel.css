@@ -1,0 +1,10 @@
+/* palette: travel */
+:root {
+  --bg: #102526; --bg-2: #173434; --surface: #214342;
+  --text: #f5f6e8; --text-dim: #c6d9d4;
+  --accent: #ffd440; --accent-2: #658f76; --accent-contrast: #172d29;
+  --border: #486463; --radius: 18px; --radius-sm: 50px;
+  --shadow: 0 2px 10px #f5f6e80c, 0 24px 56px -20px #f5f6e842;
+  --grad: radial-gradient(ellipse at 76% 18%, #658f7682, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #ffd4402a, transparent 60%), #173434;
+}

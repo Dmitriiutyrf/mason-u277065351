@@ -1,0 +1,39 @@
+<!-- компонент: список с плавающим превью — картинка следует за курсором над строкой -->
+<style>
+.hv-list{border-top:1px solid var(--border)}
+.hv-row{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:24px 8px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text);transition:padding-left .3s}
+.hv-row:hover{padding-left:20px}
+.hv-row .hv-title{font-size:clamp(22px,3vw,36px);font-weight:750;letter-spacing:-.05em;transition:color .3s}
+.hv-row:hover .hv-title{color:var(--accent)}
+.hv-row small{color:var(--text-dim);font:9px ui-monospace,Consolas,monospace;letter-spacing:.14em;text-transform:uppercase;flex:none}
+.hv-ghost{position:fixed;z-index:60;width:240px;height:160px;pointer-events:none;opacity:0;transform:scale(.85) rotate(-3deg);transition:opacity .25s,transform .35s cubic-bezier(.16,1,.3,1);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);background:var(--bg-2);display:grid;place-items:center;color:var(--accent);font:10px ui-monospace,Consolas,monospace;letter-spacing:.2em}
+.hv-ghost.is-on{opacity:1;transform:scale(1) rotate(0)}
+@media(hover:none),(pointer:coarse){.hv-ghost{display:none}}
+</style>
+<div class="hv-list">
+ <a class="hv-row" href="#" data-ghost="01 / SIGNAL"><span class="hv-title">Первый проект</span><small>2026 · branding</small></a>
+ <a class="hv-row" href="#" data-ghost="02 / SIGNAL"><span class="hv-title">Второй проект</span><small>2025 · web</small></a>
+ <a class="hv-row" href="#" data-ghost="03 / SIGNAL"><span class="hv-title">Третий проект</span><small>2025 · 3d</small></a>
+ <a class="hv-row" href="#" data-ghost="04 / SIGNAL"><span class="hv-title">Четвёртый</span><small>2024 · editorial</small></a>
+</div>
+<div class="hv-ghost" aria-hidden="true"><span>preview</span></div>
+<script>
+(() => {
+ const ghost = document.querySelector('.hv-ghost');
+ if (!ghost || !matchMedia('(pointer:fine)').matches) return;
+ const label = ghost.querySelector('span');
+ let x = 0, y = 0, gx = 0, gy = 0;
+ addEventListener('pointermove', e => { x = e.clientX; y = e.clientY; }, {passive:true});
+ const loop = () => {
+  gx += (x - gx) * .14; gy += (y - gy) * .14;
+  ghost.style.left = (gx + 26) + 'px';
+  ghost.style.top = (gy - 80) + 'px';
+  requestAnimationFrame(loop);
+ };
+ loop();
+ document.querySelectorAll('.hv-row').forEach(row => {
+  row.addEventListener('pointerenter', () => { label.textContent = row.dataset.ghost || 'preview'; ghost.classList.add('is-on'); });
+  row.addEventListener('pointerleave', () => ghost.classList.remove('is-on'));
+ });
+})();
+</script>

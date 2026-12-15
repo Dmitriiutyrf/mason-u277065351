@@ -1,0 +1,10 @@
+/* palette: barber */
+:root {
+  --bg: #f0e7d6; --bg-2: #e2d7c4; --surface: #fff9ed;
+  --text: #211d18; --text-dim: #645949;
+  --accent: #952f1d; --accent-2: #e8a861; --accent-contrast: #fff9ed;
+  --border: #998670; --radius: 0px; --radius-sm: 0px;
+  --shadow: 0 2px 10px #211d180c, 0 24px 56px -20px #211d1842;
+  --grad: radial-gradient(ellipse at 76% 18%, #e8a86182, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #952f1d2a, transparent 60%), #e2d7c4;
+}

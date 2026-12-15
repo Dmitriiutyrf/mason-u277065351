@@ -1,0 +1,23 @@
+<!-- компонент: сигнальная полоса — моно-строки по краям + 3 метрики с кромкой -->
+<style>
+.signal-strip{margin:0 auto 78px;padding:17px 0 15px;border-top:1px solid color-mix(in srgb,var(--accent) 24%,transparent);border-bottom:1px solid var(--border);position:relative}
+.signal-top,.signal-bottom{display:flex;justify-content:space-between;gap:15px;color:var(--text-dim);font:8px ui-monospace,Consolas,monospace;letter-spacing:.16em}
+.signal-top span:last-child{color:var(--accent)}
+.signal-top i{display:inline-block;width:5px;height:5px;margin-right:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 9px var(--accent)}
+.signal-items{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:25px 0}
+.signal-items>div{display:flex;flex-direction:column;gap:5px;padding-left:17px;border-left:1px solid color-mix(in srgb,var(--accent) 20%,transparent)}
+.signal-items small{color:var(--text-dim);font:8px ui-monospace,Consolas,monospace;letter-spacing:.13em}
+.signal-items b{font-size:17px;letter-spacing:-.04em;color:var(--text)}
+.signal-items span{color:var(--text-dim);font-size:10px}
+.signal-bottom{color:var(--text-dim);opacity:.7}
+@media(max-width:650px){.signal-strip{margin-bottom:52px}.signal-items{grid-template-columns:1fr;gap:15px;padding:20px 0}.signal-items>div{padding:0 0 0 13px}.signal-top,.signal-bottom{font-size:7px}}
+</style>
+<div class="signal-strip">
+ <div class="signal-top"><span><i></i>LIVE MONITORING</span><span>UPDATED · TODAY</span></div>
+ <div class="signal-items">
+  <div><small>МЕТРИКА 01</small><b>Значение</b><span>пояснение одной строкой</span></div>
+  <div><small>МЕТРИКА 02</small><b>Значение</b><span>пояснение одной строкой</span></div>
+  <div><small>МЕТРИКА 03</small><b>Значение</b><span>пояснение одной строкой</span></div>
+ </div>
+ <div class="signal-bottom"><span>DATA VERIFIED · SOURCE DISCLOSED IN REPORT</span><span>SIG/001</span></div>
+</div>

@@ -1,0 +1,10 @@
+/* palette: fintech */
+:root {
+  --bg: #eef2f5; --bg-2: #dee6eb; --surface: #ffffff;
+  --text: #122437; --text-dim: #44556b;
+  --accent: #0746c8; --accent-2: #8ed5ff; --accent-contrast: #ffffff;
+  --border: #b9c9d5; --radius: 26px; --radius-sm: 14px;
+  --shadow: 0 2px 10px #1224370c, 0 24px 56px -20px #12243742;
+  --grad: radial-gradient(ellipse at 76% 18%, #8ed5ff82, transparent 54%),
+          radial-gradient(ellipse at 22% 80%, #0746c82a, transparent 60%), #dee6eb;
+}

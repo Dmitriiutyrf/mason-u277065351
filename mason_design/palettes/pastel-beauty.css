@@ -1,0 +1,9 @@
+/* palette: pastel-beauty — скопируй блок в :root своей страницы */
+:root {
+  --bg: #fdf5f7; --bg-2: #f9eaf0; --surface: #ffffff;
+  --text: #4a2c3a; --text-dim: #977184;
+  --accent: #d4669a; --accent-2: #e89bbf; --accent-contrast: #ffffff;
+  --border: #f0d9e4; --radius: 22px; --radius-sm: 14px;
+  --shadow: 0 12px 38px -14px rgba(74,44,58,.2);
+  --grad: linear-gradient(135deg,#f7c9dd,#e9b7d4);
+}

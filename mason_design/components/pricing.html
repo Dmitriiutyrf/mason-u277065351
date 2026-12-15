@@ -1,0 +1,21 @@
+<!-- компонент: тарифы -->
+<style>
+.price{padding:96px 5vw;max-width:1200px;margin:0 auto;text-align:center}
+.price h2{font-size:clamp(1.9rem,4vw,3rem);color:var(--text);margin:0 0 12px}
+.price>p{color:var(--text-dim);margin:0 0 56px}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left}
+.plan{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:36px;transition:transform .3s,box-shadow .3s}
+.plan:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.plan.hot{border:2px solid var(--accent);position:relative}
+.plan.hot::before{content:'ХИТ';position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--accent);color:var(--accent-contrast);padding:5px 18px;border-radius:999px;font-size:.75rem;font-weight:700;letter-spacing:.08em}
+.plan h3{color:var(--text);margin:0 0 8px}
+.plan .sum{font-size:2.4rem;font-weight:800;color:var(--text);letter-spacing:-.02em;margin:16px 0}
+.plan .sum span{font-size:1rem;color:var(--text-dim);font-weight:500}
+.plan ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:12px}
+.plan li{color:var(--text-dim);font-size:.95rem;padding-left:26px;position:relative}
+.plan li::before{content:'✓';position:absolute;left:0;color:var(--accent);font-weight:800}
+.plan a{display:block;text-align:center;background:var(--accent);color:var(--accent-contrast);padding:14px;border-radius:var(--radius-sm);text-decoration:none;font-weight:700;transition:transform .25s}
+.plan a:hover{transform:scale(1.02)}
+@media(max-width:860px){.price-grid{grid-template-columns:1fr}}
+</style>
+<section class="price"><h2>ТАРИФЫ</h2><p>Подзаголовок секции.</p><div class="price-grid"><div class="plan"><h3>Старт</h3><div class="sum">990 ₽<span>/мес</span></div><ul><li>Пункт</li><li>Пункт</li><li>Пункт</li></ul><a href="#cta">Выбрать</a></div><div class="plan hot"><h3>Популярный</h3><div class="sum">2490 ₽<span>/мес</span></div><ul><li>Пункт</li><li>Пункт</li><li>Пункт</li><li>Пункт</li></ul><a href="#cta">Выбрать</a></div><div class="plan"><h3>Максимум</h3><div class="sum">4990 ₽<span>/мес</span></div><ul><li>Пункт</li><li>Пункт</li><li>Пункт</li><li>Пункт</li></ul><a href="#cta">Выбрать</a></div></div></section>

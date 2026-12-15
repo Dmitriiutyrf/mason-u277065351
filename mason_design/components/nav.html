@@ -1,0 +1,12 @@
+<!-- компонент: навигация (sticky, стекло) -->
+<style>
+.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:16px 32px;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.nav-logo{font-weight:800;font-size:1.25rem;color:var(--text);text-decoration:none;letter-spacing:-.02em}
+.nav-links{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--text-dim);text-decoration:none;font-weight:500;transition:color .25s}
+.nav-links a:hover{color:var(--accent)}
+.nav-cta{background:var(--accent);color:var(--accent-contrast);padding:10px 22px;border-radius:var(--radius-sm);text-decoration:none;font-weight:600;transition:transform .25s,box-shadow .25s}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+@media(max-width:720px){.nav-links{display:none}}
+</style>
+<nav class="nav"><a class="nav-logo" href="#">НАЗВАНИЕ</a><ul class="nav-links"><li><a href="#about">О нас</a></li><li><a href="#offer">Услуги</a></li><li><a href="#contacts">Контакты</a></li></ul><a class="nav-cta" href="#cta">Связаться</a></nav>
