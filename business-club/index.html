@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Разбор — закрытый клуб бизнес-идей</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0e0d0b;
+    --paper:#141310;
+    --card:#1c1a16;
+    --line:#2c2922;
+    --gold:#c9a25f;
+    --gold-soft:#e3c98f;
+    --text:#ece6da;
+    --muted:#9a927f;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--paper);
+    color:var(--text);
+    font-family:'Inter',sans-serif;
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--gold);color:var(--ink)}
+
+  /* ---------- hero ---------- */
+  .hero{
+    min-height:100vh;
+    display:flex;flex-direction:column;justify-content:center;
+    padding:6rem 6vw 4rem;
+    position:relative;
+    background:
+      radial-gradient(ellipse 60% 50% at 75% 20%, rgba(201,162,95,.09), transparent 70%),
+      var(--paper);
+  }
+  .hero::after{
+    content:"";
+    position:absolute;inset:0;
+    background-image:repeating-linear-gradient(0deg,transparent,transparent 79px,rgba(201,162,95,.05) 80px);
+    pointer-events:none;
+  }
+  .tag{
+    display:inline-flex;align-items:center;gap:.6rem;
+    font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--gold);margin-bottom:2.2rem;
+  }
+  .tag::before{content:"";width:2.6rem;height:1px;background:var(--gold)}
+  h1{
+    font-family:'Playfair Display',serif;
+    font-weight:700;
+    font-size:clamp(2.6rem,6.4vw,5.2rem);
+    line-height:1.06;
+    max-width:14ch;
+  }
+  h1 em{font-style:italic;color:var(--gold-soft)}
+  .hero-sub{
+    margin-top:2rem;max-width:34rem;
+    color:var(--muted);font-size:1.08rem;
+  }
+  .hero-cta{margin-top:3rem;display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center}
+  .btn{
+    display:inline-block;padding:1rem 2.4rem;
+    border:1px solid var(--gold);
+    color:var(--ink);background:var(--gold);
+    font-weight:600;font-size:.95rem;letter-spacing:.04em;
+    text-decoration:none;transition:.25s;
+  }
+  .btn:hover{background:var(--gold-soft);border-color:var(--gold-soft)}
+  .btn.ghost{background:transparent;color:var(--text)}
+  .btn.ghost:hover{color:var(--gold-soft);border-color:var(--gold-soft)}
+  .hero-meta{
+    margin-top:5rem;display:flex;gap:4rem;flex-wrap:wrap;
+    border-top:1px solid var(--line);padding-top:2rem;
+  }
+  .hero-meta div span{
+    display:block;font-family:'Playfair Display',serif;
+    font-size:2rem;color:var(--gold-soft);
+  }
+  .hero-meta div small{color:var(--muted);font-size:.82rem;letter-spacing:.06em}
+
+  /* ---------- section shell ---------- */
+  section{padding:6.5rem 6vw}
+  .sec-head{margin-bottom:3.5rem;max-width:44rem}
+  .sec-head h2{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.15;
+  }
+  .sec-head h2 em{color:var(--gold-soft);font-style:italic}
+  .sec-head p{margin-top:1rem;color:var(--muted)}
+
+  /* ---------- how it works ---------- */
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+  .step{background:var(--card);padding:2.4rem 2rem;position:relative;transition:.3s}
+  .step:hover{background:#232019}
+  .step .num{
+    font-family:'Playfair Display',serif;font-size:2.6rem;
+    color:transparent;-webkit-text-stroke:1px var(--gold);
+  }
+  .step h3{margin:1.2rem 0 .6rem;font-size:1.1rem;font-weight:600}
+  .step p{color:var(--muted);font-size:.93rem}
+
+  /* ---------- breakdown sample ---------- */
+  .sample-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:4rem;align-items:center}
+  @media(max-width:900px){.sample-wrap{grid-template-columns:1fr}}
+  .sample-card{
+    background:var(--card);border:1px solid var(--line);
+    padding:2.6rem;position:relative;
+  }
+  .sample-card::before{
+    content:"";position:absolute;top:0;left:0;width:100%;height:3px;
+    background:linear-gradient(90deg,var(--gold),transparent);
+  }
+  .sample-card .week{font-size:.72rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+  .sample-card h3{
+    font-family:'Playfair Display',serif;font-size:1.7rem;margin:.8rem 0 1.2rem;
+  }
+  .sample-card ul{list-style:none}
+  .sample-card li{
+    padding:.85rem 0;border-bottom:1px solid var(--line);
+    color:var(--muted);font-size:.95rem;display:flex;gap:.8rem;
+  }
+  .sample-card li:last-child{border:none}
+  .sample-card li::before{content:"—";color:var(--gold);flex-shrink:0}
+  .blurred{filter:blur(5px);opacity:.55;user-select:none;pointer-events:none}
+  .lock-note{
+    margin-top:1.4rem;display:flex;align-items:center;gap:.6rem;
+    font-size:.85rem;color:var(--gold-soft);
+  }
+
+  /* ---------- pricing ---------- */
+  .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2rem;max-width:1000px}
+  .plan{
+    background:var(--card);border:1px solid var(--line);
+    padding:2.8rem 2.2rem;display:flex;flex-direction:column;transition:.3s;
+  }
+  .plan.featured{border-color:var(--gold);position:relative}
+  .plan.featured::after{
+    content:"выбор членов клуба";position:absolute;top:-.7rem;left:2rem;
+    background:var(--paper);padding:0 .8rem;
+    font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);
+  }
+  .plan h3{font-size:1rem;font-weight:600;letter-spacing:.05em}
+  .plan .price{
+    font-family:'Playfair Display',serif;font-size:2.6rem;
+    color:var(--gold-soft);margin:1.2rem 0 .2rem;
+  }
+  .plan .per{color:var(--muted);font-size:.85rem;margin-bottom:1.6rem}
+  .plan ul{list-style:none;flex:1;margin-bottom:2rem}
+  .plan li{padding:.5rem 0;color:var(--muted);font-size:.92rem;display:flex;gap:.7rem}
+  .plan li::before{content:"✓";color:var(--gold)}
+  .plan .btn{text-align:center}
+
+  /* ---------- audience ---------- */
+  .audience{background:var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .aud-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2.5rem;margin-top:1rem}
+  .aud-item h4{
+    font-family:'Playfair Display',serif;font-size:1.25rem;
+    color:var(--gold-soft);margin-bottom:.5rem;font-weight:500;
+  }
+  .aud-item p{color:var(--muted);font-size:.92rem}
+
+  /* ---------- footer ---------- */
+  footer{padding:5rem 6vw 3rem;text-align:center}
+  footer .big{
+    font-family:'Playfair Display',serif;font-style:italic;
+    font-size:clamp(1.6rem,3.4vw,2.6rem);max-width:26ch;margin:0 auto 2.4rem;
+  }
+  footer .foot-meta{
+    margin-top:4rem;padding-top:1.6rem;border-top:1px solid var(--line);
+    display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;
+    color:var(--muted);font-size:.8rem;
+  }
+  footer a{color:var(--gold-soft);text-decoration:none}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="tag">закрытый клуб · доступ по подписке</div>
+  <h1>Одна бизнес-идея в&nbsp;неделю. <em>Разобрана до&nbsp;копейки.</em></h1>
+  <p class="hero-sub">
+    Каждый понедельник члены клуба получают глубокий разбор одной рабочей
+    бизнес-идеи: экономика, юниты, подводные камни и план запуска на 90 дней.
+    Без воды, без мотивации — только цифры и практика для владельцев малого бизнеса.
+  </p>
+  <div class="hero-cta">
+    <a class="btn" href="#pricing">Вступить в клуб</a>
+    <a class="btn ghost" href="#sample">Посмотреть пример разбора</a>
+  </div>
+  <div class="hero-meta">
+    <div><span>52</span><small>разбора в год</small></div>
+    <div><span>300+</span><small>владельцев бизнеса внутри</small></div>
+    <div><span>90 дней</span><small>план внедрения каждой идеи</small></div>
+  </div>
+</header>
+
+<section id="how">
+  <div class="sec-head">
+    <h2>Как устроена <em>неделя в клубе</em></h2>
+    <p>Никакого шума и бесконечных лент. Один цикл — одна идея — один результат.</p>
+  </div>
+  <div class="steps">
+    <div class="step">
+      <div class="num">01</div>
+      <h3>Понедельник — разбор</h3>
+      <p>Глубокий анализ идеи: рынок, маржинальность, стартовые вложения, реальные кейсы.</p>
+    </div>
+    <div class="step">
+      <div class="num">02</div>
+      <h3>Среда — юнит-экономика</h3>
+      <p>Рабочая таблица с расчётами: подставьте свои цифры и увидьте точку безубыточности.</p>
+    </div>
+    <div class="step">
+      <div class="num">03</div>
+      <h3>Пятница — обсуждение</h3>
+      <p>Закрытый чат: вопросы автору разбора и опыт тех, кто уже внедрил похожее.</p>
+    </div>
+    <div class="step">
+      <div class="num">04</div>
+      <h3>Всегда — архив</h3>
+      <p>Полный доступ ко всем прошлым разборам с момента вступления в клуб.</p>
+    </div>
+  </div>
+</section>
+
+<section id="sample">
+  <div class="sec-head">
+    <h2>Так выглядит <em>разбор</em></h2>
+    <p>Фрагмент реального выпуска. Полная версия — только для членов клуба.</p>
+  </div>
+  <div class="sample-wrap">
+    <div class="sample-card">
+      <div class="week">выпуск №34 · понедельник</div>
+      <h3>Мобильная химчистка салонов авто</h3>
+      <ul>
+        <li>Стартовые вложения: 180–260 тыс. ₽, оборудование и выездной комплект</li>
+        <li>Средний чек 4 500 ₽, себестоимость заказа ≈ 900 ₽</li>
+        <li>Точка безубыточности: 2 заказа в день при загрузке 22 дня в месяц</li>
+        <li class="blurred">Каналы привлечения: партнёрство с детейлинг-студиями и …</li>
+        <li class="blurred">Главная ошибка новичков: закупка химии без теста на …</li>
+        <li class="blurred">План запуска на 90 дней: неделя 1 — регистрация ИП и …</li>
+      </ul>
+      <div class="lock-note">◆ Остальное откроется после вступления</div>
+    </div>
+    <div>
+      <h3 style="font-family:'Playfair Display',serif;font-size:1.6rem;margin-bottom:1rem">Не «идеи ради идей»</h3>
+      <p style="color:var(--muted)">
+        Каждый выпуск — это не вдохновляющая история, а рабочий документ.
+        Мы проверяем цифры на реальных компаниях, разговариваем с теми, кто уже
+        зарабатывает в этой нише, и честно пишем, где идея не сработает.
+        Если идея слабая — вы узнаете об этом до того, как вложились.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="sec-head">
+    <h2>Подписка</h2>
+    <p>Закрытое сообщество не бывает бесплатным — и это гарантия качества разговора внутри.</p>
+  </div>
+  <div class="pricing">
+    <div class="plan">
+      <h3>Месяц</h3>
+      <div class="price">1 900 ₽</div>
+      <div class="per">в месяц, отмена в любой момент</div>
+      <ul>
+        <li>4 разбора в месяц</li>
+        <li>Таблицы юнит-экономики</li>
+        <li>Закрытый чат клуба</li>
+      </ul>
+      <a class="btn ghost" href="#join">Выбрать</a>
+    </div>
+    <div class="plan featured">
+      <h3>Год</h3>
+      <div class="price">14 900 ₽</div>
+      <div class="per">в год — два месяца в подарок</div>
+      <ul>
+        <li>52 разбора в год</li>
+        <li>Полный архив всех выпусков</li>
+        <li>Закрытый чат и пятничные обсуждения</li>
+        <li>Ежеквартальный разбор вашего бизнеса</li>
+      </ul>
+      <a class="btn" href="#join">Вступить на год</a>
+    </div>
+  </div>
+</section>
+
+<section class="audience">
+  <div class="sec-head">
+    <h2>Для кого этот клуб</h2>
+  </div>
+  <div class="aud-grid">
+    <div class="aud-item">
+      <h4>Владельцы малого бизнеса</h4>
+      <p>Кофейни, салоны, мастерские, локальные сервисы — те, кто ищет вторую ногу для своего дела.</p>
+    </div>
+    <div class="aud-item">
+      <h4>Те, кто считает деньги</h4>
+      <p>Мы не пишем «пассивный доход». Мы пишем маржу, сроки окупаемости и цену ошибки.</p>
+    </div>
+    <div class="aud-item">
+      <h4>Практики, не мечтатели</h4>
+      <p>Клуб для тех, кто готов проверить идею за 90 дней, а не коллекционировать их годами.</p>
+    </div>
+  </div>
+</section>
+
+<footer id="join">
+  <p class="big">«Лучше один разбор в неделю, чем сто видео про успешный успех»</p>
+  <a class="btn" href="mailto:join@razbor.club">Запросить приглашение</a>
+  <div class="foot-meta">
+    <span>© 2026 Клуб «Разбор»</span>
+    <span>Вопросы: <a href="mailto:join@razbor.club">join@razbor.club</a></span>
+    <span>Набор ограничен — не более 500 членов</span>
+  </div>
+</footer>
+
+</body>
+</html>
