@@ -1,1 +1,7 @@
 _exp_*.json
+credentials*.json
+client_secret*.json
+*oauth*.json
+token*.json
+*.pem
+*.key
