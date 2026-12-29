@@ -1,0 +1,50 @@
+{
+ "SessionStart": [
+  {
+   "matcher": "",
+   "hooks": [
+    {
+     "type": "command",
+     "timeout": 15,
+     "command": "python C:/1/NEW-PRO/radar/session_hooks.py start alina"
+    }
+   ]
+  }
+ ],
+ "Stop": [
+  {
+   "matcher": "",
+   "hooks": [
+    {
+     "type": "command",
+     "timeout": 15,
+     "command": "python C:/1/NEW-PRO/radar/session_hooks.py end alina"
+    }
+   ]
+  }
+ ],
+ "SessionEnd": [
+  {
+   "matcher": "",
+   "hooks": [
+    {
+     "type": "command",
+     "timeout": 15,
+     "command": "python C:/1/NEW-PRO/radar/session_hooks.py end alina"
+    }
+   ]
+  }
+ ],
+ "PostCompaction": [
+  {
+   "matcher": "",
+   "hooks": [
+    {
+     "type": "command",
+     "timeout": 15,
+     "command": "python C:/1/NEW-PRO/radar/session_hooks.py compact alina"
+    }
+   ]
+  }
+ ]
+}

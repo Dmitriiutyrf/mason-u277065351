@@ -1,0 +1,36 @@
+TOTAL 2126
+============================================================
+FROM: Контур <noreply@kontur.ru>
+SUBJ: Уведомление безопасности
+DATE: 26.12.2026 17:16
+BODY: [{ Image: alt - Контурsource - https://s.kontur.ru/common-v2/logos/logo-kontur-32@2x.png }](https://kontur.ru) { Image: alt - source - https://s.kontur.ru/common-v2/icons-ui/black/notification-bell-alarm/notification-bell-alarm-64-Regular.png } Уведомление безопасности В учетную записьohrana.krs@mail.ruсовершен вход с нового устройства. Если это были не вы — рекомендуем его проверить. [Проверить вход](https://cabinet.kontur.ru/security-notifications/b4f4ed5cc23443f4b19ce6939192478980c3d87783fc0ef91b92149844a12557?ActionName=auth.api.login.workplaces) АО «ПФ «СКБ Контур». Россия, Екатеринбург, 
+============================================================
+FROM: Контур <noreply@kontur.ru>
+SUBJ: Уведомление безопасности
+DATE: 26.12.2026 13:33
+BODY: [{ Image: alt - Контурsource - https://s.kontur.ru/common-v2/logos/logo-kontur-32@2x.png }](https://kontur.ru) { Image: alt - source - https://s.kontur.ru/common-v2/icons-ui/black/notification-bell-alarm/notification-bell-alarm-64-Regular.png } Уведомление безопасности В учетную записьohrana.krs@mail.ruсовершен вход с нового устройства. Если это были не вы — рекомендуем его проверить. [Проверить вход](https://cabinet.kontur.ru/security-notifications/b4f4ed5cc23443f4b19ce69391924789cffd20903bbd3a5c2b2921331ebd4537?ActionName=auth.api.login.workplaces) АО «ПФ «СКБ Контур». Россия, Екатеринбург, 
+============================================================
+FROM: Контур <accounts@kontur.ru>
+SUBJ: Вход в сервис
+DATE: 26.12.2026 13:32
+BODY: [{ Image: alt - Контурsource - https://s.kontur.ru/common-v2/logos/logo-kontur-32@2x.png }](https://kontur.ru) Единый вход в сервисы [Войти в сервис](https://auth.kontur.ru/emailapprove?email=ohrana.krs%40mail.ru&remember=true&back=https%3A%2F%2Fwizard.kontur.ru%2Fexternregistration%3Fback%3Dhttps%253A%252F%252Fsetter.kontur.ru%253Fforward_to_rel%253D%25252F%252523%25252Fnewsfeed%25252Ftasks%25253Ffrom%25253DplannerNotificationMail%2526ignoreuor%253Dtrue%2526check_extern_session%253Dtrue&tabs=&customize=extern&lang=ru&approvekey=23D418523F) Если вы не пользуетесь сервисами Контура, проигнориру
+============================================================
+FROM: "Saby" <noreply@sbis.ru>
+SUBJ: Для пользователя Медведева Олеся: Отчет сдан: Уведомление ЕНП за Дек'26 (Медведева Олеся Валерьевна, ИП)
+DATE: 26.12.2026 08:07
+BODY: @media only screen and (max-width: 608px) { #questions { display: none; } } body, table, td { font-family: helvetica, arial, serif, roboto, -apple-system, BlinkMacSystemFont !important; } div, td {font-size: 16px;} .notice-content-table p, .notice-content-table ul, .notice-content-table ol { margin: 0; } a.data_title_link { text-decoration: none; } a.data_title_link:hover { text-decoration: underline; } a.detail_total_link { text-decoration: none; color: #8991A9; } a.detail_total_link:hover { text-decoration: underline; } .notice-news-table p, .notice-news-table ul, .notice-news-table ol { mar
+============================================================
+FROM: "Saby" <noreply@sbis.ru>
+SUBJ: Для пользователя Медведева Олеся: Отчет сдан: Персонифицированные сведения за Ноя'26 (Медведева Олеся Валерьевна, ИП)
+DATE: 26.12.2026 08:01
+BODY: @media only screen and (max-width: 608px) { #questions { display: none; } } body, table, td { font-family: helvetica, arial, serif, roboto, -apple-system, BlinkMacSystemFont !important; } div, td {font-size: 16px;} .notice-content-table p, .notice-content-table ul, .notice-content-table ol { margin: 0; } a.data_title_link { text-decoration: none; } a.data_title_link:hover { text-decoration: underline; } a.detail_total_link { text-decoration: none; color: #8991A9; } a.detail_total_link:hover { text-decoration: underline; } .notice-news-table p, .notice-news-table ul, .notice-news-table ol { mar
+============================================================
+FROM: ohrana.krs@mail.ru
+SUBJ: Утренний разбор входящих
+DATE: 26.12.2026 06:36
+BODY: УТРЕННИЙ РАЗБОР ВХОДЯЩИХ 26 декабря 2026 года Всего непрочитанных писем: 203, период с 7 октября по 26 декабря. Итог: требуют действия — 43 письма, но по сути это 12 рабочих тем; информационные — 110; спам — 50. ТРЕБУЮТ ДЕЙСТВИЯ 1. Контур.Экстерн: есть просроченные и ближайшие задачи. Последнее письмо от 25.12: всего 7 задач. Внутри видны: - ответить на запрос сведений по нетрудоспособности — срок был 25.12; - отправить раздел СЗВ-ТД отчета ЕФС-1 за ноябрь — срок был 25.12; - уплатить налоги по требованиям — уже отмечено как просроченное 24.12; - до 30.12 отправить уведомление по НДФЛ за перио
+============================================================
+FROM: ohrana.krs@mail.ru
+SUBJ: Утренний разбор входящих
+DATE: 26.12.2026 06:36
+BODY: УТРЕННИЙ РАЗБОР ВХОДЯЩИХ — 26.12.2026 Проверено 203 непрочитанных письма. Главное: налоги и задачи в Контур.Экстерн, долг МегаФона 30 руб., идентификация домена intex-sb.ru, документы учебного центра и несколько счетов/актов. ТРЕБУЮТ ДЕЙСТВИЯ 1. Контур.Экстерн, ООО «Интекс-СБ» — 7 задач. Просрочено 24.12: уплатить налоги по требованиям. На 25.12 стояли: ответить на запрос сведений по нетрудоспособности и отправить СЗВ-ТД в составе ЕФС-1 за ноябрь. До 30.12: уведомление по НДФЛ за 23–31.12, карточка учета организации за 2026 год, приказ о воинском учете на 2027 год; еще одна задача видна только
