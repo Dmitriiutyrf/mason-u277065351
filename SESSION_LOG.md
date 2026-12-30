@@ -11,3 +11,5 @@
 - 30.12 20:08 `shell-squash` — Р“РѕС‚РѕРІРѕ, Р±СЂР°С‚: `C:\1\NEW-PRO\radar\builds\u277065351\g2_stage2_probe.txt` РџР°РјСЏС‚СЊ РїРµСЂРµРґ СЌС‚РёРј РїРµСЂРµС‡РёС‚Р°РЅР° Рё РїРµСЂРµРїРёСЃР°РЅР°. | файлы: MASON_MEMORY.md, g2_stage2_probe.txt, ORIG_HEAD, FETCH_HEAD, main, main
 - 30.12 20:08 `shell-squash` | файлы: MASON_MEMORY.md, g2_stage2_probe.txt, ORIG_HEAD, FETCH_HEAD, main, main
 - 30.12 20:43 `shell-squash` — Р“РѕС‚РѕРІРѕ, Р±СЂР°С‚: С„Р°Р№Р» СЃРѕР·РґР°РЅ Рё СЃСЂР°Р·Сѓ СѓРґР°Р»С‘РЅ, СЃР»РµРґРѕРІ РІ СЂР°Р±РѕС‡РµР№ РїР°РїРєРµ РЅРµС‚. | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
+- 30.12 20:53 `shell-squash` | файлы: main, main, config, main, HEAD, main
+- 30.12 21:03 `shell-squash` — РџСЂРёС€Р»Рё СЃР°РјСѓ СЂР°СЃС€РёС„СЂРѕРІРєСѓ, РєРѕС‚РѕСЂСѓСЋ РЅСѓР¶РЅРѕ РїРѕС‡РёСЃС‚РёС‚СЊ. | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
