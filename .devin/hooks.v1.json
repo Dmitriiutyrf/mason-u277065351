@@ -46,5 +46,17 @@
     }
    ]
   }
+ ],
+ "PostToolUse": [
+  {
+   "matcher": "",
+   "hooks": [
+    {
+     "type": "command",
+     "timeout": 15,
+     "command": "python C:/1/NEW-PRO/radar/session_hooks.py step mason"
+    }
+   ]
+  }
  ]
 }
