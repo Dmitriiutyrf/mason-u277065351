@@ -18,3 +18,5 @@
 - 30.12 21:49 `shell-squash` | файлы: main, main, config, main, HEAD, main
 - 31.12 01:04 `shell-squash` | файлы: main, main, config, main, HEAD, main
 - 31.12 01:41 `shell-squash` — Р¤СЂР°Р·Р° РѕР±РѕСЂРІР°Р»Р°СЃСЊ, Р±СЂР°С‚ вЂ” РµСЃР»Рё РЅР°Р№РґС‘С€СЊ РІР°СЂРёР°РЅС‚ РґРµС€РµРІР»Рµ, РєРёРґР°Р№ СЃСЃС‹Р»РєСѓ: РїСЂРѕРІРµСЂСЋ С†РµРЅСѓ, РЅР°Р»РёС‡РёРµ Рё РїРѕРґРІРѕС…. | файлы: ORIG_HEAD, FETCH_HEAD, main, main, config, main
+- 31.12 01:51 `shell-squash` | файлы: main, main, config, main, HEAD, main
+- 31.12 15:22 `shell-squash` — Р‘СЂР°С‚, РЅР° СЃРЅРёРјРѕРє 15:22 РєСЂСѓС‚РёС‚СЃСЏ **36 python-РїСЂРѕС†РµСЃСЃРѕРІ**: 14 `python.exe` Рё 22 `pythonw.exe`; РІСЃРµРіРѕ РїСЂРѕС†РµСЃСЃРѕРІ РЅР° РјР°С€РёРЅРµ 527. РџРѕР»РЅС‹Р№ СЃРїРёСЃРѕРє С‚СѓС‚: `C:\1\NEW-PRO\radar\builds\u277 | файлы: MASON_MEMORY.md, process_list_3112.txt, ORIG_HEAD, FETCH_HEAD, main, main

@@ -1,0 +1,586 @@
+Process list snapshot: 31.12.2026 15:22:11
+Total processes seen: 527; access-denied/vanished during scan: 0
+Python processes: 36 total (14 python.exe, 22 pythonw.exe, rest other python* names); scanner process excluded
+
+PYTHON PROCESSES
+PID     PPID    RSS_MB  STARTED         NAME         CMD
+2888    44484   2560    31.12 09:43:59  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\Instagram\agent\ComfyUI\alina_media\scripts\alina_voice_server.py
+3032    35736   14      31.12 15:06:50  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\nmh_stub.py chrome-extension://npclhjbddhklpbnacpjloidibaggcgon/ --parent-window=0
+8292    27124   10      30.12 19:37:59  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\gauth_listener.py
+12152   27124   11      30.12 19:34:23  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\alina_maxbot.py
+14056   10616   5       27.12 11:59:33  pythonw.exe  pythonw C:\Users\HID\Tools\graphicle\serve_watchdog.py
+14916   33148   12      28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+22600   41420   1       27.12 11:59:44  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\Users\HID\Tools\graphicle\serve_watchdog.py
+22820   20532   9       25.12 16:03:11  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\tools\devin_voice_server.py
+23044   43092   4       31.12 15:15:16  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+23448   27124   14      30.12 19:37:53  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_bot.py
+24556   27124   39      30.12 19:37:42  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\watch_ws.py
+25964   12600   5       31.12 00:37:37  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\tunnel_supervise.py
+26216   27124   1       30.12 19:38:01  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\g2_gateway.py
+28084   23076   0       28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+28428   27124   1       30.12 19:37:46  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\ig_rest.py
+30200   28084   2       28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+31080   4812    12      24.12 15:10:04  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\Бухгалтерия\buh_service.py
+31852   23044   71      31.12 15:15:16  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+32392   27124   7       30.12 19:38:10  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_terminal_bridge.py
+32692   6340    16      27.12 11:59:44  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u agent_watchdog.py
+33148   14164   0       28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+34184   3236    28      31.12 09:52:01  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\1\NEW-PRO\radar\watchdog.py
+35320   34184   21      31.12 13:44:44  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\user_worker.py
+35912   36724   2       26.12 10:18:31  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\output\test_lab\status_svc_alina.py
+36288   45072   4       31.12 15:19:56  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+40796   26216   0       30.12 19:38:05  python.exe   C:\1\NEW-PRO\venvs\g2gw\Scripts\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+41700   36288   130     31.12 15:19:56  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+41820   34184   101     31.12 14:12:11  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\glasses_relay.py
+41976   27124   17      30.12 19:37:36  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\bot.py
+42304   27124   1       30.12 19:37:37  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\publish_queue.py
+42604   40796   18      30.12 19:38:07  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+43656   27124   35      30.12 20:41:31  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\devin_bridge.py
+44316   27124   58      30.12 19:37:58  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_app/app.py
+44484   23392   0       31.12 09:43:59  python.exe   C:\1\Instagram\agent\tts-lab\.venv\Scripts\python.exe C:\1\Instagram\agent\ComfyUI\alina_media\scripts\alina_voice_server.py
+44816   12600   2       31.12 00:37:36  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_tunnel.py
+45876   34184   24      31.12 10:28:20  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\aimax\alina_daemon.py
+
+ALL PROCESSES
+PID     PPID    RSS_MB  STARTED         NAME                         CMD
+236     4       109     17.12 04:14:14                               
+26240   36784   28      24.12 14:42:46  Acrobat.exe                  C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe --type=renderer /prefetch:1 C:\Users\HID\Downloads\Расходная накладная № 116 от 05 августа 2026 г.pdf
+36784   26348   10      24.12 14:42:46  Acrobat.exe                  C:\Program Files\Adobe\Acrobat DC\Acrobat\Acrobat.exe C:\Users\HID\Downloads\Расходная накладная № 116 от 05 августа 2026 г.pdf
+21580   11016   2       18.12 22:54:45  Adobe Crash Processor.exe    C:\Program Files\WindowsApps\AdobeSystemsIncorporated.AdobePhotoshopExpress_6.11.11.0_x64__mtcwf2zmmt10c\Adobe Crash Processor.exe v1
+6168    15356   68      24.12 14:42:50  AdobeCollabSync.exe          C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe -c --type=collab-renderer --proc=15356
+15356   36784   6       24.12 14:42:50  AdobeCollabSync.exe          C:\Program Files\Adobe\Acrobat DC\Acrobat\AdobeCollabSync.exe -c
+7456    4492    9       17.12 04:14:31  AggregatorHost.exe           
+38808   43672   21      31.12 00:06:44  ai.exe                       C:\Program Files\Microsoft Office\root\vfs\ProgramFilesCommonX64\Microsoft Shared\Office16\AI\ai.exe 71A46700-A380-4448-8894-70162A6C8B7F 0D8E2960-2F5B-4B9F-A067-A5BCF4F7F2B0 43672 C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE WordCombinedFloatie
+1700    20048   20      30.12 19:49:00  AnyDesk.exe                  C:\Program Files (x86)\AnyDesk\AnyDesk.exe
+4456    1472    20      17.12 04:14:31  AnyDesk.exe                  C:\Program Files (x86)\AnyDesk\AnyDesk.exe --service
+20048   8156    14      17.12 08:14:36  AnyDesk.exe                  C:\Program Files (x86)\AnyDesk\AnyDesk.exe --control
+30256   8156    22      18.12 20:32:48  AnyDesk.exe                  C:\Program Files (x86)\AnyDesk\AnyDesk.exe
+46008   4456    149     31.12 15:16:48  AnyDesk.exe                  C:\Program Files (x86)\AnyDesk\AnyDesk.exe --backend
+18336   1636    8       17.12 08:23:15  AppActions.exe               C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe -Embedding
+12972   1636    17      17.12 08:13:18  ApplicationFrameHost.exe     C:\WINDOWS\system32\ApplicationFrameHost.exe -Embedding
+6728    37344   7       27.12 16:13:34  apps.plugin.exe              C:\Program Files\Netdata\usr\libexec\netdata\plugins.d\apps.plugin.exe 1
+17148   780     1       24.12 14:18:30  AppVShNotify.exe             C:\Program Files\Common Files\Microsoft Shared\ClickToRun\AppVShNotify.exe
+4464    1472    3       17.12 04:14:31  armsvc.exe                   
+14668   1472    18      26.12 21:20:04  AsusAppService.exe           
+4404    38252   1       26.12 21:20:07  AsusHotkey.exe               
+38252   1472    3       26.12 21:19:59  AsusOptimization.exe         
+32780   38252   2       26.12 21:20:07  AsusOptimizationStartupTask.exe C:\WINDOWS\System32\DriverStore\FileRepository\asussci2.inf_amd64_9dcdc4a5c38592f7\ASUSOptimization\AsusOptimizationStartupTask.exe
+15396   16584   3       26.12 21:21:07  AsusOSD.exe                  C:\WINDOWS\System32\DriverStore\FileRepository\asussci2.inf_amd64_9dcdc4a5c38592f7\ASUSOptimization\AsusOSD.exe
+4388    1472    2       17.12 04:14:31  AsusPTPService.exe           
+39940   1472    13      26.12 21:20:03  AsusSoftwareManager.exe      
+10800   39940   14      26.12 21:30:04  AsusSoftwareManagerAgent.exe C:\WINDOWS\System32\DriverStore\FileRepository\asussci2.inf_amd64_9dcdc4a5c38592f7\ASUSSoftwareManager\AsusSoftwareManagerAgent.exe Start ccb43cb8-be5a-403f-89fe-ee973345cd2b
+9144    1472    1       26.12 21:20:04  AsusSwitch.exe               
+34920   1472    8       26.12 21:20:00  AsusSystemAnalysis.exe       
+31056   1472    2       26.12 21:19:59  AsusSystemDiagnosis.exe      
+25616   3556    69      30.12 09:35:22  audiodg.exe                  C:\WINDOWS\system32\AUDIODG.EXE 0x000000000000069C
+16812   1636    37      21.12 18:44:06  backgroundTaskHost.exe       C:\WINDOWS\system32\backgroundTaskHost.exe -ServerName:App.AppXe9cvj1thv1hmcw0cs98xm3r97tyzy2xs.mca
+11272   14180   1       29.12 10:01:40  bash.exe                     C:\Program Files\Git\bin\..\usr\bin\bash.exe -c npm run dev
+13488   38048   0       27.12 11:59:44  bash.exe                     C:\Program Files\Git\bin\..\usr\bin\bash.exe -c cd /c/1/Instagram/agent/scripts && nohup pythonw -u agent_watchdog.py >/dev/null 2>&1 & cd /c/1/NEW-PRO/radar && nohup pythonw -u watchdog.py >/dev/null 2>&1 & nohup pythonw "C:\Users\HID\Tools\graphicle\serve_wa
+14180   376     0       29.12 10:01:39  bash.exe                     C:\Program Files\Git\bin\bash.exe -c npm run dev
+27292   41552   0       29.12 10:01:40  bash.exe                     C:\Program Files\Git\usr\bin\bash.exe /c/Program Files/nodejs/npm run dev
+28784   36164   9       31.12 01:23:35  bash.exe                     C:\Program Files\Git\bin\..\usr\bin\bash.exe -c cd /c/1/NEW-PRO && tail -n 0 -f logs/glasses_relay.log | grep --line-buffered -E "echo drop|agent\[|stt:|tts:|think|error|500|rc=|Traceback|reaped|child exit|ops-echo" 
+36164   376     6       31.12 01:23:35  bash.exe                     C:\Program Files\Git\bin\bash.exe -c cd /c/1/NEW-PRO && tail -n 0 -f logs/glasses_relay.log | grep --line-buffered -E "echo drop|agent\[|stt:|tts:|think|error|500|rc=|Traceback|reaped|child exit|ops-echo" 
+40100   34792   0       27.12 12:18:30  bash.exe                     C:\Program Files\Git\bin\..\usr\bin\bash.exe -c taskkill //PID 21716 //F 2>/dev/null; sleep 3; ls "C:\Users\HID\.ollama\models\manifests\registry.ollama.ai\library" | head -8; cd /c/1/NEW-PRO/radar && OLLAMA_MODELS='C:\Users\HID\.ollama\models' nohup ollama se
+41364   45332   8       31.12 15:21:59  bash.exe                     C:\Program Files\Git\usr\bin\bash.exe -c python - <<'PY'
+import psutil, os, re, datetime, json
+out_path = r'C:\1\NEW-PRO\radar\builds\u277065351\process_list_3112.txt'
+self_pid=os.getpid()
+
+def fmt_time(ts):
+    try: return datetime.datetime.fromtimestamp(ts).
+41552   11620   1       29.12 10:01:40  bash.exe                     C:\Program Files\Git\usr\bin\bash.exe /c/Program Files/nodejs/npm run dev
+45332   23140   10      31.12 15:21:59  bash.exe                     C:\Program Files\Git\usr\bin\bash.exe -c python - <<'PY'
+import psutil, os, re, datetime, json
+out_path = r'C:\1\NEW-PRO\radar\builds\u277065351\process_list_3112.txt'
+self_pid=os.getpid()
+
+def fmt_time(ts):
+    try: return datetime.datetime.fromtimestamp(ts).
+3780    38032   2       21.12 18:56:20  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=crashpad-handler --user-data-dir=C:\Users\HID\AppData\Local\Yandex\YandexBrowser\User Data /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --database=C:\Users\HID\AppData\Local\Y
+4816    38032   28      21.12 20:07:26  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+8144    38032   7       21.12 18:56:20  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+10312   38032   7       21.12 20:07:22  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+11560   38032   8       21.12 18:56:20  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=service --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --no
+11688   38032   4       21.12 18:58:21  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=utility --utility-sub-type=autofill.mojom.TflPredictionsService --lang=ru --service-sandbox-type=utility --video-capture-use-gpu-memory-buffer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d -
+25332   38032   15      21.12 20:07:26  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+28652   38032   10      21.12 20:07:22  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=utility --utility-sub-type=speechkit.mojom.Speechkit --lang=ru --service-sandbox-type=none --video-capture-use-gpu-memory-buffer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yand
+31188   38032   43      21.12 18:56:20  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --no-pr
+32800   38032   13      31.12 00:09:29  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+33560   38032   57      26.12 21:33:56  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=gpu-process --gpu-recent-crash-count=0 --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --no-pre-read-main-dll --gpu-preferences=WAAAAAAAAADgAAAEAAAAA
+34836   38032   92      21.12 20:00:01  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+35344   38032   12      21.12 18:56:20  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=utility --utility-sub-type=audio.mojom.AudioService --lang=ru --service-sandbox-type=audio --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --no-pre-r
+38032   20680   213     21.12 18:56:19  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --no-startup-window --external-app-data=null_data --external-app-null-path /prefetch:5 /prefetch:5
+38288   38032   9       21.12 20:07:22  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+43084   38032   31      31.12 10:08:16  browser.exe                  C:\Program Files\Yandex\YandexBrowser\Application\browser.exe --type=renderer --user-id=ec2f3140-8648-4C68-BB25-8CB783D2cb6d --brand-id=yandex --partner-id=corp-common --help-url=https://api.browser.yandex.ru/redirect/help/ --user-agent-info --translate-securi
+2616    39672   172     31.12 10:15:12  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+6884    39672   187     31.12 10:15:06  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+18056   39672   4       31.12 10:15:01  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=service --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --metrics-shmem-handle=2360,i,931201355606606
+21952   39672   4       31.12 10:15:06  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=utility --utility-sub-type=audio.mojom.AudioService --lang=ru --service-sandbox-type=audio --video-capture-use-gpu-memory-buffer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --metrics-shm
+23052   39672   254     31.12 10:15:01  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+24532   39672   183     31.12 10:15:06  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+34716   39672   3       31.12 10:19:26  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+36552   39672   5       31.12 10:15:08  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=utility --utility-sub-type=video_capture.mojom.VideoCaptureService --lang=ru --service-sandbox-type=none --video-capture-use-gpu-memory-buffer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll
+36720   39672   193     31.12 10:15:02  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+37104   39672   182     31.12 10:15:15  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+38648   39672   31      31.12 10:15:01  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --metrics-shmem-handle=2092,i,371385631934130951
+38748   39672   192     31.12 10:15:04  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+39672   34184   93      31.12 10:15:01  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --remote-debugging-port=9224 --user-data-dir=C:\1\browser-acc2 --no-first-run --no-default-browser-check --start-minimized https://x.com
+43520   39672   133     31.12 10:15:05  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+43884   39672   6       31.12 10:15:02  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --top-chrome-webui --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-rast
+44864   39672   4       31.12 10:15:32  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=renderer --user-data-dir=C:\1\browser-acc2 --no-pre-read-main-dll --remote-debugging-port=9224 --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enab
+44880   39672   2       31.12 10:15:01  chrome.exe                   C:\Program Files\Google\Chrome\Application\chrome.exe --type=crashpad-handler --user-data-dir=C:\1\browser-acc2 /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=252,65568 --database=C:\1\browser-acc2\Crashpad --url=https://clie
+12064   25964   27      31.12 00:37:39  cloudflared.exe              C:\Users\HID\cloudflared\cloudflared.exe tunnel --protocol http2 --edge-bind-address 192.168.1.115 --metrics 127.0.0.1:2024 run --token-file C:\Users\HID\cloudflared\g2.token
+40460   44816   19      31.12 00:37:37  cloudflared.exe              C:\Users\HID\cloudflared\cloudflared.exe tunnel --protocol http2 --url http://127.0.0.1:8814 --no-autoupdate
+3936    13480   0       29.12 10:01:40  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c vite --port 5173 --host
+6608    7560    0       28.12 13:02:26  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c npx ^-y^ ^@minimax-ai/code-acp@0.9.2^ ^acp^
+10256   7560    0       28.12 13:02:25  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c npx ^-y^ ^@agentclientprotocol/claude-agent-acp@0.120.1^
+10616   16300   0       17.12 08:15:49  cmd.exe                      C:\WINDOWS\system32\cmd.exe /c C:\Users\HID\Tools\graphicle\serve-loop.bat 
+10900   32812   0       28.12 13:02:42  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c imap-mcp-server
+19216   13640   0       28.12 13:02:42  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c imap-mcp-server
+22772   31864   0       28.12 13:02:36  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c code-acp acp
+26124   376     0       28.12 13:02:38  cmd.exe                      cmd.exe /e:ON /v:OFF /d /c C:\Program Files\nodejs\npx.cmd -y imap-mcp-server
+33612   30552   0       28.12 13:02:38  cmd.exe                      cmd.exe /e:ON /v:OFF /d /c C:\Program Files\nodejs\npx.cmd -y imap-mcp-server
+34776   23140   8       31.12 15:19:55  cmd.exe                      cmd.exe /e:ON /v:OFF /d /c C:\Program Files\nodejs\npx.cmd -y imap-mcp-server
+35736   23660   8       31.12 15:06:50  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c C:\Users\HID\AppData\Local\Perplexity\NativeMessagingHosts\comet-native-host.cmd chrome-extension://npclhjbddhklpbnacpjloidibaggcgon/ --parent-window=0 < \\.\pipe\chrome.nativeMessaging.in.99cbf66079b933f3 > \\.\pipe\chrome
+40296   3620    0       28.12 13:02:36  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c claude-agent-acp
+43560   45244   8       31.12 15:20:00  cmd.exe                      C:\WINDOWS\system32\cmd.exe /d /s /c imap-mcp-server
+26648   1472    20      24.12 20:49:55  codex-windows-sandbox-service.exe 
+24444   3712    25      17.12 16:38:18  com.docker.backend.exe       C:\Users\HID\AppData\Local\Programs\DockerDesktop\resources\com.docker.backend.exe
+27916   24444   186     17.12 16:38:20  com.docker.backend.exe       C:\Users\HID\AppData\Local\Programs\DockerDesktop\resources\com.docker.backend.exe services
+19892   27916   32      17.12 16:38:22  com.docker.build.exe         C:\Users\HID\AppData\Local\Programs\DockerDesktop\resources\com.docker.build.exe --log-no-timestamp
+3700    23660   38      17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --no-pre-read-main-dll --start-stack-profiler --metrics-shmem-handle=2108,i,769144120313562153,16896256
+5404    23660   10      17.12 08:15:31  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-f
+9380    23660   6       17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=utility --utility-sub-type=video_capture.mojom.VideoCaptureService --lang=ru --service-sandbox-type=none --no-pre-read-main-dll --metrics-shmem-handle=3612,i,8362056903169670751,6450254795148832833
+10676   23660   75      17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=gpu-process --gpu-recent-crash-count=0 --no-pre-read-main-dll --start-stack-profiler --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+11044   23660   10      17.12 08:15:31  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-f
+11440   23660   6       17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=service --no-pre-read-main-dll --metrics-shmem-handle=2756,i,1631643260949229770,14203613489771649856,524288
+20928   23660   2       17.12 08:15:19  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=crashpad-handler --user-data-dir=C:\Users\HID\AppData\Local\Perplexity\Comet\User Data /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=196,65568 --database=C:\User
+21484   23660   93      23.12 23:43:32  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-f
+21804   23660   11      28.12 19:47:00  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --start-stack-profiler --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-th
+23660   8156    204     17.12 08:15:19  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe
+24588   23660   6       17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=utility --utility-sub-type=audio.mojom.AudioService --lang=ru --service-sandbox-type=audio --no-pre-read-main-dll --metrics-shmem-handle=3616,i,1009862306155368750,12892111749047112817,524288 --fie
+24764   23660   13      17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --extension-process --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threa
+24852   23660   220     17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --extension-process --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threa
+25152   23660   74      17.12 08:15:20  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --extension-process --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threa
+26536   23660   48      17.12 08:15:24  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-f
+26596   23660   117     17.12 08:15:26  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-f
+30560   23660   55      20.12 21:14:51  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-f
+33484   23660   132     28.12 19:47:00  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --start-stack-profiler --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-th
+39616   23660   66      30.12 09:35:22  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --start-stack-profiler --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-th
+41156   23660   59      31.12 15:06:49  comet.exe                    C:\Program Files\Perplexity\Comet\Application\comet.exe --type=renderer --extension-process --perplexity-backend-url=https://www.perplexity.ai/ --no-pre-read-main-dll --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threa
+4728    14180   0       29.12 10:01:40  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+10232   40304   7       31.12 15:15:15  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+11184   10516   1       27.12 16:13:34  conhost.exe                  
+13076   376     0       28.12 13:02:25  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+13868   3940    6       30.12 19:46:25  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+14292   9432    0       27.12 11:59:44  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+16476   20968   0       28.12 13:02:25  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+17388   10616   1       17.12 08:15:49  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+17896   44484   1       31.12 09:43:59  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+17964   19648   0       22.12 11:38:37  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+18148   29344   1       27.12 16:13:34  conhost.exe                  
+18860   32360   0       27.12 12:18:26  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+18932   41416   6       30.12 19:47:37  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+19660   10532   0       27.12 16:13:34  conhost.exe                  
+19900   24444   6       17.12 16:38:18  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+20448   12872   1       30.12 19:45:07  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+23188   23140   1       26.12 23:20:34  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+23884   40796   0       30.12 19:38:05  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+24036   24028   1       17.12 08:15:02  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+24548   6608    0       28.12 13:02:26  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+27356   18476   0       30.12 02:08:27  conhost.exe                  
+27420   2848    8       30.12 19:45:06  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+27808   36452   1       27.12 16:13:34  conhost.exe                  
+28244   36184   8       30.12 19:45:06  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+30716   32888   2       23.12 08:07:44  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+31444   2648    0       28.12 13:02:23  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+31532   45636   1       30.12 19:45:07  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+33580   37344   0       27.12 16:13:34  conhost.exe                  
+34604   30552   0       28.12 13:02:25  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+37668   10256   0       28.12 13:02:26  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+37720   35736   10      31.12 15:06:50  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+37820   12064   0       31.12 00:37:39  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+38448   36164   6       31.12 01:23:35  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+39556   45332   7       31.12 15:21:59  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+44248   40460   1       31.12 00:37:37  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+44716   21500   7       31.12 15:19:43  conhost.exe                  \??\C:\WINDOWS\system32\conhost.exe 0x4
+8016    1472    2       17.12 04:14:31  cowork-svc.exe               
+29544   22388   8       31.12 09:40:24  crashpad_handler.exe         C:\Users\HID\AppData\Roaming\MAX\max-service\crashpad_handler.exe --no-rate-limit --database=C:/Users/HID/AppData/Local/ONEME/calls/calls-settings\tracer\crash-8224d8b9-0193-4d00-95bd-c637558bf481\crashpad.db --metrics-dir=C:/Users/HID/AppData/Local/ONEME/call
+44348   23576   8       31.12 09:40:17  crashpad_handler.exe         C:\Users\HID\AppData\Roaming\MAX\crashpad_handler.exe --no-rate-limit --database=C:/Users/HID/AppData/Local\ONEME\.crash_dumps\crash-66184b2f-27b3-4cfd-9a6b-7a0ba2d425a9\crashpad.db --metrics-dir=C:/Users/HID/AppData/Local\ONEME\.crash_dumps\crash-66184b2f-27b
+9360    2996    4       17.12 08:13:15  CrossDeviceResume.exe        C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe /tileid MicrosoftWindows.Client.CBS_cw5n1h2txyewy!CrossDeviceResumeApp
+1292    984     3       17.12 04:14:27  csrss.exe                    
+1404    1388    4       17.12 04:14:29  csrss.exe                    
+15252   3624    17      17.12 08:13:29  ctfmon.exe                   /QuitInfo:0000000000000360;0000000000000364;
+34176   1636    5       24.12 12:43:03  DataExchangeHost.exe         C:\Windows\System32\DataExchangeHost.exe -Embedding
+8936    4700    1       17.12 04:14:32  DefenderAiPlatformHost.exe   
+4780    4720    1       17.12 08:13:12  DefenderSessionHelper.exe    C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26110.10-0\DefenderSessionHelper.exe
+376     7560    250     28.12 13:02:25  devin.exe                    c:\Users\HID\AppData\Local\Programs\Devin\resources\app\extensions\windsurf\devin\bin\devin.exe acp
+1800    29008   1497    28.12 13:01:57  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=renderer --user-data-dir=C:\Users\HID\AppData\Roaming\Devin --standard-schemes=vscode-webview,vscode-file --enable-sandbox --secure-schemes=vscode-webview,vscode-file,vscode-remote-resource,vscode-mana
+7560    29008   206     28.12 13:01:58  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.l
+13316   21500   58      31.12 15:19:44  devin.exe                    C:\Users\HID\AppData\Local\devin\cli\bin\devin.exe acp --process-model=daemon
+14116   29008   12      28.12 23:50:26  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=utility --utility-sub-type=audio.mojom.AudioService --lang=en-US --service-sandbox-type=audio --host-resolver-rules=MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP 
+15500   29008   47      28.12 13:01:58  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.l
+20968   7560    53      28.12 13:02:25  devin.exe                    c:\Users\HID\AppData\Local\Programs\Devin\resources\app\extensions\windsurf\devin\bin\devin.exe acp --agent-type summarizer
+21500   43656   92      31.12 15:19:43  devin.exe                    devin -r shell-squash -p вытащи с компа список процессов и скажи сколько питонов крутится
+
+[системная инструкция моста: ты отвечаешь через MAX-мессенджер. НИКОГДА не вставляй содержимое файлов в ответ — пользователь получает каждый созданный файл вложением авт
+23140   23548   163     26.12 23:20:34  devin.exe                    C:\Users\HID\AppData\Local\devin\cli\bin\devin.exe daemon run --for-client
+26192   7560    1942    28.12 19:29:06  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --require=c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\bootstrap-module-lookup.js --import=data:text/javascript,const%20r%3Dprocess.crashReporter%3Bif%28r%29%7Br.addExtraParameter%28%27sentry%5
+27500   30060   1       29.12 10:50:57  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe c:/Users/HID/AppData/Local/Programs/Devin/resources/app/extensions/node_modules/typescript/lib/typingsInstaller.js --globalTypingsCacheLocation C:/Users/HID/AppData/Local/Microsoft/TypeScript/6.0 --enableTele
+29008   32668   113     28.12 13:01:55  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe
+30060   7560    110     29.12 10:50:56  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --require=c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\bootstrap-module-lookup.js --import=data:text/javascript,const%20r%3Dprocess.crashReporter%3Bif%28r%29%7Br.addExtraParameter%28%27sentry%5
+30552   7560    53      28.12 13:02:25  devin.exe                    c:\Users\HID\AppData\Local\Programs\Devin\resources\app\extensions\windsurf\devin\bin\devin.exe acp --agent-type codemap
+30656   29008   12      28.12 13:01:58  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.l
+33676   7560    33      29.12 10:50:56  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --require=c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\bootstrap-module-lookup.js --import=data:text/javascript,const%20r%3Dprocess.crashReporter%3Bif%28r%29%7Br.addExtraParameter%28%27sentry%5
+34032   7560    4       28.12 13:02:42  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --require=c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\bootstrap-module-lookup.js --import=data:text/javascript,const%20r%3Dprocess.crashReporter%3Bif%28r%29%7Br.addExtraParameter%28%27sentry%5
+34916   7560    8       28.12 13:02:22  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --require=c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\bootstrap-module-lookup.js --import=data:text/javascript,const%20r%3Dprocess.crashReporter%3Bif%28r%29%7Br.addExtraParameter%28%27sentry%5
+35024   29008   26      28.12 13:01:57  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --host-resolver-rules=MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, M
+36932   29008   200     28.12 13:01:57  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=gpu-process --user-data-dir=C:\Users\HID\AppData\Roaming\Devin --gpu-preferences=UAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAOAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAABgAAAAAAAAAGAAAAAAAAAAIAAAAAAAAAAgA
+37288   7560    14      29.12 17:35:49  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --require=c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\bootstrap-module-lookup.js --import=data:text/javascript,const%20r%3Dprocess.crashReporter%3Bif%28r%29%7Br.addExtraParameter%28%27sentry%5
+37324   29008   117     28.12 13:01:58  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=utility --utility-sub-type=node.mojom.NodeService --lang=en-US --service-sandbox-type=none --host-resolver-rules=MAP a.localhost 127.0.0.1, MAP b.localhost 127.0.0.1, MAP c.localhost 127.0.0.1, MAP d.l
+40352   29008   3       28.12 13:01:57  Devin.exe                    C:\Users\HID\AppData\Local\Programs\Devin\Devin.exe --type=crashpad-handler --user-data-dir=C:\Users\HID\AppData\Roaming\Devin /prefetch:4 --no-rate-limit --monitor-self-annotation=ptype=crashpad-handler --database=C:\Users\HID\AppData\Roaming\Devin\Crashpad -
+4508    1472    2       17.12 04:14:31  DiracAudSrv.exe              
+18140   1472    3       17.12 08:14:11  DiscSoftBusServiceLite.exe   
+4548    1636    2       21.12 18:44:10  dllhost.exe                  C:\WINDOWS\system32\DllHost.exe /Processid:{B41DB860-64E4-11D2-9906-E49FADC173CA}
+17260   1636    3       27.12 00:09:19  dllhost.exe                  C:\WINDOWS\system32\DllHost.exe /Processid:{DFB65C4C-B34F-435D-AFE9-A86218684AA8}
+28400   1636    1       24.12 14:18:59  dllhost.exe                  C:\WINDOWS\system32\DllHost.exe /Processid:{973D20D7-562D-44B9-B70B-5A0F49CCDF3F}
+28640   1636    2       21.12 18:44:10  dllhost.exe                  C:\WINDOWS\system32\DllHost.exe /Processid:{5250E46F-BB09-D602-5891-F476DC89B700}
+33948   1636    2       21.12 18:44:10  dllhost.exe                  C:\WINDOWS\SysWOW64\DllHost.exe /Processid:{1C6DF0C0-192A-4451-BE36-6A59A86A692E}
+37444   1636    2       21.12 18:44:10  dllhost.exe                  C:\WINDOWS\system32\DllHost.exe /Processid:{CA6CC9F1-867A-481E-951E-A28C5E4F01EA}
+38408   1636    1       27.12 00:09:20  dllhost.exe                  C:\WINDOWS\system32\DllHost.exe /Processid:{17696EAC-9568-4CF5-BB8C-82515AAD6C09}
+3712    6692    1       17.12 16:38:17  Docker Desktop.exe           C:\Users\HID\AppData\Local\Programs\DockerDesktop\Docker Desktop.exe
+5248    22420   10      17.12 16:38:25  Docker Desktop.exe           C:\Users\HID\AppData\Local\Programs\DockerDesktop\frontend\Docker Desktop.exe --type=gpu-process --user-data-dir=C:\Users\HID\AppData\Roaming\Docker Desktop --gpu-preferences=UAAAAAAAAADgAAAEAAAAAAAAAAAAAGAAOAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAAAAA
+12844   22420   97      27.12 11:25:07  Docker Desktop.exe           C:\Users\HID\AppData\Local\Programs\DockerDesktop\frontend\Docker Desktop.exe --type=renderer --user-data-dir=C:\Users\HID\AppData\Roaming\Docker Desktop --standard-schemes=app --enable-sandbox --secure-schemes=app --cors-schemes=dd --fetch-schemes=dd --code-c
+22420   27916   38      17.12 16:38:23  Docker Desktop.exe           C:\Users\HID\AppData\Local\Programs\DockerDesktop\frontend\Docker Desktop.exe --reason=open-tray --analytics-enabled=true --disable-hardware-acceleration=false --crash-reporting-sampling-pct=0 --name=dashboard
+27156   22420   9       17.12 16:38:25  Docker Desktop.exe           C:\Users\HID\AppData\Local\Programs\DockerDesktop\frontend\Docker Desktop.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-US --service-sandbox-type=none --user-data-dir=C:\Users\HID\AppData\Roaming\Docker Desktop --standard-schemes
+29976   27916   21      17.12 16:38:33  docker-agent.exe             C:\Users\HID\.docker\cli-plugins\docker-agent.exe serve api --listen npipe://\\.\pipe\dockerAgent --data-dir C:\Users\HID\AppData\Roaming\Docker\cagent --models-gateway https://ai-backend-service.docker.com/proxy?origin=desktop&desktopVersion=4.92.0&gordonTag=
+3276    42436   65      31.12 15:21:53  docker-scout.exe             C:\Users\HID\.docker\cli-plugins\docker-scout.exe docker-cli-plugin-metadata
+12304   23140   24      31.12 15:19:55  docker.exe                   C:\Users\HID\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe run --rm -i -v C:/1/NEW-PRO/radar/mason_ledger.db:/data/database.db mcp/sqlite
+33136   7384    21      30.12 19:46:35  docker.exe                   C:\Users\HID\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe run --rm -i -v C:/1/NEW-PRO/radar/mason_ledger.db:/data/database.db mcp/sqlite
+37604   40572   21      30.12 19:47:47  docker.exe                   C:\Users\HID\AppData\Local\Programs\DockerDesktop\resources\bin\docker.exe run --rm -i -v C:/1/NEW-PRO/radar/mason_ledger.db:/data/database.db mcp/sqlite
+18092   8156    9       17.12 08:14:08  DTAgent.exe                  C:\Program Files\DAEMON Tools Lite\DTAgent.exe -autorun
+3220    8156    2       18.12 23:09:55  DTShellHlp.exe               C:\Program Files\DAEMON Tools Lite\DTShellHlp.exe
+2176    2000    137     17.12 04:14:30  dwm.exe                      
+37580   18160   12      29.12 10:01:40  esbuild.exe                  C:\1\NEW-PRO\farm-ops\node_modules\@esbuild\win32-x64\esbuild.exe --service=0.21.5 --ping
+16884   1636    44      21.12 15:22:27  explorer.exe                 C:\WINDOWS\explorer.exe /factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b} -Embedding
+20324   1636    44      21.12 15:04:30  explorer.exe                 C:\WINDOWS\explorer.exe /factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b} -Embedding
+23504   1636    46      21.12 14:56:40  explorer.exe                 C:\WINDOWS\explorer.exe /factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b} -Embedding
+24600   1636    69      21.12 12:02:34  explorer.exe                 C:\WINDOWS\explorer.exe /factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b} -Embedding
+32668   16216   238     20.12 17:08:08  explorer.exe                 C:\WINDOWS\Explorer.EXE
+35080   1636    45      21.12 15:28:59  explorer.exe                 C:\WINDOWS\explorer.exe /factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b} -Embedding
+35252   1636    46      21.12 14:44:27  explorer.exe                 C:\WINDOWS\explorer.exe /factory,{75dff2b7-6936-4c06-a8bb-676a7b00b24b} -Embedding
+9296    8156    40      18.12 19:45:37  faygo_connect.exe            C:\Program Files\Faygo Connect\faygo_connect.exe
+1140    2000    4       17.12 04:14:30  fontdrvhost.exe              
+1688    1396    0       17.12 04:14:29  fontdrvhost.exe              
+20876   29344   51      27.12 16:13:34  go.d.plugin.exe              C:\Program Files\Netdata\usr\libexec\netdata\plugins.d\go.d.plugin.exe 1
+19648   27644   1295    22.12 11:38:37  graphicle.exe                C:\Users\HID\Tools\graphicle\graphicle-0.1.18\graphicle-0.1.18-x86_64-pc-windows-msvc\graphicle.exe serve --mcp-tools essentials
+38232   11864   5       31.12 01:23:35  grep.exe                     C:\Program Files\Git\usr\bin\grep.exe --line-buffered -E echo drop|agent\[|stt:|tts:|think|error|500|rc=|Traceback|reaped|child exit|ops-echo
+4536    1472    7       17.12 04:14:31  IntelAudioService.exe        
+2380    1472    1       17.12 04:14:30  IntelCpHDCPSvc.exe           
+7820    4564    5       17.12 08:13:12  ipf_helper.exe               C:\WINDOWS\System32\DriverStore\FileRepository\ipf_cpu.inf_amd64_67eebeb56ed505a2\ipf_helper.exe
+4564    1472    2       17.12 04:14:31  ipf_uf.exe                   
+4692    1472    2       17.12 04:14:31  ipfsvc.exe                   
+4580    1472    1       17.12 04:14:31  jhi_service.exe              
+4500    1472    76      17.12 04:14:31  kittend.exe                  
+1480    1396    1       17.12 04:14:29  LsaIso.exe                   
+1500    1396    18      17.12 04:14:29  lsass.exe                    
+22388   23576   100     31.12 09:40:22  max-service.exe              C:\Users\HID\AppData\Roaming\MAX\max-service\max-service.exe --settings C:/Users/HID/AppData/Local\ONEME\calls\calls-settings --device-id gucvu58ngsWXnkc8DSbUaMgPll4xJUM/vW701g== --bootstrap-port 58471 --rpc-dssl
+23576   37900   394     31.12 09:40:16  max.exe                      C:\Users\HID\AppData\Roaming\MAX\max.exe
+3232    4       1457    17.12 04:14:30  MemCompression               
+13656   1636    27      17.12 08:13:19  MicrosoftStartFeedProvider.exe C:\Program Files\WindowsApps\Microsoft.StartExperiencesApp_1.398.10.0_x64__8wekyb3d8bbwe\MicrosoftStartFeedProvider\MicrosoftStartFeedProvider.exe -Embedding
+4700    1472    15      17.12 04:14:31  MpDefenderCoreService.exe    
+39036   1472    1       24.12 14:17:50  msdtc.exe                    
+6564    37372   40      27.12 02:40:41  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --extension-process --renderer-sub-type=extension --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --n
+8692    37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+9632    37372   8       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+11392   37372   38      27.12 02:40:40  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --ssd-skip-read-main-dll --metrics-shmem-handle=2140,i,14150760682701001040,15495326940933718811,5
+14756   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+15912   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+16652   37372   6       27.12 11:41:06  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+18776   37372   30      31.12 10:51:25  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+22488   37372   8       27.12 02:40:40  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=service --ssd-skip-read-main-dll --metrics-shmem-handle=2936,i,11672366611606966142,1690946965636550452
+22732   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+23524   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+23740   37372   3       27.12 02:40:40  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=crashpad-handler --user-data-dir=C:\Users\HID\AppData\Local\Microsoft\Edge\User Data /prefetch:4 --monitor-self-annotation=ptype=crashpad-handler --user-stream-region=616,65568 --database=C:\U
+26976   37372   11      27.12 11:40:52  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=utility --utility-sub-type=edge_search_indexer.mojom.SearchIndexerInterfaceBroker --lang=ru --service-sandbox-type=search_indexer --message-loop-type-ui --video-capture-use-gpu-memory-buffer -
+29284   37372   5       31.12 10:46:59  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+30092   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+32124   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+35156   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+36524   37372   85      31.12 10:01:03  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+37108   37372   7       27.12 11:40:08  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+37372   448     210     27.12 02:40:40  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --no-startup-window /prefetch:5
+39120   37372   82      31.12 10:01:03  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+40368   37372   96      27.12 02:40:40  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=gpu-process --gpu-recent-crash-count=0 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAI
+40800   37372   11      27.12 11:40:07  msedge.exe                   C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe --type=renderer --js-flags=--ms-user-locale=ru_RU --pdf-upsell-enabled --video-capture-use-gpu-memory-buffer --lang=ru --device-scale-factor=1.25 --num-raster-threads=4 --enable-main-frame-before-act
+3588    12896   4       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=service --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Ac
+6900    12896   6       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=renderer --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.
+8968    12896   6       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=renderer --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.
+12896   36784   43      24.12 14:42:47  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --embedded-browser-webview=1 --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.22210.0 --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWe
+15364   19452   4       20.12 17:08:14  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=service --noerrdialogs --user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x
+18248   12896   6       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=renderer --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.
+19452   12420   40      20.12 17:08:14  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe --embedded-browser-webview=1 --webview-exe-name=SearchHost.exe --webview-exe-version=2610.23000.200.0 --user-data-dir=C:\Users\HID\AppData\Local\Packages\MicrosoftWindows
+20596   19452   11      20.12 17:08:14  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe --type=gpu-process --gpu-recent-crash-count=0 --noerrdialogs --user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26300.10253) AppleWebKi
+23212   12896   7       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=renderer --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.
+23372   19452   9       20.12 17:08:14  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe --type=renderer --noerrdialogs --user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; Cortana 1.18.9.23723; 10.0.0.0.26300.10253) AppleWebKit/537.36 (KHTML, like Gecko) C
+23564   12896   6       24.12 14:42:52  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=renderer --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.
+24496   12896   7       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=renderer --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.exe --webview-exe-version=26.3.
+27016   12896   2       24.12 14:42:47  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=crashpad-handler --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView /prefetch:4 /pfhostedapp:<hex> --monitor-self-annotation=ptype=cr
+29408   19452   24      20.12 17:08:14  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --noerrdialogs --user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64;
+29528   12896   8       24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=gpu-process --gpu-recent-crash-count=0 --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrobat\AVWebview2\DC\EBWebView --webview-exe-name=Acrobat.e
+32560   19452   2       20.12 17:08:14  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.72\msedgewebview2.exe --type=crashpad-handler --user-data-dir=C:\Users\HID\AppData\Local\Packages\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\LocalState\EBWebView /prefetch:4 /pfhostedapp:<hex> 
+37768   12896   18      24.12 14:42:48  msedgewebview2.exe           C:\Program Files (x86)\Microsoft\EdgeWebView\Application\159.0.4402.78\msedgewebview2.exe --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --noerrdialogs --user-data-dir=C:\Users\HID\AppData\Local\Adobe\Acrob
+4720    1472    471     17.12 04:14:31  MsMpEng.exe                  
+10680   36184   17      30.12 19:45:06  msrdc.exe                    msrdc.exe /wslg /silent /v:B3EEFC17-EBCF-4383-9B71-2A32E200C577 /hvsocketserviceid:00000001-FACB-11E6-BD58-64006A7986D3 /plugin:WSLDVC_PACKAGE /wslgsharedmemorypath:WSL\B3EEFC17-EBCF-4383-9B71-2A32E200C577\wslg C:\Program Files\WSL\wslg.rdp
+10772   1472    190     27.12 16:13:26  netdata.exe                  
+6456    10516   4       27.12 16:13:34  network-viewer.plugin.exe    C:\Program Files\Netdata\usr\libexec\netdata\plugins.d\network-viewer.plugin.exe 1
+9300    1472    7       17.12 04:14:34  NisSrv.exe                   
+3620    10256   1       28.12 13:02:26  node.exe                     C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y @agentclientprotocol/claude-agent-acp@0.120.1
+7244    19216   1       28.12 13:02:42  node.exe                     node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+8616    10900   1       28.12 13:02:42  node.exe                     node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+13480   27292   1       29.12 10:01:40  node.exe                     C:\Program Files\nodejs\node.exe C:\Program Files\nodejs/node_modules/npm/bin/npm-cli.js run dev
+13640   26124   1       28.12 13:02:38  node.exe                     C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+16040   24508   16      17.12 08:15:18  node.exe                     node C:\1\Instagram\agent\scripts\web-console.js
+17368   22448   47      30.12 09:42:37  node.exe                     node --use-env-proxy C:\1\NEW-PRO\radar\mason_chat\server.js
+18160   3936    28      29.12 10:01:40  node.exe                     node C:\1\NEW-PRO\farm-ops\node_modules\.bin\\..\vite\bin\vite.js --port 5173 --host
+19344   40296   15      28.12 13:02:36  node.exe                     node C:\Users\HID\AppData\Local\npm-cache\_npx\a5ee9a0457ed0d56\node_modules\.bin\\..\@agentclientprotocol\claude-agent-acp\dist\index.js
+28816   34144   54      28.12 13:02:36  node.exe                     C:\Program Files\nodejs\node.exe C:\Users\HID\.minimax-code\acp-releases\minimax-ai__code@0.9.2-abi147\node_modules\@minimax-ai\code\cli.js acp
+31864   6608    1       28.12 13:02:26  node.exe                     C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y @minimax-ai/code-acp@0.9.2 acp
+32812   33612   1       28.12 13:02:38  node.exe                     C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+34144   22772   1       28.12 13:02:36  node.exe                     node C:\Users\HID\AppData\Local\npm-cache\_npx\ed6e1e60a52c0371\node_modules\.bin\\..\@minimax-ai\code-acp\acp.js acp
+38456   43560   81      31.12 15:20:00  node.exe                     node C:\Users\HID\AppData\Local\npm-cache\_npx\196162161df63b63\node_modules\.bin\\..\imap-mcp-server\dist\index.js
+45244   34776   92      31.12 15:19:56  node.exe                     C:\Program Files\nodejs\\node.exe C:\Program Files\nodejs\\node_modules\npm\bin\npx-cli.js -y imap-mcp-server
+6340    11356   0       27.12 11:59:44  nohup.exe                    C:\Program Files\Git\usr\bin\nohup.exe pythonw -u agent_watchdog.py
+33200   34832   0       27.12 12:18:30  nohup.exe                    C:\Program Files\Git\usr\bin\nohup.exe ollama serve
+41420   10136   0       27.12 11:59:44  nohup.exe                    C:\Program Files\Git\usr\bin\nohup.exe pythonw C:\Users\HID\Tools\graphicle\serve_watchdog.py
+2936    1472    36      17.12 04:14:30  NVDisplay.Container.exe      
+10188   2936    150     17.12 04:14:48  NVDisplay.Container.exe      
+780     1472    29      24.12 14:17:49  OfficeClickToRun.exe         
+41896   33200   42      27.12 12:18:30  ollama.exe                   C:\Users\HID\AppData\Local\Programs\Ollama\ollama.exe serve
+8876    32304   29      24.12 22:15:34  OneDrive.exe                 C:\Program Files\Microsoft OneDrive\OneDrive.exe /updateInstalled /background
+28252   32304   48      24.12 22:15:36  OneDrive.Sync.Service.exe    C:\Program Files\Microsoft OneDrive\26.228.1122.0005\OneDrive.Sync.Service.exe
+6812    1636    13      30.12 19:38:06  OpenConsole.exe              C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe\OpenConsole.exe -Embedding
+22256   1636    13      31.12 00:37:37  OpenConsole.exe              C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe\OpenConsole.exe -Embedding
+24072   1636    2       17.12 08:15:02  OpenConsole.exe              C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe\OpenConsole.exe -Embedding
+27024   30656   3       28.12 13:02:34  OpenConsole.exe              c:\Users\HID\AppData\Local\Programs\Devin\resources\app\node_modules.asar.unpacked\node-pty\build\Release\conpty\OpenConsole.exe --headless --width 80 --height 30 --signal 0x5c0 --server 0x5b8
+33400   30656   3       28.12 13:02:02  OpenConsole.exe              c:\Users\HID\AppData\Local\Programs\Devin\resources\app\node_modules.asar.unpacked\node-pty\build\Release\conpty\OpenConsole.exe --headless --inheritcursor --width 80 --height 30 --signal 0x568 --server 0x55c
+2648    7560    6       28.12 13:02:23  pet.exe                      c:\Users\HID\.devin\extensions\ms-python.vscode-python-envs-1.46.0-win32-x64\python-env-tools\bin\pet.exe server
+17208   30656   9       28.12 13:02:34  powershell.exe               C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+24028   8156    220     17.12 08:15:02  powershell.exe               C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -WindowStyle Normal -File C:\1\NEW-PRO\dashboard.ps1
+40284   30656   9       28.12 13:02:02  powershell.exe               C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe -noexit -command try { . "c:\Users\HID\AppData\Local\Programs\Devin\resources\app\out\vs\workbench\contrib\terminal\common\scripts\shellIntegration.ps1" } catch {}
+31716   8156    37      18.12 22:54:32  PSExpressBroker.exe          C:\Program Files\WindowsApps\AdobeSystemsIncorporated.AdobePhotoshopExpress_6.11.11.0_x64__mtcwf2zmmt10c\PSExpressBroker.exe launch=headless-mode;source=self-restart
+18344   8156    47      18.12 22:54:35  PSExpressCore.exe            C:\Program Files\WindowsApps\AdobeSystemsIncorporated.AdobePhotoshopExpress_6.11.11.0_x64__mtcwf2zmmt10c\PSExpressCore.exe launch=headless-mode;source=self-restart;brokerStartTime=1797609274010;installationSource=acrobat-reader;readerProductSource=ACDC
+2888    44484   2560    31.12 09:43:59  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\Instagram\agent\ComfyUI\alina_media\scripts\alina_voice_server.py
+3032    35736   14      31.12 15:06:50  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\nmh_stub.py chrome-extension://npclhjbddhklpbnacpjloidibaggcgon/ --parent-window=0
+14916   33148   12      28.12 13:02:38  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+23044   43092   4       31.12 15:15:16  python.exe                   C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+28084   23076   0       28.12 13:02:38  python.exe                   C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+30200   28084   2       28.12 13:02:38  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+31852   23044   71      31.12 15:15:16  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+33148   14164   0       28.12 13:02:38  python.exe                   C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+35912   36724   2       26.12 10:18:31  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\output\test_lab\status_svc_alina.py
+36288   45072   4       31.12 15:19:56  python.exe                   C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+40796   26216   0       30.12 19:38:05  python.exe                   C:\1\NEW-PRO\venvs\g2gw\Scripts\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+41700   36288   130     31.12 15:19:56  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+42604   40796   18      30.12 19:38:07  python.exe                   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+44484   23392   0       31.12 09:43:59  python.exe                   C:\1\Instagram\agent\tts-lab\.venv\Scripts\python.exe C:\1\Instagram\agent\ComfyUI\alina_media\scripts\alina_voice_server.py
+8292    27124   10      30.12 19:37:59  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\gauth_listener.py
+12152   27124   11      30.12 19:34:23  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\alina_maxbot.py
+14056   10616   5       27.12 11:59:33  pythonw.exe                  pythonw C:\Users\HID\Tools\graphicle\serve_watchdog.py
+22600   41420   1       27.12 11:59:44  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\Users\HID\Tools\graphicle\serve_watchdog.py
+22820   20532   9       25.12 16:03:11  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\tools\devin_voice_server.py
+23448   27124   14      30.12 19:37:53  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_bot.py
+24556   27124   39      30.12 19:37:42  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\watch_ws.py
+25964   12600   5       31.12 00:37:37  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\tunnel_supervise.py
+26216   27124   1       30.12 19:38:01  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\g2_gateway.py
+28428   27124   1       30.12 19:37:46  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\ig_rest.py
+31080   4812    12      24.12 15:10:04  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\Бухгалтерия\buh_service.py
+32392   27124   7       30.12 19:38:10  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_terminal_bridge.py
+32692   6340    16      27.12 11:59:44  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u agent_watchdog.py
+34184   3236    28      31.12 09:52:01  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\1\NEW-PRO\radar\watchdog.py
+35320   34184   21      31.12 13:44:44  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\user_worker.py
+41820   34184   101     31.12 14:12:11  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\glasses_relay.py
+41976   27124   17      30.12 19:37:36  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\bot.py
+42304   27124   1       30.12 19:37:37  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\publish_queue.py
+43656   27124   35      30.12 20:41:31  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\devin_bridge.py
+44316   27124   58      30.12 19:37:58  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_app/app.py
+44816   12600   2       31.12 00:37:36  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_tunnel.py
+45876   34184   24      31.12 10:28:20  pythonw.exe                  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\aimax\alina_daemon.py
+280     4       48      17.12 04:14:14  Registry                     
+316     3236    7       17.12 08:13:43  RtkAudUService64.exe         C:\WINDOWS\System32\DriverStore\FileRepository\realtekservice.inf_amd64_738c7c0a5920c0cc\RtkAudUService64.exe -background
+4620    1472    7       17.12 04:14:31  RtkAudUService64.exe         
+8452    1636    6       17.12 04:14:32  RtkAudUService64.exe         
+4596    1472    5       17.12 04:14:31  RtkBtManServ.exe             
+35620   1636    0       17.12 22:02:17  RtkUWP.exe                   C:\Program Files\WindowsApps\RealtekSemiconductorCorp.RealtekAudioControl_1.1.137.0_x64__dt26b99r8h8gj\RtkUWP.exe -ServerName:App.AppX2vzv616czv2j97f46vn25b5ksjvhr8z1.mca
+18476   8008    51      30.12 02:08:27  Runner.Listener.exe          
+8008    1472    4       17.12 04:16:32  RunnerService.exe            
+2468    1636    15      17.12 08:15:37  RuntimeBroker.exe            C:\Windows\System32\RuntimeBroker.exe -Embedding
+7884    1636    1       17.12 22:02:17  RuntimeBroker.exe            C:\Windows\System32\RuntimeBroker.exe -Embedding
+11112   1636    24      17.12 08:13:16  RuntimeBroker.exe            C:\Windows\System32\RuntimeBroker.exe -Embedding
+21764   1636    10      17.12 08:14:53  RuntimeBroker.exe            C:\Windows\System32\RuntimeBroker.exe -Embedding
+21892   1636    17      17.12 08:15:13  RuntimeBroker.exe            C:\Windows\System32\RuntimeBroker.exe -Embedding
+36680   1636    19      21.12 18:44:06  RuntimeBroker.exe            C:\Windows\System32\RuntimeBroker.exe -Embedding
+11816   10532   24      27.12 16:13:34  scripts.d.plugin.exe         C:\Program Files\Netdata\usr\libexec\netdata\plugins.d\scripts.d.plugin.exe 1
+12420   1636    22      20.12 17:08:13  SearchHost.exe               C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe -ServerName:CortanaUI.AppXstmwaab17q5s3y22tp6apqz7a45vwv65.mca
+13736   1472    34      24.12 14:19:46  SearchIndexer.exe            
+16408   13736   10      31.12 15:20:02  SearchProtocolHost.exe       
+15028   1472    11      17.12 08:13:38  SecurityHealthService.exe    
+15032   8156    3       17.12 08:13:38  SecurityHealthSystray.exe    C:\Windows\System32\SecurityHealthSystray.exe
+4648    1472    7       17.12 04:14:31  service_update.exe           
+5604    4648    1       17.12 04:14:31  service_update.exe           
+1472    1396    10      17.12 04:14:29  services.exe                 
+10516   10772   1       27.12 16:13:34  sh.exe                       
+10532   10772   1       27.12 16:13:34  sh.exe                       
+29344   10772   1       27.12 16:13:34  sh.exe                       
+36452   10772   1       27.12 16:13:34  sh.exe                       
+37344   10772   1       27.12 16:13:34  sh.exe                       
+33064   1636    35      20.12 17:10:11  ShellExperienceHost.exe      C:\WINDOWS\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe -ServerName:App.AppXtk181tbxbce2qsex02s8tw7hfxa9xb3t.mca
+14252   2996    49      31.12 10:45:44  ShellHost.exe                C:\WINDOWS\system32\shellhost.exe
+2996    3716    28      17.12 08:13:12  sihost.exe                   sihost.exe
+904     4       0       17.12 04:14:17  smss.exe                     
+3440    1472    7       17.12 04:14:31  spoolsv.exe                  
+37180   1636    73      20.12 17:08:10  StartMenuExperienceHost.exe  C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe -ServerName:FullTrustApp.AppXykjsye98af63ez2annt9djke8trg8stn.mca
+1028    1472    13      17.12 08:13:16  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc
+1048    1472    2       17.12 08:13:12  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k LocalSystemNetworkRestricted -p -s webthreatdefusersvc
+1388    1472    12      17.12 04:14:30  svchost.exe                  
+1560    1472    10      17.12 08:13:12  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+1636    1472    52      17.12 04:14:29  svchost.exe                  
+1768    1472    20      17.12 04:14:29  svchost.exe                  
+1776    1472    24      17.12 04:16:38  svchost.exe                  
+1828    1472    1       17.12 04:14:30  svchost.exe                  
+1832    1472    4       17.12 04:14:29  svchost.exe                  
+2108    1472    9       17.12 04:14:30  svchost.exe                  
+2136    1472    5       17.12 04:14:30  svchost.exe                  
+2224    1472    5       17.12 04:14:30  svchost.exe                  
+2232    1472    5       17.12 04:14:30  svchost.exe                  
+2348    1472    4       17.12 04:14:30  svchost.exe                  
+2408    1472    4       17.12 04:14:30  svchost.exe                  
+2416    1472    4       17.12 04:16:33  svchost.exe                  
+2432    1472    1       17.12 04:14:30  svchost.exe                  
+2500    1472    19      17.12 04:14:30  svchost.exe                  
+2512    1472    12      17.12 04:16:36  svchost.exe                  
+2516    1472    7       17.12 04:14:30  svchost.exe                  
+2580    1472    1       17.12 04:14:30  svchost.exe                  
+2596    1472    4       17.12 04:14:30  svchost.exe                  
+2632    1472    6       17.12 04:14:30  svchost.exe                  
+2644    1472    5       17.12 04:14:30  svchost.exe                  
+2964    1472    8       17.12 04:16:39  svchost.exe                  
+2972    1472    2       17.12 04:14:30  svchost.exe                  
+2988    1472    26      17.12 04:17:04  svchost.exe                  
+3024    1472    23      17.12 04:14:30  svchost.exe                  
+3048    1472    5       17.12 04:14:30  svchost.exe                  
+3236    1472    11      17.12 04:14:30  svchost.exe                  
+3264    1472    2       17.12 04:14:30  svchost.exe                  
+3360    1472    5       17.12 04:14:30  svchost.exe                  
+3368    1472    3       17.12 04:14:30  svchost.exe                  
+3492    1472    16      17.12 04:14:30  svchost.exe                  
+3556    1472    11      17.12 04:14:30  svchost.exe                  
+3600    1472    12      17.12 04:14:31  svchost.exe                  
+3624    1472    3       17.12 04:14:30  svchost.exe                  
+3656    1472    12      17.12 08:13:11  svchost.exe                  
+3716    1472    7       17.12 04:14:30  svchost.exe                  
+3768    1472    16      17.12 04:14:30  svchost.exe                  
+3904    1472    6       17.12 04:14:30  svchost.exe                  
+3964    1472    10      17.12 04:14:31  svchost.exe                  
+4000    1472    7       17.12 04:14:31  svchost.exe                  
+4176    1472    3       17.12 04:14:31  svchost.exe                  
+4492    1472    67      17.12 04:14:31  svchost.exe                  
+4516    1472    3       17.12 04:14:31  svchost.exe                  
+4524    1472    1       17.12 04:14:31  svchost.exe                  
+4572    1472    74      17.12 04:14:31  svchost.exe                  
+4588    1472    3       17.12 04:14:31  svchost.exe                  
+4612    1472    0       17.12 04:14:31  svchost.exe                  
+4636    1472    27      17.12 04:14:31  svchost.exe                  
+4656    1472    12      17.12 04:14:31  svchost.exe                  
+4736    1472    6       17.12 04:16:40  svchost.exe                  
+4764    1472    1       17.12 04:14:31  svchost.exe                  
+4828    1472    9       17.12 04:16:39  svchost.exe                  
+5100    1472    4       17.12 04:14:31  svchost.exe                  
+5668    1472    4       17.12 04:14:31  svchost.exe                  
+5720    1472    1       17.12 04:14:31  svchost.exe                  
+5872    1472    4       17.12 04:14:31  svchost.exe                  
+6256    1472    23      17.12 04:16:40  svchost.exe                  
+6316    1472    5       17.12 04:14:48  svchost.exe                  
+6440    1472    2       17.12 04:14:31  svchost.exe                  
+6932    1472    25      17.12 04:16:32  svchost.exe                  
+7084    1472    3       17.12 08:13:21  svchost.exe                  
+7716    1472    6       17.12 08:13:11  svchost.exe                  
+7764    1472    11      31.12 14:05:34  svchost.exe                  
+7848    1472    1       17.12 04:14:31  svchost.exe                  
+7920    1472    21      17.12 04:14:31  svchost.exe                  
+8740    1472    6       27.12 15:40:07  svchost.exe                  
+9604    1472    22      17.12 08:13:12  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k UnistackSvcGroup -s WpnUserService
+9636    1472    6       17.12 04:24:31  svchost.exe                  
+10108   1472    13      17.12 04:17:05  svchost.exe                  
+11164   1472    4       17.12 08:13:16  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k UdkSvcGroup -s UdkUserSvc
+11556   1472    1       27.12 12:25:17  svchost.exe                  
+12480   1472    1       17.12 08:13:20  svchost.exe                  
+13060   1472    4       24.12 05:35:59  svchost.exe                  
+13300   1472    7       17.12 08:13:20  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k DevicesFlow -s DevicesFlowUserSvc
+13520   1472    10      27.12 15:40:06  svchost.exe                  
+13752   1472    12      17.12 08:13:20  svchost.exe                  
+15564   1472    5       27.12 15:40:06  svchost.exe                  
+16124   1472    12      17.12 08:14:23  svchost.exe                  
+16264   1472    17      24.12 20:46:05  svchost.exe                  
+16472   1472    17      17.12 08:13:50  svchost.exe                  
+16828   1472    3       17.12 08:13:52  svchost.exe                  
+16936   1472    3       18.12 04:14:44  svchost.exe                  
+20052   1472    5       24.12 14:18:58  svchost.exe                  C:\WINDOWS\System32\svchost.exe -k UnistackSvcGroup
+20588   1472    10      31.12 15:15:36  svchost.exe                  
+20724   1472    1       17.12 08:17:27  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k PrintWorkflow -s PrintWorkflowUserSvc
+22344   1472    3       27.12 15:40:06  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k BthAppGroup -p -s BluetoothUserService
+26996   1472    1       17.12 08:18:13  svchost.exe                  
+30668   1472    8       17.12 16:57:32  svchost.exe                  C:\WINDOWS\system32\svchost.exe -k LocalService -p -s NPSMSvc
+36532   1472    3       21.12 18:44:21  svchost.exe                  
+4       0       8       01.01 07:00:00  System                       
+0       0       0       01.01 07:00:00  System Idle Process          
+24708   1636    51      29.12 16:38:21  SystemSettings.exe           C:\Windows\ImmersiveControlPanel\SystemSettings.exe -ServerName:microsoft.windows.immersivecontrolpanel
+2732    28456   5       31.12 01:23:35  tail.exe                     C:\Program Files\Git\usr\bin\tail.exe -n 0 -f logs/glasses_relay.log
+9204    3236    12      17.12 08:13:12  taskhostw.exe                taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+27052   3236    14      17.12 09:19:36  taskhostw.exe                taskhostw.exe
+15856   38036   252     30.12 19:49:40  Telegram.exe                 C:\Users\HID\AppData\Roaming\Telegram Desktop\Telegram.exe -noupdate -autostart
+34028   1636    22      20.12 17:08:20  TextInputHost.exe            C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe -ServerName:InputApp.AppXk0k6mrh4r2q0ct33a9wgbez0x7v9cz5y.mca
+10148   1636    2       17.12 04:16:32  unsecapp.exe                 
+11064   1636    4       17.12 08:13:16  UserOOBEBroker.exe           C:\Windows\System32\oobe\UserOOBEBroker.exe -Embedding
+8152    10244   1       28.12 13:02:38  uv.exe                       C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uv.exe tool uvx workspace-mcp
+23036   2876    1       28.12 13:02:38  uv.exe                       C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uv.exe tool uvx workspace-mcp
+23720   34820   44      31.12 15:19:55  uv.exe                       C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uv.exe tool uvx workspace-mcp
+43092   40304   28      31.12 15:15:15  uv.exe                       C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uv.exe tool uvx --from workspace-mcp python C:\1\NEW-PRO\radar\gauth_flow_child.py
+2876    30552   0       28.12 13:02:38  uvx.exe                      C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uvx.exe workspace-mcp
+10244   376     0       28.12 13:02:38  uvx.exe                      C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uvx.exe workspace-mcp
+34820   23140   5       31.12 15:19:55  uvx.exe                      C:\Users\HID\AppData\Local\Programs\Python\Python312\Scripts\uvx.exe workspace-mcp
+40304   8292    5       31.12 15:15:15  uvx.exe                      uvx --from workspace-mcp python C:\1\NEW-PRO\radar\gauth_flow_child.py
+4264    1472    8       17.12 04:14:32  vmcompute.exe                
+40508   10636   495     27.12 00:09:18  vmmemWSL                     
+10636   4264    10      27.12 00:09:18  vmwp.exe                     
+12088   1636    11      17.12 08:13:17  WidgetBoard.exe              C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.28801.60.0_x64__cw5n1h2txyewy\WidgetBoard.exe -RegisterProcessAsComServer -ServerName:Microsoft.Windows.WidgetBoardServer
+12772   1636    13      17.12 08:13:17  WidgetService.exe            C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.19.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe -RegisterProcessAsComServer -Embedding
+22880   36452   5       27.12 16:13:34  windows-events.plugin.exe    C:\Program Files\Netdata\usr\libexec\netdata\plugins.d\windows-events.plugin.exe 1
+24104   1636    199     17.12 08:15:03  WindowsTerminal.exe          C:\Program Files\WindowsApps\Microsoft.WindowsTerminal_1.25.3131.0_x64__8wekyb3d8bbwe\WindowsTerminal.exe -Embedding
+1396    984     3       17.12 04:14:29  wininit.exe                  
+2000    1388    2       17.12 04:14:30  winlogon.exe                 
+19548   29892   16      23.12 23:13:37  WinRAR.exe                   C:\Program Files\WinRAR\WinRAR.exe C:\Users\HID\Downloads\ПК и приложения.rar
+28372   29892   16      23.12 23:21:35  WinRAR.exe                   C:\Program Files\WinRAR\WinRAR.exe C:\Users\HID\Downloads\ПК и приложения.rar
+43672   32668   84      31.12 00:06:43  WINWORD.EXE                  C:\Program Files\Microsoft Office\Root\Office16\WINWORD.EXE /n C:\Users\HID\Desktop\Вскрытие падов.docx
+7228    1472    12      31.12 15:20:20  WmiApSrv.exe                 
+7236    1636    83      17.12 04:14:31  WmiPrvSE.exe                 
+18540   1636    45      30.12 09:35:22  WmiPrvSE.exe                 
+4664    1472    1       17.12 04:14:31  WMIRegistrationService.exe   
+14164   8152    0       28.12 13:02:38  workspace-mcp.exe            C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+23076   23036   0       28.12 13:02:38  workspace-mcp.exe            C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+45072   23720   5       31.12 15:19:56  workspace-mcp.exe            C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+10504   37640   1       30.12 19:45:03  wsl.exe                      C:\WINDOWS\System32\wsl.exe -d docker-desktop -e /usr/bin/vpnkit-bridge --pid-file=/run/vpnkit-bridge.pid guest
+37640   27916   0       30.12 19:45:03  wsl.exe                      C:\WINDOWS\System32\wsl.exe -d docker-desktop -e /usr/bin/vpnkit-bridge --pid-file=/run/vpnkit-bridge.pid guest
+39632   42536   1       30.12 19:45:03  wsl.exe                      C:\WINDOWS\System32\wsl.exe -d docker-desktop -u root -e wsl-bootstrap run --base-image /c/Users/HID/AppData/Local/Programs/DockerDesktop/resources/docker-desktop.iso --cli-iso /c/Users/HID/AppData/Local/Programs/DockerDesktop/resources/wsl/docker-wsl-cli.iso 
+42536   27916   0       30.12 19:45:03  wsl.exe                      C:\WINDOWS\System32\wsl.exe -d docker-desktop -u root -e wsl-bootstrap run --base-image /c/Users/HID/AppData/Local/Programs/DockerDesktop/resources/docker-desktop.iso --cli-iso /c/Users/HID/AppData/Local/Programs/DockerDesktop/resources/wsl/docker-wsl-cli.iso 
+2848    4604    10      30.12 19:45:06  wslhost.exe                   --vm-id {b3eefc17-ebcf-4383-9b71-2a32e200c577} --handle 2492
+12872   10504   1       30.12 19:45:07  wslhost.exe                   --distro-id {ab22e28b-c285-4ee0-9acb-0360be64f953} --vm-id {b3eefc17-ebcf-4383-9b71-2a32e200c577} --handle 736 --event 776 --parent 780
+36184   4604    10      30.12 19:45:06  wslhost.exe                   --vm-id {b3eefc17-ebcf-4383-9b71-2a32e200c577} --handle 2936
+45636   39632   1       30.12 19:45:07  wslhost.exe                   --distro-id {ab22e28b-c285-4ee0-9acb-0360be64f953} --vm-id {b3eefc17-ebcf-4383-9b71-2a32e200c577} --handle 732 --event 776 --parent 780
+31772   4604    2       27.12 00:09:20  wslrelay.exe                  --mode 1 --vm-id {b3eefc17-ebcf-4383-9b71-2a32e200c577} --handle 3012
+4604    1472    14      17.12 04:14:31  wslservice.exe               
+1656    1472    1       17.12 04:14:29  WUDFHost.exe                 
+1860    1472    5       17.12 04:14:29  WUDFHost.exe                 
+1920    1472    6       17.12 04:14:30  WUDFHost.exe                 
+38112   1472    4       27.12 11:56:20  WUDFHost.exe                 
+32888   14844   18      23.12 08:07:44  xraycore.exe                 C:\1\ops\proxy\xraycore.exe run --path C:\1\ops\proxy\connection.json --asset-dir C:\1\ops\proxy
