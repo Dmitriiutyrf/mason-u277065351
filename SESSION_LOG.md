@@ -22,3 +22,6 @@
 - 31.12 15:22 `shell-squash` — Р‘СЂР°С‚, РЅР° СЃРЅРёРјРѕРє 15:22 РєСЂСѓС‚РёС‚СЃСЏ **36 python-РїСЂРѕС†РµСЃСЃРѕРІ**: 14 `python.exe` Рё 22 `pythonw.exe`; РІСЃРµРіРѕ РїСЂРѕС†РµСЃСЃРѕРІ РЅР° РјР°С€РёРЅРµ 527. РџРѕР»РЅС‹Р№ СЃРїРёСЃРѕРє С‚СѓС‚: `C:\1\NEW-PRO\radar\builds\u277 | файлы: MASON_MEMORY.md, process_list_3112.txt, ORIG_HEAD, FETCH_HEAD, main, main
 - 31.12 15:32 `shell-squash` | файлы: main, main, config, main, HEAD, main
 - 31.12 15:33 `shell-squash` — Р‘СЂР°С‚, СЃРІРµР¶РёР№ СЃРЅРёРјРѕРє 15:33: РєСЂСѓС‚РёС‚СЃСЏ **36 python-РїСЂРѕС†РµСЃСЃРѕРІ** вЂ” 14 `python.exe` Рё 22 `pythonw.exe`. РћС‚РґРµР»СЊРЅС‹Р№ СЃРїРёСЃРѕРє С‚РѕР»СЊРєРѕ РїРёС‚РѕРЅРѕРІ: `C:\1\NEW-PRO\radar\builds\u277065351\python_ | файлы: MASON_MEMORY.md, python_processes_3112.txt, ORIG_HEAD, FETCH_HEAD, main, main
+- 31.12 15:43 `shell-squash` | файлы: main, main, config, main, HEAD, main
+- 31.12 16:44 `fine-mochi` — Р“РѕС‚РѕРІРѕ, Р±СЂР°С‚: РїР°РјСЏС‚СЊ РїРµСЂРµРїРёСЃР°РЅР°, РјРёРЅРё-РїСЂРѕРµРєС‚ Р»РµР¶РёС‚ С‚СѓС‚ вЂ” `C:\1\NEW-PRO\radar\builds\u277065351\output\_g2mini\hello.py`. Р—Р°РїСѓСЃРє РїСЂРѕРІРµСЂРµРЅ: РїРµС‡Р°С‚Р°РµС‚ РЅСѓР¶РЅСѓСЋ С„СЂР°Р·Сѓ Р | файлы: MASON_MEMORY.md, hello.py, ORIG_HEAD, FETCH_HEAD, main, main
+- 31.12 16:44 `fine-mochi` | файлы: MASON_MEMORY.md, hello.py, ORIG_HEAD, FETCH_HEAD, main, main
