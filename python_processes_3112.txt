@@ -1,0 +1,41 @@
+Python process list snapshot: 31.12.2026 15:33:40
+Python processes: 36 total (14 python.exe, 22 pythonw.exe, rest other python* names); scanner process excluded
+Processes scanned: 529; access-denied/vanished during scan: 0
+
+PID     PPID    RSS_MB  STARTED         NAME         CMD
+2888    44484   2556    31.12 09:43:59  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\Instagram\agent\ComfyUI\alina_media\scripts\alina_voice_server.py
+3032    35736   14      31.12 15:06:50  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\nmh_stub.py chrome-extension://npclhjbddhklpbnacpjloidibaggcgon/ --parent-window=0
+8292    27124   8       30.12 19:37:59  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\gauth_listener.py
+11456   43404   128     31.12 15:32:42  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+12152   27124   11      30.12 19:34:23  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\alina_maxbot.py
+14056   10616   5       27.12 11:59:33  pythonw.exe  pythonw C:\Users\HID\Tools\graphicle\serve_watchdog.py
+14916   33148   12      28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+22600   41420   1       27.12 11:59:44  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\Users\HID\Tools\graphicle\serve_watchdog.py
+22704   34184   89      31.12 15:32:19  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\glasses_relay.py
+22820   20532   9       25.12 16:03:11  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\tools\devin_voice_server.py
+23448   27124   13      30.12 19:37:53  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_bot.py
+24556   27124   30      30.12 19:37:42  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\watch_ws.py
+25964   12600   4       31.12 00:37:37  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\tunnel_supervise.py
+26216   27124   0       30.12 19:38:01  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\g2_gateway.py
+28084   23076   0       28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+28428   27124   1       30.12 19:37:46  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\ig_rest.py
+30200   28084   2       28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+31080   4812    13      24.12 15:10:04  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\Бухгалтерия\buh_service.py
+32392   27124   6       30.12 19:38:10  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_terminal_bridge.py
+32692   6340    16      27.12 11:59:44  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u agent_watchdog.py
+33148   14164   0       28.12 13:02:38  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\cVO2TZdBiCknsa3a\Scripts\workspace-mcp.exe
+34184   3236    27      31.12 09:52:01  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe C:\1\NEW-PRO\radar\watchdog.py
+34840   42324   71      31.12 15:30:25  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+35320   34184   19      31.12 13:44:44  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\user_worker.py
+35912   36724   2       26.12 10:18:31  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe C:\1\NEW-PRO\output\test_lab\status_svc_alina.py
+40796   26216   0       30.12 19:38:05  python.exe   C:\1\NEW-PRO\venvs\g2gw\Scripts\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+41976   27124   14      30.12 19:37:36  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\bot.py
+42304   27124   0       30.12 19:37:37  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\publish_queue.py
+42324   9424    3       31.12 15:30:25  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\python.exe C:\1\NEW-PRO\radar\gauth_flow_child.py
+42604   40796   15      30.12 19:38:07  python.exe   C:\Users\HID\AppData\Local\Programs\Python\Python312\python.exe -u C:\1\NEW-PRO\tools\g2gw\gateway_server.py --no-gui --mcp
+43404   12904   4       31.12 15:32:42  python.exe   C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\python.exe C:\Users\HID\AppData\Local\uv\cache\archive-v0\GVRUxxYO-Vf9bXAZ\Scripts\workspace-mcp.exe
+43656   27124   32      30.12 20:41:31  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\devin_bridge.py
+44316   27124   5       30.12 19:37:58  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\easybiz_app/app.py
+44484   23392   0       31.12 09:43:59  python.exe   C:\1\Instagram\agent\tts-lab\.venv\Scripts\python.exe C:\1\Instagram\agent\ComfyUI\alina_media\scripts\alina_voice_server.py
+44816   12600   1       31.12 00:37:36  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\NEW-PRO\radar\even_tunnel.py
+45876   34184   23      31.12 10:28:20  pythonw.exe  C:\Users\HID\AppData\Local\Programs\Python\Python312\pythonw.exe -u C:\1\aimax\alina_daemon.py
