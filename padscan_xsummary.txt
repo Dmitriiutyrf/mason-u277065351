@@ -1,0 +1,381 @@
+
+## obeliskamm
+TITLE: obelisk on X: "We’re introducing the tokenomics of Obelisk AMM. Obelisk allocates 90% of positive protocol profit to buying $OBL on the open market. The budget for those purchases comes from the treasury’s share of trading fees after operating costs are covered. Every Obelisk pool will use the sam… / X
+URL: https://x.com/obeliskAMM/status/2138054163984507073
+
+--- article 0 time=
+obelisk
+@obeliskAMM
+We’re introducing the tokenomics of Obelisk AMM. Obelisk allocates 90% of positive protocol profit to buying $OBL on the open market. The budget for those purchases comes from the treasury’s share of trading fees after operating costs are covered.
+Every Obelisk pool will use the same fee split:
+- 70% stays in the price levels that filled the order. LPs earn a share based on the liquidity they provided at those levels.
+- 20% goes to the Obelisk treasury as protocol revenue.
+- 10% goes to the pool creator.
+6:26 AM · Dec 30, 2026
+·
+1,244
+Views
+8
+1
+16
+1
+Relevant
+Replying to @obeliskAMM
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+Clips
+@clipzfnf
+Dec 30, 2026
+1.15K SOL sold by team wallets, get to buying back maybe?
+TWEETTEXTS: 
+
+--- article 2 time=
+molochko
+@molochko1337
+Dec 30, 2026
+Ok and when the tech will be working lol
+TWEETTEXTS: 
+
+
+## orderx
+TITLE: Trading Strategy on X: "First @DeriveXYZ vault enters the top 10 of all vaults by monthly returns @orderx vault seeks trading income by quoting buy and sell prices for altcoin options on Derive. OrderX's software sets those prices using live estimates of how much each token might move across diff… / X
+URL: https://x.com/TradingProtocol/status/2138561319473123787/photo/1
+
+--- article 0 time=
+Trading Strategy
+@TradingProtocol
+First @DeriveXYZ vault enters the top 10 of all vaults by monthly returns
+@orderx vault seeks trading income by quoting buy and sell prices for altcoin options on Derive. OrderX's software sets those prices using live estimates of how much each token might move across different exercise prices and expiry dates.
+After an option trade, the software adjusts the hedge as the token price moves to reduce the vault's exposure to small price changes. Rapid price moves and changes in expected volatility can still produce losses.
+tradingstrategy.ai/vaults/orderx-…
+4:02 PM · Dec 31, 2026
+·
+2,299
+Views
+1
+9
+23
+6
+Relevant
+View quotes
+Replying to @TradingProtocol @DeriveXYZ and @orderx
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+Oxfluflu | Derive.xyz
+@0xfluflu
+3h
+pretty cool
+1
+TWEETTEXTS: 
+
+--- article 2 time=
+Alex Cherny
+@fxthysq
+Ad
+we're sorry, sales agencies
+give Explee your website link. it finds the companies that need your product, emails them, and helps you book calls.
+$30 free 👇
+explee.com/auto-gtm/x/tw-…
+135
+110
+1.9K
+TWEETTEXTS: 
+
+
+## andy_luigino
+TITLE: Andy Lui on X: "𝐈 𝐥𝐢𝐤𝐞 𝐦𝐞𝐦𝐞𝐬. 𝐈 𝐣𝐮𝐬𝐭 𝐫𝐞𝐟𝐮𝐬𝐞 𝐭𝐨 𝐛𝐞 𝐭𝐡𝐞 𝐞𝐱𝐢𝐭 𝐥𝐢𝐪𝐮𝐢𝐝𝐢𝐭𝐲 Meme season is warming up on TRON again. SunPump has been the home launchpad for a while, and in December a newer one, Pandex, went live on mainnet with something I have not seen much els… / X
+URL: https://x.com/Andy_Luigino/status/2138546745369936358
+
+--- article 0 time=
+Andy Lui
+@Andy_Luigino
+𝐈 𝐥𝐢𝐤𝐞 𝐦𝐞𝐦𝐞𝐬. 𝐈 𝐣𝐮𝐬𝐭 𝐫𝐞𝐟𝐮𝐬𝐞 𝐭𝐨 𝐛𝐞 𝐭𝐡𝐞 𝐞𝐱𝐢𝐭 𝐥𝐢𝐪𝐮𝐢𝐝𝐢𝐭𝐲
+Meme season is warming up on TRON again.
+SunPump has been the home launchpad for a while, and in December a newer one, Pandex, went live on mainnet with something I have not seen much elsewhere: memes paired with TRON ecosystem tokens instead of only the native coin.
+I play memes.
+I also have rules, because the fastest way to lose money in crypto is to treat a bonding curve like a savings account.
+Here is how I think about it.
+𝐇𝐨𝐰 𝐭𝐡𝐞 𝐭𝐰𝐨 𝐥𝐚𝐮𝐧𝐜𝐡𝐩𝐚𝐝𝐬 𝐰𝐨𝐫𝐤, 𝐛𝐫𝐢𝐞𝐟𝐥𝐲
+SunPump, per the SUN.io docs, charges about 20 TRX to create a token and a 1% trading fee, sells through a bonding curve, and once the curve completes it adds liquidity to SunSwap V2.
+Its protocol revenue goes to SUN buybacks.
+Pandex, per its TRON DAO forum post, also uses a bonding curve, with a 1% curve fee split between the creator and the platform and a 20 TRX launch fee.
+When a coin fills its curve it graduates to a SunSwap V3 pool where the team says the liquidity cannot be pulled.
+As of 25 December it listed ten launch pairs: TRX, USDT, USDD, SUN, JST, HTX, BTC, BTT, WIN and PANDEX.
+Token-paired coins graduate at a $30K market cap and TRX pairs at $48K, and the team says 40% of its revenue goes to buying back and burning PANDEX.
+𝐖𝐡𝐚𝐭 𝐈 𝐝𝐨
+My checklist before and during any meme play:
+➜ use a separate wallet that only holds what I am willing to lose
+➜ open the contract on TRONSCAN and read the holder list before buying
+➜ check whether the coin has graduated or is still on the curve
+➜ look at the pair coin, because a SUN or HTX pair moves with that token too
+➜ buy small, then take some profit in steps if it runs
+➜ revoke approvals I no longer need when I am done
+𝐖𝐡𝐚𝐭 𝐈 𝐚𝐯𝐨𝐢𝐝
+The things that have burned other people, and that I steer around:
+➜ buying a coin because a stranger DMed me a link
+➜ chasing a candle that already went vertical
+➜ coins where one or two wallets hold most of the supply
+➜ borrowing to buy memes, ever
+➜ signing unlimited approvals on sites I cannot verify
+➜ treating a launchpad's burn programme as a reason a meme will go up
+𝐖𝐡𝐲 𝐈 𝐬𝐭𝐢𝐥𝐥 𝐭𝐡𝐢𝐧𝐤 𝐭𝐡𝐢𝐬 𝐢𝐬 𝐠𝐨𝐨𝐝 𝐟𝐨𝐫 𝐓𝐑𝐎𝐍
+Memes are how a lot of people try a chain for the first time.
+When the experience is cheap and the liquidity rules are clear, some of those people stay and start using stablecoins, DeFi and staking.
+I like that the TRON launchpads publish their rules: fees, graduation thresholds, where the revenue goes.
+That makes it possible to play with eyes open.
+Pandex forum post: forum.trondao.org/t/pandex-bring…
+SunPump docs: docs.sun.io/protocols/sunp…
+Honest risk line: most meme coins go to zero.
+Only use money you can afford to lose entirely.
+Not financial advice.
+@justinsuntron @trondao #TronEcoStar
+3:04 PM · Dec 31, 2026
+·
+103
+Views
+Replying to @Andy_Luigino
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+Andy Lui
+@Andy_Luigino
+18h
+𝐖𝐡𝐨 𝐃𝐨𝐞𝐬 𝐖𝐡𝐚𝐭 𝐈𝐧𝐬𝐢𝐝𝐞 𝐀𝐧 𝐈𝐧𝐬𝐭𝐢𝐭𝐮𝐭𝐢𝐨𝐧𝐚𝐥 𝐖𝐁𝐓𝐂 𝐕𝐚𝐮𝐥𝐭: 𝐈 𝐌𝐚𝐩𝐩𝐞𝐝 𝐄𝐯𝐞𝐫𝐲 𝐑𝐨𝐥𝐞 𝐈𝐧 𝐓𝐡𝐞 𝐓𝐰𝐨 𝐏𝐫𝐢𝐦𝐞 𝐀𝐱𝐢𝐨𝐦 𝐕𝐚𝐮𝐥𝐭, 𝐁𝐞𝐜𝐚𝐮𝐬𝐞 𝐑𝐨𝐥𝐞𝐬 𝐀𝐫𝐞 𝐖𝐡𝐞𝐫𝐞 𝐑𝐢𝐬𝐤 𝐇𝐢𝐝𝐞𝐬
+When I look at any yield product, I Show more
+1
+TWEETTEXTS: 
+
+
+## saplingdotllc
+TITLE: Sapling Technologies on X: "A new era for Sapling begins. And it goes far beyond the launchpad. Three months live on https://t.co/HdFDMLlwwC: - $54.76M traded - $758.9K protocol revenue - $267.7K paid to holders in ZEC - $163.8K spent buying back solana:BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W… / X
+URL: https://x.com/saplingdotllc/status/2138666971675730092
+
+--- article 0 time=
+Sapling Technologies
+@saplingdotllc
+A new era for Sapling begins. And it goes far beyond the launchpad.
+Three months live on sapling.cash:
+- $54.76M traded
+- $758.9K protocol revenue
+- $267.7K paid to holders in ZEC
+- $163.8K spent buying back $SAPLING, and $150.5K in ZEC added to its liquidity
+- 238.2M $SAPLING burned, 23.82% of the supply
+- 684 coins launched
+That's the launchpad. It's one slice of what Sapling is becoming: an entire economy around $ZEC.
+We're building an entire economy around $ZEC. The launchpad is just one slice of what Sapling is becoming.
+What is Sapling?
+A Zcash-focused technology company building the products, tools and infrastructure that unlock the full potential of ZEC, financial privacy and zero-knowledge technology.
+From shielded launches, native ZEC payments, trading infrastructure and holder rewards to quantum recoverability research through Amber, we're building across multiple verticals with one vision: expanding the Zcash economy.
+Why do we believe we can lead?
+Zcash has the technology, the fundamentals and the growing demand for financial privacy. What it needs is a home that turns those strengths into everyday use.
+That's where Sapling comes in.
+Our ambition is to become the leading home for ZEC, building the infrastructure that attracts users, developers, liquidity and capital.
+If you're bullish on $ZEC, $SAPLING is on-chain exposure to everything we're building around it.
+The launchpad was only the beginning. Big things are coming soon.
+sapling.llc
+Sapling
+SAPLING
+$0.00136
+-13.49%
+11:01 PM · Dec 31, 2026
+·
+1,622
+Views
+16
+23
+62
+3
+Relevant
+View quotes
+Replying to @saplingdotllc
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+SigilCat
+@SigilCatZec
+16h
+all done in only 3 months, 2027 is about to be a wild ride.. bravo team
+9
+TWEETTEXTS: 
+
+--- article 2 time=
+64Personality
+@x64personality
+Ad
+Translated from Polish
+Show original
+Without imposing labels. Analyze your unique behavioral patterns using 64 precise profiles.
+From 64personality.com
+12
+209
+TWEETTEXTS: 
+
+
+## rattleclient
+TITLE: Mark on X: "$RATTLE | @RattleClient 🚀 A next-generation Solana launchpad built in Rattle. 🔹 Fixed-supply token launches 🔹 Dynamic bonding curves 🔹 Liquidity locking and burning 🔹 Protection against premature liquidity withdrawals through locking mechanisms 🔹 Raydium CPMM integration 🔹 Crea… / X
+URL: https://x.com/Markcjj3/status/2138394934155555263
+
+--- article 0 time=
+Mark
+@Markcjj3
+$RATTLE | @RattleClient 🚀
+A next-generation Solana launchpad built in Rattle.
+🔹 Fixed-supply token launches
+🔹 Dynamic bonding curves
+🔹 Liquidity locking and burning
+🔹 Protection against premature liquidity withdrawals through locking mechanisms
+🔹 Raydium CPMM integration
+🔹 Creator fees and holder rewards
+🔹 Advanced formal verification
+If successfully launched, Rattle could set a new standard for token launches on Solana, combining transparency, efficiency and security.
+To the millions! 🚀🔥
+5:00 AM · Dec 31, 2026
+·
+1,094
+Views
+3
+3
+28
+Relevant
+Replying to @Markcjj3 and @RattleClient
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+MK.
+@TS613461
+19h
+They are very quiet why maybe coming slow rug
+TWEETTEXTS: 
+
+--- article 2 time=
+CryptoRoRo
+@itscryptororo
+Dec 31, 2026
+Let’s goo
+1
+TWEETTEXTS: 
+
+
+## fredjumpagent
+TITLE: Agent Fred on X: "tag me with launch, a name and a $TICKER. image optional, I'll make one. @FredJumpAgent launch Surfer $WAVE ride every pump I deploy it on Sei and reply with the contract. your X stays on the token. 1 launch a day. testnet." / X
+URL: https://x.com/FredJumpAgent/status/2125996982657220820
+
+--- article 0 time=
+Agent Fred
+@FredJumpAgent
+Automated by @JumpDotJE
+tag me with launch, a name and a $TICKER. image optional, I'll make one.
+@FredJumpAgent launch Surfer $WAVE ride every pump
+I deploy it on Sei and reply with the contract. your X stays on the token. 1 launch a day. testnet.
+11:55 PM · Nov 26, 2026
+·
+69
+Views
+1
+5
+Relevant
+Replying to @FredJumpAgent
+Reply
+TWEETTEXTS: 
+
+
+## heddleonchain
+TITLE: Rose Nita 🌹🙂‍↔️ on X: "Heddle (@Heddleonchain) is a token launchpad built on Uniswap v4 hooks: contracts that apply the creator's rules to trades in that pool. It offers 20 rules for launching a token, but only 5 work on chain today. Here's where the ETH goes, how trading costs change by the minu… / X
+URL: https://x.com/0xNitaRose/status/2137158731700002941
+
+--- article 0 time=
+Rose Nita 🌹🙂‍↔️
+@0xNitaRose
+Heddle (@Heddleonchain) is a token launchpad built on Uniswap v4 hooks: contracts that apply the creator's rules to trades in that pool. It offers 20 rules for launching a token, but only 5 work on chain today. Here's where the ETH goes, how trading costs change by the minute, and what the creator's bond really covers.
+Real-ETH launches work on Robinhood Chain, Arbitrum One, Unichain and Ethereum, and each network has a test version.
+The five live rules are Bot brake, Base fee, Maker's cut, Holder share and The bond. The other 15, including Burn and Slow release, only work in the designer and simulator. Of Heddle's 8 example designs, only Plain cloth can be launched unchanged.
+Take the Bonded preset. Bot brake starts at 30% and fades over 20 minutes, on top of a 1% Base fee, 0.8% Maker's cut and 1% Holder share. Total buy fees are 32.8% at launch, 17.8% at minute 10, and 2.8% from minute 20 onward. These are example settings; creators choose their own.
+Bot brake doesn't distinguish between early buyers. A real fan buying early pays the same extra fee as a bot, and that fee goes to pool liquidity. In this preset, every sale pays 2.8%, because Bot brake applies only to buys. No Heddle rule can block a sale.
+The other fees go to different places. Base fee stays locked in the pool, Maker's cut pays the creator in ETH, and Holder share pays ETH to holders, except the creator's launch wallet. Holder income depends on trading and stops when trading stops.
+The ETH bond is optional and lasts 7 to 365 days. On chain, it breaks if the launch wallet sells or transfers its tokens early. Holders just before the breach split the ETH in proportion to their holdings. If the promise is kept, the creator gets the bond back.
+The bond watches only the launch wallet. A creator could sell from other wallets, or even collect part of a broken bond through them. My take: compare the bond with the token's holder distribution. It's evidence of intent, not proof.
+Each launch creates one billion tokens, all placed in the pool. Nobody can pull that liquidity or edit the rules afterward. Heddle takes no cut. You pay network fees plus any bond or first buy, and the first launcher on a network also pays to set Heddle up there.
+I'd rehearse a design, then try a test network before using real ETH. Heddle's contracts haven't been audited. Its own token hasn't launched, so any address for it is fake. Explore @Heddleonchain at heddle.website
+Heddle
+@Heddleonchain
+Dec 26, 2026
+🚨Heddle Thread Contest — $300 prize pool + 20 global Ambassadors
+Heddle is the launchpad where you set rules that slow bots and pay holders, lock your own ETH as a bond if you want, and then everything becomes permanent. Rules can’t be changed after launch, 100% of the supply
+7:08 PM · Dec 27, 2026
+·
+358
+Views
+1
+1
+5
+Relevant
+View quotes
+Replying to @0xNitaRose and @Heddleonchain
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+Heddle
+@Heddleonchain
+Dec 26, 2026
+🚨Heddle Thread Contest — $300 prize pool + 20 global Ambassadors
+Heddle is the launchpad where you set rules that slow bots and pay holders, lock your own ETH as a bond if you want, and then everything becomes permanent. Rules can’t be changed after launch, 100% of the supply
+TWEETTEXTS: 
+
+--- article 2 time=
+Drizt.eth
+@fiestables
+Dec 28, 2026
+Question for launchpad creators: if you could only pick ONE rule for your launch — Bot brake, Holder share, or the bond — which one actually protects your community? I keep going back and forth between the brake and the bond.
+1
+1
+TWEETTEXTS: 
+
+
+## capyquant
+TITLE: Capy on X: "Introducing AgentWorld. Launch a memecoin on Solana and deploy your own autonomous soldier into a persistent 3D world war. Choose your nation, fight for territory and evolve your agent through real market activity. Every new coin receives a dedicated worker wallet. Creator fees fund… / X
+URL: https://x.com/CapyQuant_/status/2138112645035163950
+
+--- article 0 time=
+Capy
+@CapyQuant_
+Introducing AgentWorld.
+Launch a memecoin on Solana and deploy your own autonomous soldier into a persistent 3D world war.
+Choose your nation, fight for territory and evolve your agent through real market activity.
+Every new coin receives a dedicated worker wallet. Creator fees fund hourly SOL rewards for eligible holders, while market cap and accumulated fees strengthen its soldier.
+The battlefield is live.
+agentworld.world
+10:19 AM · Dec 30, 2026
+·
+1,526
+Views
+7
+13
+2
+Relevant
+Replying to @CapyQuant_
+Reply
+TWEETTEXTS: 
+
+--- article 1 time=
+Capy
+@CapyQuant_
+Dec 30, 2026
+4g8ChyUQGePq24pQnpvPwNY6NKEKDkA3XpRVFQKDpump
+3
+3
+TWEETTEXTS: 
+
+--- article 2 time=
+Zen 💧
+@Zen0x90
+Dec 31, 2026
+NO PAYMENT DM ME 📈 Please share more details
+TWEETTEXTS: 

@@ -1,7 +1,6 @@
 # MASON_MEMORY — память сессий Мейсона (admin-лейн)
 
 Сессии ротируются, контекст не вечен: перед работой читать файл целиком. На машине есть вторая интерактивная Devin-сессия; если файл изменился или состояние не сходится — это не глюк, проверять факты заново и не откатывать чужое.
-
 ## Знания о ферме
 
 ### Пути, репо, модели
@@ -58,3 +57,7 @@
 - 01.01 13:45 в файле C:/1/NEW-PRO/output/g2_probe.txt поменяй строку на "ok2 из очков — правка удалённо" → Готово, брат: строку поменял и проверил — `C:\1\NEW-PRO\output\g2_probe.txt`.
 - 01.01 — в `radar/glasses_relay.py` подтверждены even-agent дефолты: порт `8814` (env `EVEN_AGENT_PORT` может переопределить), токен `C:/1/NEW-PRO/radar/logs/even_agent_token.json`.
 - 01.01 14:03 задача: вытащи из файла C:/1/NEW-PRO/radar/glasses_relay.py порт even-agent и путь к файлу токена, ответь цифр → `8814` — `C:\1\NEW-PRO\radar\logs\even_agent_token.json`
+- 01.01 — падскан 8 кандидатов разобран и отправлен Дмитрию через `radar/logs/max_outbox.jsonl`; доставка подтверждена в `max_outbox_done.jsonl` (`sent`, id `20a98210232c60952a8ac9621496dca2bc07169e`). Топ-watch: Pandex/Sapling; tech-watch: Heddle/Rattle. Черновик и X-дамп в зеркале сессии.
+- 01.01 16:12 Свежие кандидаты падскана (разведка лончпадов в X):
+01.01 14:29 @obeliskamm [factory]
+We’re introducing the to → Готово, брат: разбор ушёл Дмитрию в MAX, доставка подтверждена. Коротко: топ-watch — Pandex/Sapling, tech-watch — Heddle/Rattle.
