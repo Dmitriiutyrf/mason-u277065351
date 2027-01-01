@@ -28,3 +28,5 @@
 - 01.01 13:44 `bird-lemming` — Р“РѕС‚РѕРІРѕ, Р±СЂР°С‚: РїР°РјСЏС‚СЊ РїРµСЂРµРїРёСЃР°РЅР°, С„Р°Р№Р» СЃРѕР·РґР°РЅ Рё РїСЂРѕРІРµСЂРµРЅ вЂ” `C:\1\NEW-PRO\output\g2_probe.txt`. | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
 - 01.01 13:44 `bird-lemming` | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
 - 01.01 13:45 `bird-lemming` — Р“РѕС‚РѕРІРѕ, Р±СЂР°С‚: СЃС‚СЂРѕРєСѓ РїРѕРјРµРЅСЏР» Рё РїСЂРѕРІРµСЂРёР» вЂ” `C:\1\NEW-PRO\output\g2_probe.txt`. | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config
+- 01.01 13:55 `bird-lemming` | файлы: main, main, config, main, HEAD, main
+- 01.01 14:03 `bird-lemming` — `8814` вЂ” `C:\1\NEW-PRO\radar\logs\even_agent_token.json` | файлы: MASON_MEMORY.md, ORIG_HEAD, FETCH_HEAD, main, main, config

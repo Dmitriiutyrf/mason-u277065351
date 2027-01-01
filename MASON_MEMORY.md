@@ -56,3 +56,5 @@
 - 01.01 13:44 в репозитории C:/1/NEW-PRO создай файл output/g2_probe.txt содержимым "ok из очков" и подтверди что создал → Готово, брат: память переписана, файл создан и проверен — `C:\1\NEW-PRO\output\g2_probe.txt`.
 - 01.01 — probe-файл `C:/1/NEW-PRO/output/g2_probe.txt` обновлён удалённой правкой; запись проверена побайтово через чтение UTF-8.
 - 01.01 13:45 в файле C:/1/NEW-PRO/output/g2_probe.txt поменяй строку на "ok2 из очков — правка удалённо" → Готово, брат: строку поменял и проверил — `C:\1\NEW-PRO\output\g2_probe.txt`.
+- 01.01 — в `radar/glasses_relay.py` подтверждены even-agent дефолты: порт `8814` (env `EVEN_AGENT_PORT` может переопределить), токен `C:/1/NEW-PRO/radar/logs/even_agent_token.json`.
+- 01.01 14:03 задача: вытащи из файла C:/1/NEW-PRO/radar/glasses_relay.py порт even-agent и путь к файлу токена, ответь цифр → `8814` — `C:\1\NEW-PRO\radar\logs\even_agent_token.json`
