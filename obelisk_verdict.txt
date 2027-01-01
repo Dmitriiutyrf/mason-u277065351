@@ -1,0 +1,5 @@
+Obelisk AMM — Solana, не лончпад, а oracle-priced AMM/пул-фабрика.
+Механика: LP раскладывает ликвидность по 20 бинам вокруг живой цены Orca; пул переписывает котировки за рынком, fee 70% LP / 20% treasury / 10% creator, 90% positive profit казны обещают в daily buyback OBL. Классической curve→graduation лонч-механики нет; сам OBL выпущен через pump.fun.
+Стадия: custom mainnet BPF реальный, но официальный API сейчас: pools=[]/closed, volume24h=0, fees24h=0; OBL ~$1.6k MC, ликвидность ~$1.7k, vol24 ~$0.6k.
+Риски: unaudited/unverified single-key upgradeable, зависимость от Orca-oracle, демо-метрики, нулевое adoption; buyback — обещание от прибыли, которой нет.
+Вердикт: ШУМ для падскана — инженерия красивая, но торговый продукт мёртв/закрыт; вернуть на полку только после открытых пулов, реального TVL и аудита.

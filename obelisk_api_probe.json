@@ -1,0 +1,110 @@
+{
+  "ts": 1798796738.5123599,
+  "/api/site": {
+    "status": 200,
+    "data": {
+      "mode": "tge",
+      "poolNetwork": "mainnet-beta",
+      "oblMetrics": [
+        [
+          "0.036%",
+          "Share of each SOL/USDC swap on Obelisk allocated to $OBL buybacks"
+        ],
+        [
+          "$36",
+          "Worth of $OBL bought back per $100,000 in SOL/USDC trading volume"
+        ],
+        [
+          "Daily",
+          "Buyback schedule"
+        ]
+      ],
+      "tokenContract": "Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump"
+    }
+  },
+  "/api/config": {
+    "status": 200,
+    "data": {
+      "chainId": "mainnet-beta",
+      "chainName": "Solana Mainnet",
+      "nativeSymbol": "SOL",
+      "explorerUrl": "https://solscan.io",
+      "protocol": "ApF6n1JK6RRi2JJe5o7BUs5kq8UwttjFPpgRYSkK9LDR",
+      "factory": "ApF6n1JK6RRi2JJe5o7BUs5kq8UwttjFPpgRYSkK9LDR",
+      "canonicalPool": "7iu8tu6Zc76HVnecrB7HGWoCEXPN8YzweGpBxWaeXa9s",
+      "baseToken": {
+        "symbol": "SOL",
+        "address": "So11111111111111111111111111111111111111112",
+        "decimals": 9
+      },
+      "quoteToken": {
+        "symbol": "USDC",
+        "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "decimals": 6
+      },
+      "oracle": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "swap": {
+        "route": "obelisk"
+      },
+      "projectToken": {
+        "address": "Hfx5frT7yYfnvkK66tPPenL7ngm5jv48jCdR1RJkpump"
+      }
+    }
+  },
+  "/api/market/reference": {
+    "status": 200,
+    "data": {
+      "pair": "SOL/USDC",
+      "source": "Orca Whirlpool · Solana",
+      "poolId": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "price": 60.475077,
+      "time": 1798796742000,
+      "block": 488548092,
+      "stale": false
+    }
+  },
+  "/api/liquidity/pools": {
+    "status": 200,
+    "data": {
+      "pools": [],
+      "closed": true
+    }
+  },
+  "/api/market/activity": {
+    "status": 200,
+    "data": {
+      "days": [
+        {
+          "time": 1798243200,
+          "volume": "0"
+        },
+        {
+          "time": 1798329600,
+          "volume": "0"
+        },
+        {
+          "time": 1798416000,
+          "volume": "0"
+        },
+        {
+          "time": 1798502400,
+          "volume": "0"
+        },
+        {
+          "time": 1798588800,
+          "volume": "0"
+        },
+        {
+          "time": 1798675200,
+          "volume": "0"
+        },
+        {
+          "time": 1798761600,
+          "volume": "0"
+        }
+      ],
+      "volume24h": "0",
+      "fees24h": "0"
+    }
+  }
+}
